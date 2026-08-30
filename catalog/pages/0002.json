@@ -1,6 +1,41 @@
 {
   "movies": [
     {
+      "id": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
+      "slug": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
+      "name": "Chiikawa the Movie: The Secret of the Mermaid Isla",
+      "release_date": "20 August 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Kei Oikawa",
+      "cast": [
+        "Haruka Aoki",
+        "Makoto Tanaka",
+        "Ari Ozawa",
+        "Yuka Iguchi",
+        "Takayuki Asai",
+        "Yuma Uchida",
+        "Miyuri Shimabukuro",
+        "Momo Harumi",
+        "Tsuguo Mogami"
+      ],
+      "synopsis": "Hachiware and his friends find a brochure promising rewards and free food on a \"special island\". Lured by the offers, they board with skeptical sea otters and arrive at the mysterious island.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260804_ChiikawatheMovieTheSecretoftheMermaidIsla_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/chiikawa-the-movie-the-secret-of-the-mermaid-isla",
+      "poster_path": "posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
       "id": "vishwanath-sons",
       "slug": "vishwanath-sons",
       "name": "Vishwanath & Sons",
@@ -733,35 +768,6 @@
       "source_url": "https://www.gsc.com.my/movie/moana",
       "poster_path": "posters/moana-023665bbf1acfe4e.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/moana-023665bbf1acfe4e.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "evil-dead-burn",
-      "slug": "evil-dead-burn",
-      "name": "Evil Dead Burn",
-      "release_date": "09 July 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Sébastien Vanicek",
-      "cast": [
-        "Luciane Buchanan",
-        "Hunter Doohan",
-        "Souheila Yacoub"
-      ],
-      "synopsis": "After the loss of her husband, a woman seeks solace with her in-laws. As one by one they transform into deadites, she comes to discover that the vows she took in life - survive even in death.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260422_EvilDeadBurn_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/evil-dead-burn",
-      "poster_path": "posters/evil-dead-burn-c80758e8c9731cc2.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/evil-dead-burn-c80758e8c9731cc2.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z"
     }
   ]

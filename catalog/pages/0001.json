@@ -339,6 +339,35 @@
       "first_seen_at": "2026-08-29T20:55:47Z"
     },
     {
+      "id": "khalifa",
+      "slug": "khalifa",
+      "name": "Khalifa",
+      "release_date": "27 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Vysakh",
+      "cast": [
+        "Prithviraj Sukumaran",
+        "Malavika Sharma",
+        "Mohanlal"
+      ],
+      "synopsis": "Aamir Ali, a notorious gold smuggling kingpin who inherited his multi-million dollar criminal enterprise from a lineage of gangsters, is drawn into a web of vengeance, legacy and power.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Khalifa_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/khalifa",
+      "poster_path": "posters/khalifa-5c773c0acd04cf47.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/khalifa-5c773c0acd04cf47.jpg",
+      "first_seen_at": "2026-08-30T19:17:02Z"
+    },
+    {
       "id": "haunted-universities-4",
       "slug": "haunted-universities-4",
       "name": "Haunted Universities 4",
@@ -732,41 +761,6 @@
       "source_url": "https://www.gsc.com.my/movie/insidious-out-of-the-further",
       "poster_path": "posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "slug": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "name": "Chiikawa the Movie: The Secret of the Mermaid Isla",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Kei Oikawa",
-      "cast": [
-        "Haruka Aoki",
-        "Makoto Tanaka",
-        "Ari Ozawa",
-        "Yuka Iguchi",
-        "Takayuki Asai",
-        "Yuma Uchida",
-        "Miyuri Shimabukuro",
-        "Momo Harumi",
-        "Tsuguo Mogami"
-      ],
-      "synopsis": "Hachiware and his friends find a brochure promising rewards and free food on a \"special island\". Lured by the offers, they board with skeptical sea otters and arrive at the mysterious island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260804_ChiikawatheMovieTheSecretoftheMermaidIsla_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "poster_path": "posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]
