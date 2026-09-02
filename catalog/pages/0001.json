@@ -1,6 +1,218 @@
 {
   "movies": [
     {
+      "id": "train-to-busan-10th-anniversary",
+      "slug": "train-to-busan-10th-anniversary",
+      "name": "Train to Busan 10th Anniversary",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Yeon Sang-ho",
+      "cast": [
+        "Gong Yoo",
+        "Jung Yu-mi",
+        "Ma Dong-seok"
+      ],
+      "synopsis": "While a zombie virus breaks out in South Korea, passengers struggle to survive on the train from Seoul to Busan. Train To Busan is pulling into cinemas again to celebrate its 10th Anniversary!",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_TraintoBusan10thAnniversary_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/train-to-busan-10th-anniversary",
+      "poster_path": "posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "tikus",
+      "slug": "tikus",
+      "name": "Tikus",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Mystery"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Ellina Abdul Majid",
+      "cast": [
+        "Qiu Qatina",
+        "Nicholas Chin",
+        "Fattah Fawzy",
+        "Harris Andria",
+        "Iski Senna"
+      ],
+      "synopsis": "A group of guests attending a healing programme at a resort becomes stranded when heavy rain cuts off all routes out. The situation worsens when it is revealed that there is a murderer among them.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Tikus_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/tikus",
+      "poster_path": "posters/tikus-d1d459772c0c09c9.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tikus-d1d459772c0c09c9.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "pelangi-di-mars",
+      "slug": "pelangi-di-mars",
+      "name": "Pelangi di Mars",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Science Fiction"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Upie Guava",
+      "cast": [
+        "Messi Gusti",
+        "Lutesha",
+        "Rio Dewanto",
+        "Livy Renata",
+        "Bimo Kusumo",
+        "Kristo Immanuel"
+      ],
+      "synopsis": "Pelangi is an Indonesian child born on Mars. Together with her robot friends, she embarks on a great journey that will determine the future of Earth.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_PelangidiMars_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/pelangi-di-mars",
+      "poster_path": "posters/pelangi-di-mars-30080897fb82c874.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/pelangi-di-mars-30080897fb82c874.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "operasi-pesta-copet",
+      "slug": "operasi-pesta-copet",
+      "name": "Operasi Pesta Copet",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Edy Khemod",
+      "cast": [
+        "Kristo Immanuel",
+        "Zulfa Maharani",
+        "Kawai Labiba",
+        "Iqbaal Ramadhan"
+      ],
+      "synopsis": "Four youngsters, including a woman, are chasing their next big scheme. They plan a massive pickpocketing operation in the middle of Pestapora, a crowded and lively local music festival.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_OperasiPestaCopet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/operasi-pesta-copet",
+      "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "onslaught",
+      "slug": "onslaught",
+      "name": "Onslaught",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Adam Wingard",
+      "cast": [
+        "Adria Arjona",
+        "Dan Stevens",
+        "Eric Wareheim",
+        "Drew Starkey"
+      ],
+      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/onslaught",
+      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "fall-2-deadpoint",
+      "slug": "fall-2-deadpoint",
+      "name": "Fall 2: Deadpoint",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Michael Spierig, Peter Spierig",
+      "cast": [
+        "Virginia Gardner",
+        "Grace Caroline Currey",
+        "Harriet Slater"
+      ],
+      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
+      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "cerita-lila",
+      "slug": "cerita-lila",
+      "name": "Cerita Lila",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Bobby Prasetyo",
+      "cast": [
+        "Lutesha",
+        "Shareefa Daanish",
+        "Myesha Lin",
+        "Firzanah Alya",
+        "Sara Wijayant"
+      ],
+      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
+      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
       "id": "special-spiderman-brand-new-day",
       "slug": "special-spiderman-brand-new-day",
       "name": "(SPECIAL) Spider-Man: Brand New Day",
@@ -554,213 +766,6 @@
       "source_url": "https://www.gsc.com.my/movie/irumudi-telugu",
       "poster_path": "posters/irumudi-telugu-be2239e2ce1b93a0.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/irumudi-telugu-be2239e2ce1b93a0.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "rumah-tanpa-cahaya",
-      "slug": "rumah-tanpa-cahaya",
-      "name": "Rumah Tanpa Cahaya",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Odi Harahap",
-      "cast": [
-        "Ira Wibowo",
-        "Donny Damara",
-        "Lavicky Nicholas",
-        "Ridwan Ghany"
-      ],
-      "synopsis": "Nurul is the heart of the Qomar family. A mother who raised her two sons with love while running the Empal Gentong food stall that fed and sustained the household, welcoming even beggars with open arms. When she suddenly passes away, the family falls apart. The once lively stall goes silent, Qomar is consumed by loneliness, and their sons Samsul and Azizi finally grasp how much their mother meant to them. As they journey through grief and disconnection, they search for the light that can bring them back together.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_RumahTanpaCahaya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rumah-tanpa-cahaya",
-      "poster_path": "posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "paw-patrol-the-dino-movie",
-      "slug": "paw-patrol-the-dino-movie",
-      "name": "Paw Patrol: The Dino Movie",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Cal Brunker",
-      "cast": [
-        "Mckenna Grace",
-        "Fortune Feimster",
-        "Terry Crews"
-      ],
-      "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_PawPetrolTheDinoMovie_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/paw-patrol-the-dino-movie",
-      "poster_path": "posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "mutiny",
-      "slug": "mutiny",
-      "name": "Mutiny",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Jean-François Richet",
-      "cast": [
-        "Jason Statham",
-        "Annabelle Wallis",
-        "Ramon Tikaram"
-      ],
-      "synopsis": "After his billionaire industrialist boss is murdered in front of him, Cole Reed is set up to take the fall for the crime -- leaving him on the run as he works to uncover an international conspiracy.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_Mutiny_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/mutiny",
-      "poster_path": "posters/mutiny-f3dfd5a9365802c3.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/mutiny-f3dfd5a9365802c3.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "malay-dub-paw-patrol-the-dino-movie",
-      "slug": "malay-dub-paw-patrol-the-dino-movie",
-      "name": "(Malay Dub) Paw Patrol: The Dino Movie",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Cal Brunker",
-      "cast": [
-        "Mckenna Grace",
-        "Fortune Feimster",
-        "Terry Crews"
-      ],
-      "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260810_MalayDubPawPetrolTheDinoMovie_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/malay-dub-paw-patrol-the-dino-movie",
-      "poster_path": "posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "make-zhonghe-great-again",
-      "slug": "make-zhonghe-great-again",
-      "name": "Make Zhonghe Great Again",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Dong Runnian",
-      "cast": [
-        "Zhang Ruoyun",
-        "Bai Ke",
-        "Gao Ye",
-        "Da Peng"
-      ],
-      "synopsis": "When Liu Ben crosses paths with an unexpected partner, Ma Jie, the two unlikely underdogs join forces to navigate the challenges of the modern workplace. Through a series of bold and unconventional moves, they set out to uncover the hidden rules behind climbing the corporate ladder. Together, this perfectly mismatched duo attempts to crack the code to success and beat the system at its own game.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_MakeZhongheGreatAgain_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/make-zhonghe-great-again",
-      "poster_path": "posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "kulyas-2",
-      "slug": "kulyas-2",
-      "name": "Kulyas 2",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Yunus Sevik",
-      "cast": [
-        "Seda Basayvaz",
-        "Can Yavuz",
-        "Muharrem Findicak",
-        "Cihan Yildiz",
-        "Gul Arslan"
-      ],
-      "synopsis": "Helen performs forbidden spells to win back her lover, unknowingly awakening the ancient curse of the Kulyas jinn. Set across Istanbul, Kars, and the U.S., she must fight terrifying forces to end the dark legacy threatening her bloodline.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_Kulyas2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kulyas-2",
-      "poster_path": "posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "insidious-out-of-the-further",
-      "slug": "insidious-out-of-the-further",
-      "name": "Insidious: Out of The Further",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Jacob Chase",
-      "cast": [
-        "Sam Spruell",
-        "Lin Shaye",
-        "Maisie Richardson-Sellers"
-      ],
-      "synopsis": "The horror series returns to its supernatural roots. A new protagonist faces mysterious apparitions that go far beyond classic haunting phenomena. Evil finds new ways into reality.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260414_InsidiousOutOfTheFurther_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/insidious-out-of-the-further",
-      "poster_path": "posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]

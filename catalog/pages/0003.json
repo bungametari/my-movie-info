@@ -1,6 +1,231 @@
 {
   "movies": [
     {
+      "id": "spiderman-brand-new-day",
+      "slug": "spiderman-brand-new-day",
+      "name": "Spider-Man: Brand New Day",
+      "release_date": "30 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Sadie Sink",
+        "Jacob Batalon",
+        "Mark Ruffalo",
+        "Jon Bernthal",
+        "Michael Mando"
+      ],
+      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250401_Spider-ManBrandNewDay_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/spiderman-brand-new-day",
+      "poster_path": "posters/spiderman-brand-new-day-42ec0b8e23f30dde.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/spiderman-brand-new-day-42ec0b8e23f30dde.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "jana-nayagan",
+      "slug": "jana-nayagan",
+      "name": "Jana Nayagan",
+      "release_date": "23 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "H. Vinoth",
+      "cast": [
+        "Thalapathy Vijay",
+        "Pooja Hegde",
+        "Bobby Deol"
+      ],
+      "synopsis": "Thalapthy Vijay is adamant about getting even with a powerful businessman who cost him money. He is prepared to square off against the formidable foe and resolve their issues amicably.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260105_JanaNayagan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/jana-nayagan",
+      "poster_path": "posters/jana-nayagan-60765fd2ba2a9338.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/jana-nayagan-60765fd2ba2a9338.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "its-my-time",
+      "slug": "its-my-time",
+      "name": "It's My Time",
+      "release_date": "23 July 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Bai Xue",
+      "cast": [
+        "Michelle Yeoh",
+        "Liu Haoran",
+        "Sarina",
+        "Bai Ke",
+        "Han Tongsheng",
+        "Qi Xi",
+        "Liu Yang"
+      ],
+      "synopsis": "Zhao Yanhong (Michelle Yeoh) is a spirited grandmother whose energy seems decades younger than her age. Fearless, outspoken and impossible to underestimate, she refuses to let society decide what growing older should look like. After unexpectedly discovering her extraordinary talent for solving Magic Cubes, she crosses paths with Wu Youwei (Liu Haoran), a brilliant but disillusioned former world champion. Together, they embark on an unexpected journey into the competitive world of speedcubing, where each encourages the other to overcome personal setbacks and rediscover life's possibilities. As one woman begins chasing her dreams at seventy and one young prodigy searches for redemption, both discover that every twist of the cube brings them closer to rebuilding not only the puzzle—but also themselves.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260708_It'sMyTime_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/its-my-time",
+      "poster_path": "posters/its-my-time-449bb0725fe28325.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/its-my-time-449bb0725fe28325.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "the-odyssey",
+      "slug": "the-odyssey",
+      "name": "The Odyssey",
+      "release_date": "16 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Jon Bernthal",
+        "Anne Hathaway",
+        "Matt Damon",
+        "Tom Holland",
+        "Zendaya",
+        "Robert Pattinson",
+        "Charlize Theron",
+        "Elliot Page",
+        "Mia Goth",
+        "Lupita Nyong'o",
+        "Benny Safdie",
+        "Cosmo Jarvis"
+      ],
+      "synopsis": "Follows Odysseus in his perilous journey home after the Trojan War, showcasing his encounters with Polyphemus, the Sirens, Circe, and finishing with his reunion with his wife, Penelope..",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250407_TheOdyssey_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-odyssey",
+      "poster_path": "posters/the-odyssey-1765b6af734ab9c9.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-odyssey-1765b6af734ab9c9.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "special-the-odyssey",
+      "slug": "special-the-odyssey",
+      "name": "(SPECIAL) The Odyssey",
+      "release_date": "16 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "NA",
+      "director": "Christopher Nolan",
+      "cast": [
+        "Jon Bernthal",
+        "Anne Hathaway",
+        "Matt Damon",
+        "Tom Holland",
+        "Zendaya",
+        "Robert Pattinson",
+        "Charlize Theron",
+        "Elliot Page",
+        "Mia Goth",
+        "Lupita Nyong'o",
+        "Benny Safdie",
+        "Cosmo Jarvis"
+      ],
+      "synopsis": "Follows Odysseus in his perilous journey home after the Trojan War, showcasing his encounters with Polyphemus, the Sirens, Circe, and finishing with his reunion with his wife, Penelope.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260630_SPECIALTheOdyssey_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/special-the-odyssey",
+      "poster_path": "posters/special-the-odyssey-194e64050177825f.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-the-odyssey-194e64050177825f.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
+      "id": "doraemon-the-movie-nobita-and-the-castle-of-the-u",
+      "slug": "doraemon-the-movie-nobita-and-the-castle-of-the-u",
+      "name": "Doraemon the Movie: Nobita and the castle of the u",
+      "release_date": "16 July 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "",
+      "cast": [],
+      "synopsis": "Check showtimes and book tickets for Doraemon the Movie: Nobita and the castle of the u at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260713_DoraemontheMovieNobitaandthecastleoftheu_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/doraemon-the-movie-nobita-and-the-castle-of-the-u",
+      "poster_path": "posters/doraemon-the-movie-nobita-and-the-castle-of-the-u-cad09ded88ce5f2b.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/doraemon-the-movie-nobita-and-the-castle-of-the-u-cad09ded88ce5f2b.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "moana",
+      "slug": "moana",
+      "name": "Moana",
+      "release_date": "09 July 2026",
+      "genres": [
+        "Adventure"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Thomas Kail",
+      "cast": [
+        "Catherine Laga'aia",
+        "Dwayne Johnson",
+        "John Tui"
+      ],
+      "synopsis": "Live-action adaptation of the 2016 Disney animated film 'Moana'.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/251118_Moana_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/moana",
+      "poster_path": "posters/moana-023665bbf1acfe4e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/moana-023665bbf1acfe4e.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
       "id": "evil-dead-burn",
       "slug": "evil-dead-burn",
       "name": "Evil Dead Burn",
