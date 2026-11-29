@@ -1,69 +1,103 @@
 {
   "movies": [
     {
-      "id": "rumah-tanpa-cahaya",
-      "slug": "rumah-tanpa-cahaya",
-      "name": "Rumah Tanpa Cahaya",
-      "release_date": "20 August 2026",
+      "id": "paket-santet",
+      "slug": "paket-santet",
+      "name": "Paket Santet",
+      "release_date": "12 November 2026",
       "genres": [
-        "Drama"
+        "Horror"
       ],
       "spoken_languages": [
-        "ENG"
+        "IND"
       ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Odi Harahap",
+      "running_time": "1 hr 40 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Dinna Jasanti",
       "cast": [
-        "Ira Wibowo",
-        "Donny Damara",
-        "Lavicky Nicholas",
-        "Ridwan Ghany"
+        "Fatih Unru",
+        "Yasamin Jasem",
+        "Gabriella Ekaputri",
+        "Fadly Faisal",
+        "Fiki Naki",
+        "Farandika",
+        "Azela Putri"
       ],
-      "synopsis": "Nurul is the heart of the Qomar family. A mother who raised her two sons with love while running the Empal Gentong food stall that fed and sustained the household, welcoming even beggars with open arms. When she suddenly passes away, the family falls apart. The once lively stall goes silent, Qomar is consumed by loneliness, and their sons Samsul and Azizi finally grasp how much their mother meant to them. As they journey through grief and disconnection, they search for the light that can bring them back together.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_RumahTanpaCahaya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rumah-tanpa-cahaya",
-      "poster_path": "posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
+      "synopsis": "Follows a college student caught in a deadly chain of events sparked by a mysterious package that leaves their young sibling in a coma.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_PaketSantet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/paket-santet",
+      "poster_path": "posters/paket-santet-3180ffbc68e42f44.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paket-santet-3180ffbc68e42f44.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "paw-patrol-the-dino-movie",
-      "slug": "paw-patrol-the-dino-movie",
-      "name": "Paw Patrol: The Dino Movie",
-      "release_date": "20 August 2026",
+      "id": "my-dear-ex",
+      "slug": "my-dear-ex",
+      "name": "My Dear Ex",
+      "release_date": "12 November 2026",
       "genres": [
-        "Animation"
+        "Comedy"
       ],
       "spoken_languages": [
-        "ENG"
+        "TAM"
       ],
       "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Cal Brunker",
+      "subtitles": [],
+      "classification": "13",
+      "director": "AK SHAKTHIVELL",
       "cast": [
-        "Mckenna Grace",
-        "Fortune Feimster",
-        "Terry Crews"
+        "KUBEN MAHADEVAN",
+        "PUNITAH SHANMUGAM",
+        "THIA LAKSHANA",
+        "JAY KISHEN",
+        "YOGESWARAN MAHASEN",
+        "ANTHONY",
+        "JEGAN"
       ],
-      "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_PawPetrolTheDinoMovie_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/paw-patrol-the-dino-movie",
-      "poster_path": "posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
+      "synopsis": "Eight years after Anu left him heartbroken, Ram is stunned when his father proposes her as his potential bride. Their reunion brings buried feelings and unresolved questions to the surface. But when Ram asks Anu’s sister, Janaki, to date him for seven days, the past begins to threaten all three of their futures.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_MyDearEx_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/my-dear-ex",
+      "poster_path": "posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "mutiny",
-      "slug": "mutiny",
-      "name": "Mutiny",
-      "release_date": "20 August 2026",
+      "id": "kacau",
+      "slug": "kacau",
+      "name": "Kacau",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "MUZZAMER RAHMAN",
+      "cast": [
+        "ARFIE SHAH",
+        "EVANATIE SANNIE",
+        "FIMIE DON",
+        "IDAN AEDAN",
+        "KHAYRISYAH KEMAL",
+        "NUREL BAHARIN",
+        "SADIQ M. JAMIL"
+      ],
+      "synopsis": "A group of friends enters an abandoned shopping mall to play Spirit of the Coin. When Malika, the entity that resides within the building, appears, things take a terrifying turn. One by one, they are haunted by the entity. As they struggle to find a way out, Jimie and his friends are forced to confront their fears, guilt, and hidden secrets, testing their friendship throughout an increasingly chaotic and dangerous night.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261021_Kacau_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kacau",
+      "poster_path": "posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ghost-soldier",
+      "slug": "ghost-soldier",
+      "name": "Ghost Soldier",
+      "release_date": "12 November 2026",
       "genres": [
         "Action"
       ],
@@ -71,277 +105,410 @@
         "ENG"
       ],
       "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Jean-François Richet",
-      "cast": [
-        "Jason Statham",
-        "Annabelle Wallis",
-        "Ramon Tikaram"
-      ],
-      "synopsis": "After his billionaire industrialist boss is murdered in front of him, Cole Reed is set up to take the fall for the crime -- leaving him on the run as he works to uncover an international conspiracy.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_Mutiny_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/mutiny",
-      "poster_path": "posters/mutiny-f3dfd5a9365802c3.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/mutiny-f3dfd5a9365802c3.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "malay-dub-paw-patrol-the-dino-movie",
-      "slug": "malay-dub-paw-patrol-the-dino-movie",
-      "name": "(Malay Dub) Paw Patrol: The Dino Movie",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Cal Brunker",
-      "cast": [
-        "Mckenna Grace",
-        "Fortune Feimster",
-        "Terry Crews"
-      ],
-      "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260810_MalayDubPawPetrolTheDinoMovie_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/malay-dub-paw-patrol-the-dino-movie",
-      "poster_path": "posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "make-zhonghe-great-again",
-      "slug": "make-zhonghe-great-again",
-      "name": "Make Zhonghe Great Again",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
+      "subtitles": [],
       "classification": "16",
-      "director": "Dong Runnian",
+      "director": "William Eubank",
       "cast": [
-        "Zhang Ruoyun",
-        "Bai Ke",
-        "Gao Ye",
-        "Da Peng"
+        "Jim Caviezel",
+        "Olivia Thirlby",
+        "Beau Knapp",
+        "Garret Dillahunt",
+        "Shea Whigham."
       ],
-      "synopsis": "When Liu Ben crosses paths with an unexpected partner, Ma Jie, the two unlikely underdogs join forces to navigate the challenges of the modern workplace. Through a series of bold and unconventional moves, they set out to uncover the hidden rules behind climbing the corporate ladder. Together, this perfectly mismatched duo attempts to crack the code to success and beat the system at its own game.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_MakeZhongheGreatAgain_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/make-zhonghe-great-again",
-      "poster_path": "posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
+      "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbors’ land for a massive payday, Fitz takes action — he’s actually a former Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can’t win.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261101_GhostSoldier_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ghost-soldier",
+      "poster_path": "posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "kulyas-2",
-      "slug": "kulyas-2",
-      "name": "Kulyas 2",
-      "release_date": "20 August 2026",
+      "id": "ebenezer",
+      "slug": "ebenezer",
+      "name": "Ebenezer",
+      "release_date": "12 November 2026",
       "genres": [
-        "Horror"
+        "Fantasy"
       ],
       "spoken_languages": [
         "ENG"
       ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Yunus Sevik",
-      "cast": [
-        "Seda Basayvaz",
-        "Can Yavuz",
-        "Muharrem Findicak",
-        "Cihan Yildiz",
-        "Gul Arslan"
-      ],
-      "synopsis": "Helen performs forbidden spells to win back her lover, unknowingly awakening the ancient curse of the Kulyas jinn. Set across Istanbul, Kars, and the U.S., she must fight terrifying forces to end the dark legacy threatening her bloodline.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_Kulyas2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kulyas-2",
-      "poster_path": "posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "insidious-out-of-the-further",
-      "slug": "insidious-out-of-the-further",
-      "name": "Insidious: Out of The Further",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Jacob Chase",
-      "cast": [
-        "Sam Spruell",
-        "Lin Shaye",
-        "Maisie Richardson-Sellers"
-      ],
-      "synopsis": "The horror series returns to its supernatural roots. A new protagonist faces mysterious apparitions that go far beyond classic haunting phenomena. Evil finds new ways into reality.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260414_InsidiousOutOfTheFurther_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/insidious-out-of-the-further",
-      "poster_path": "posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "slug": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "name": "Chiikawa the Movie: The Secret of the Mermaid Isla",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
+      "running_time": "1 hr 56 mins",
+      "subtitles": [],
       "classification": "P12",
-      "director": "Kei Oikawa",
+      "director": "Ti West",
       "cast": [
-        "Haruka Aoki",
-        "Makoto Tanaka",
-        "Ari Ozawa",
-        "Yuka Iguchi",
-        "Takayuki Asai",
-        "Yuma Uchida",
-        "Miyuri Shimabukuro",
-        "Momo Harumi",
-        "Tsuguo Mogami"
+        "Johnny Depp",
+        "Sam Claflin",
+        "Ian McKellen"
       ],
-      "synopsis": "Hachiware and his friends find a brochure promising rewards and free food on a \"special island\". Lured by the offers, they board with skeptical sea otters and arrive at the mysterious island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260804_ChiikawatheMovieTheSecretoftheMermaidIsla_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "poster_path": "posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
+      "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260727_Ebenezer_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ebenezer",
+      "poster_path": "posters/ebenezer-cb0d8a3e472ca3b4.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ebenezer-cb0d8a3e472ca3b4.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "vishwanath-sons",
-      "slug": "vishwanath-sons",
-      "name": "Vishwanath & Sons",
-      "release_date": "14 August 2026",
+      "id": "scene",
+      "slug": "scene",
+      "name": "Scene",
+      "release_date": "06 November 2026",
       "genres": [
-        "Drama"
+        "Action"
       ],
       "spoken_languages": [
-        "ENG"
+        "TAM"
       ],
       "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Venky Atluri",
+      "subtitles": [],
+      "classification": "16",
+      "director": "",
       "cast": [
         "Suriya",
-        "Mamitha Baiju",
-        "Radhikaa Sarathkumar",
-        "Raveena Tandon"
+        "Nazriya Nazim",
+        "Naslen K. Gafoor"
       ],
-      "synopsis": "Sanjay Vishwanath has devoted decades to excellence as an international shooter representing India, travelling the world and winning competitions to bring laurels to the country. But when age, family duties, and an unexpected romance with Maddy - a girl twenty years younger than him - collide with his ambitions, he must confront what truly makes a life worth living.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260813_VishwanathSons_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/vishwanath-sons",
-      "poster_path": "posters/vishwanath-sons-1cf49c87dd8736b7.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/vishwanath-sons-1cf49c87dd8736b7.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "The story follows an eccentric police officer (DSP Inbaraj) and his quirky team whose lives take an unexpected and chaotic turn after they are assigned a new mission involving an erstwhile law enforcement officer who was thrown out of the force.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261028_Scene_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/scene",
+      "poster_path": "posters/scene-4b5715c834d3ed27.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/scene-4b5715c834d3ed27.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "magudam",
-      "slug": "magudam",
-      "name": "Magudam",
-      "release_date": "14 August 2026",
+      "id": "the-rope-curse-4-kuntilanak",
+      "slug": "the-rope-curse-4-kuntilanak",
+      "name": "The Rope Curse 4: Kuntilanak",
+      "release_date": "05 November 2026",
       "genres": [
-        "Action"
+        "Horror"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Liao Shih-Han",
+      "cast": [
+        "Vera Chen",
+        "Chen Bor Jeng",
+        "Wilson Hsu",
+        "Travis Hu"
+      ],
+      "synopsis": "Zhen Hong returns to Indonesia, carrying the ashes of his sister Mila. He has two reasons for the journey: to fulfill her final wish and to find their estranged Chinese father. Meanwhile, Jia Min`s aunt witnesses Mila`s tragic death and is immediately possessed by an evil spirit. Master Xi discovers that she is missing one of her three souls and seven spirits, a condition that can only be resolved by finding the source of the matter. They travel to Indonesia, where bizarre occurrences lead them to realise the events are connected to the local legend of Kuntilanak.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261102_TheRopeCurse4Kuntilanak_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-rope-curse-4-kuntilanak",
+      "poster_path": "posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "slug": "the-cat-in-the-hat",
+      "name": "The Cat In The Hat",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Animation"
       ],
       "spoken_languages": [
         "ENG"
       ],
       "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Vishal",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Alessandro Carloni, Erica Rivinoja",
       "cast": [
-        "Vishal",
-        "Dushara Vijayan",
-        "Anjali",
-        "John Vijay",
-        "Vamsi Krishna"
+        "Matt Berry",
+        "Bill Hader",
+        "Quinta Brunson",
+        "Bowen Yang",
+        "America Ferrera",
+        "Xochitl Gomez",
+        "Tiago Martinez",
+        "Paula Pell",
+        "Tituss Burgess",
+        "Giancarlo Esposito"
       ],
-      "synopsis": "In the coastal community, love blooms against crashing waves, only to be destroyed by an act of treachery. What follows is a relentless quest for vengeance that threatens to consume everyone in its wake.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Magudam_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/magudam",
-      "poster_path": "posters/magudam-73ed85ad0a354f23.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/magudam-73ed85ad0a354f23.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "A clever cat brings chaos and mischief to a pair of siblings struggling with their move to a new town.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250702_TheCatInTheHat_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-cat-in-the-hat",
+      "poster_path": "posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "batwara-1947",
-      "slug": "batwara-1947",
-      "name": "Batwara 1947",
-      "release_date": "14 August 2026",
+      "id": "sayang-sayang",
+      "slug": "sayang-sayang",
+      "name": "Sayang Sayang",
+      "release_date": "05 November 2026",
       "genres": [
         "Drama"
       ],
       "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Tang Hsiang-Chu",
+      "cast": [
+        "Mhia Firdaus",
+        "Nandagopall Mohan",
+        "Sasha Tang",
+        "Lee Lee-Zen",
+        "Jo Kukathas",
+        "Ong Ai Leng",
+        "Farah Ahmad",
+        "Amir Ahnaf",
+        "Khir Rahman"
+      ],
+      "synopsis": "Set against the backdrop of Malaysia`s East Coast, the film follows three deaf youths from different backgrounds, Ajay, Mina and San San, as they navigate identity, dreams and their place in the world. Bound by family, community and love, their stories unfold into a moving portrait of acceptance, understanding and human connection across cultural and social differences.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261102_SayangSayang_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/sayang-sayang",
+      "poster_path": "posters/sayang-sayang-46301d758f3b17ac.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sayang-sayang-46301d758f3b17ac.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ramayana-rise-of-a-legend-tamil",
+      "slug": "ramayana-rise-of-a-legend-tamil",
+      "name": "Ramayana: Rise of A Legend (Tamil)",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Fantasy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Ravi Dubey",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Vivek Oberoi"
+      ],
+      "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260929_Ramayana_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
+      "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ramayana-rise-of-a-legend-hindi",
+      "slug": "ramayana-rise-of-a-legend-hindi",
+      "name": "Ramayana: Rise of A Legend (Hindi)",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Fantasy"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Ravi Dubey",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Vivek Oberoi"
+      ],
+      "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261028_RamayanaRiseofALegendHindi_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-hindi",
+      "poster_path": "posters/ramayana-rise-of-a-legend-hindi-d06880ed356e97f7.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-hindi-d06880ed356e97f7.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "hachan-shake-your-booty",
+      "slug": "hachan-shake-your-booty",
+      "name": "Ha-Chan, Shake Your Booty!",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "2 hr 2 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Josef Kubota Wladyka",
+      "cast": [
+        "Rinko Kikuchi",
+        "Alberto Guerra",
+        "1Alejandro Edda"
+      ],
+      "synopsis": "Haru and Luis love competing in Tokyo's ballroom dance scene, but after tragedy strikes, Haru withdraws into isolation. When friends coax her back to the studio, she develops an infatuation with the new instructor.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260828_Ha-ChanShakeYourBooty_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hachan-shake-your-booty",
+      "poster_path": "posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "godzilla-minus-zero",
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Takashi Yamazaki",
+      "cast": [
+        "Ryûnosuke Kamiki",
+        "Minami Hamabe",
+        "Miou Tanaka"
+      ],
+      "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GodzillaMinusZero_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/godzilla-minus-zero",
+      "poster_path": "posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "baga",
+      "slug": "baga",
+      "name": "Baga",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ariff Zulkarnain",
+      "cast": [
+        "Amir Ahnaf",
+        "Amirah Razak",
+        "Wan Hanafi Su"
+      ],
+      "synopsis": "Set in a conservative seaside village on Malaysia`s East Coast, the film follows Jani and Melur, two young lovers trapped between inherited realities and dreams of escape. When an unexpected pregnancy forces them into a difficult choice, Jani turns to the drug trade in a desperate attempt to secure their future. As love collides with addiction, poverty, and tradition, the couple must confront the cost of survival in a community where opportunities are scarce and every choice carries consequences.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261025_BagaEsokUntukSiapa_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/baga",
+      "poster_path": "posters/baga-d329eab7b49a8cdd.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/baga-d329eab7b49a8cdd.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "kudrat-1968-high-council",
+      "slug": "kudrat-1968-high-council",
+      "name": "Kudrat 1968: High Council",
+      "release_date": "29 October 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Zulaikha Zakaria, Khairi Asyraf",
+      "cast": [
+        "Zarif Ghazzi",
+        "Mierul Aiman",
+        "Dai Fuad",
+        "Akmal Asyraf",
+        "Chech Harith",
+        "Evertts Gomes",
+        "Zamarul Hisham"
+      ],
+      "synopsis": "Apabila Abbas kembali ke KUDRAT, sekolah itu dikepung pihak berkuasa secara mengejut berikutan kematian seorang pelajar yang telah lama disembunyikan oleh pihak pengurusan. Ketegangan antara pelajar elit dan pelajar biasiswa semakin memuncak. Ketika Piji nekad untuk menjatuhkan Pa, Abbas dan Kuda pula berjuang untuk menegakkan keadilan, sekaligus membongkar rahsia gelap yang mengancam seluruh institusi tersebut.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261015_Kudrat1968HighCouncil_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kudrat-1968-high-council",
+      "poster_path": "posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "slug": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "name": "Crayon Shinchan Movie: Spooky! My Yokai Vacation",
+      "release_date": "22 October 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Masaki Watanabe",
+      "cast": [
+        "Yumiko Kobayashi",
+        "Miki Narahashi",
+        "Toshiyuki Morikawa",
+        "Satomi Koorogi",
+        "Cho",
+        "Kikumi Umeda",
+        "Yoshimasa Hosoya"
+      ],
+      "synopsis": "One summer, mysterious supernatural phenomena begin appearing all across Japan, capturing the nation’s attention. Amid all the commotion, the Nohara family sets off for Akita Prefecture to visit Hiroshi’s hometown during their summer vacation. Unbeknownst to them, a suspicious figure watches them from the shadows of the garden. Looking forward to their long-awaited homecoming and the local fireworks festival, the Noharas spend a peaceful time at Grandpa Ginnosuke’s house. But the morning after they arrive in Akita, something inexplicable happens. Their room is mysteriously covered with flyers advertising “Obake-tion Village.” Excited by the promise of “All-you-can-eat Chocobi!”, Shinnosuke eagerly begs his family to take him there, and the Noharas decide to visit. As they travel through the ever-changing countryside of Akita, they stumble upon the forbidden entrance to the hidden Land of Yokai, a place no human is meant to enter. After wandering into the Land of Yokai, Hiroshi and Misae are exposed as humans. As punishment, their “butt-balls” are stolen, transforming them into yokai themselves! Worse still, anyone who loses their butt-balls doesn’t just become a yokai, they also gradually lose all memories of their life as a human.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_CrayonShinchantheMovieSpookyMyYokaiVacati_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "poster_path": "posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "clayface",
+      "slug": "clayface",
+      "name": "Clayface",
+      "release_date": "22 October 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
         "ENG"
       ],
       "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Rajkumar Santoshi",
+      "subtitles": [],
+      "classification": "18",
+      "director": "James Watkins",
       "cast": [
-        "Sunny Deol",
-        "Preity Zinta",
-        "Shabana Azmi",
-        "Karan Deol",
-        "Ali Fazal",
-        "Abhimanyu Singh"
+        "Tom Rhys Harries",
+        "Eddie Marsan",
+        "Max Minghella",
+        "Naomi Ackie"
       ],
-      "synopsis": "During the 1947 partition of India, Sikander Mirza and his family are allotted an abandoned home after fleeing to Pakistan as refugees. Their new beginning is disrupted when they discover Mai, an elderly Hindu woman who refuses to leave, insisting the house is rightfully hers. As Sikander tries to force her out, the two are drawn into an unexpected, tense standoff that forces both to confront loss, displacement, and shared humanity amid one of history`s most turbulent upheavals.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Batwara1947_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/batwara-1947",
-      "poster_path": "posters/batwara-1947-0ae579893a6c3a7a.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/batwara-1947-0ae579893a6c3a7a.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "A shape-shifting creature made of magical clay haunts Gotham City, alternating between villain and ally of Batman. Multiple tragic figures have taken on the Clayface mantle over the years.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260423_Clayface_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/clayface",
+      "poster_path": "posters/clayface-dfb70b94bd4dffda.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/clayface-dfb70b94bd4dffda.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "awarapan-2",
-      "slug": "awarapan-2",
-      "name": "Awarapan 2",
-      "release_date": "14 August 2026",
+      "id": "train-to-busan-10th-anniversary",
+      "slug": "train-to-busan-10th-anniversary",
+      "name": "Train to Busan 10th Anniversary",
+      "release_date": "03 September 2026",
       "genres": [
-        "Action"
+        "Horror"
       ],
       "spoken_languages": [
         "ENG"
@@ -351,26 +518,26 @@
         "BM"
       ],
       "classification": "18",
-      "director": "Nitin Kakkar",
+      "director": "Yeon Sang-ho",
       "cast": [
-        "Emraan Hashmi",
-        "Shabana Azmi",
-        "Disha Patani"
+        "Gong Yoo",
+        "Jung Yu-mi",
+        "Ma Dong-seok"
       ],
-      "synopsis": "Shivam returns to the crime world, where his path forward demands redemption, love, and sacrifice. As relationships deepen and conflicts intensify, every choice tests his resolve and shapes his destiny.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Awarapan2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/awarapan-2",
-      "poster_path": "posters/awarapan-2-a06a581dd95219c4.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/awarapan-2-a06a581dd95219c4.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "While a zombie virus breaks out in South Korea, passengers struggle to survive on the train from Seoul to Busan. Train To Busan is pulling into cinemas again to celebrate its 10th Anniversary!",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_TraintoBusan10thAnniversary_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/train-to-busan-10th-anniversary",
+      "poster_path": "posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
     },
     {
-      "id": "yang-lain-boleh-hilang-asal-kau-jangan",
-      "slug": "yang-lain-boleh-hilang-asal-kau-jangan",
-      "name": "Yang Lain Boleh Hilang Asal Kau Jangan",
-      "release_date": "13 August 2026",
+      "id": "tikus",
+      "slug": "tikus",
+      "name": "Tikus",
+      "release_date": "03 September 2026",
       "genres": [
-        "Family"
+        "Mystery"
       ],
       "spoken_languages": [
         "ENG"
@@ -380,24 +547,26 @@
         "BM"
       ],
       "classification": "13",
-      "director": "Kuntz Agus",
+      "director": "Ellina Abdul Majid",
       "cast": [
-        "Lulu Tobing",
-        "Ibnu Jamil",
-        "Yasmin Napper"
+        "Qiu Qatina",
+        "Nicholas Chin",
+        "Fattah Fawzy",
+        "Harris Andria",
+        "Iski Senna"
       ],
-      "synopsis": "Kesha is faced with a difficult choice: continue her education abroad or return home to accompany her mother whose memory is fading.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260804_YangLainBolehHilangAsalKauJangan_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/yang-lain-boleh-hilang-asal-kau-jangan",
-      "poster_path": "posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "A group of guests attending a healing programme at a resort becomes stranded when heavy rain cuts off all routes out. The situation worsens when it is revealed that there is a murderer among them.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Tikus_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/tikus",
+      "poster_path": "posters/tikus-d1d459772c0c09c9.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tikus-d1d459772c0c09c9.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
     },
     {
-      "id": "the-end-of-oak-street",
-      "slug": "the-end-of-oak-street",
-      "name": "The End Of Oak Street",
-      "release_date": "13 August 2026",
+      "id": "pelangi-di-mars",
+      "slug": "pelangi-di-mars",
+      "name": "Pelangi di Mars",
+      "release_date": "03 September 2026",
       "genres": [
         "Science Fiction"
       ],
@@ -408,140 +577,58 @@
       "subtitles": [
         "BM"
       ],
-      "classification": "13",
-      "director": "David Robert Mitchell",
-      "cast": [
-        "Anne Hathaway",
-        "Ewan McGregor"
-      ],
-      "synopsis": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, a family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260327_TheEndOfOakStreet_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-end-of-oak-street",
-      "poster_path": "posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "perumahan-ladda-land",
-      "slug": "perumahan-ladda-land",
-      "name": "Perumahan Ladda Land",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Awi Suryadi",
-      "cast": [
-        "Titi Kamal",
-        "Andri Mashadi",
-        "Anantya Rezky Kirana"
-      ],
-      "synopsis": "To provide a better life for his wife and children, Tomy takes out a mortgage to buy his dream home. This happiness doesn't last long. Since moving into the new housing complex, his family has been terrorized by various unnatural occurrences. Mysterious whispers, terrifying apparitions and dark secrets lurking within the complex threaten their safety.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260812_PerumahanLaddaLand_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/perumahan-ladda-land",
-      "poster_path": "posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "kung-fu-soccer",
-      "slug": "kung-fu-soccer",
-      "name": "Kung Fu Soccer",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Sports"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Stephen Chow",
-      "cast": [
-        "Zhang Xiaofei",
-        "Dilraba Dilmurat",
-        "Lay Zhang",
-        "Takeru Satoh",
-        "Carina Lau"
-      ],
-      "synopsis": "The film follows the journey of a fictional Chinese women's soccer team called \"Emei\" as they competes in an ultimate Soccer tournament.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260715_KungFuSoccer_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kung-fu-soccer",
-      "poster_path": "posters/kung-fu-soccer-b96efded35d4f245.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kung-fu-soccer-b96efded35d4f245.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "katseye-wild-hearts",
-      "slug": "katseye-wild-hearts",
-      "name": "KATSEYE: WILD HEARTS",
-      "release_date": "12 August 2026",
-      "genres": [
-        "Concert"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "",
-      "cast": [],
-      "synopsis": "Two-time GRAMMY®-nominated global girl group KATSEYE is coming to cinemas worldwide with a special theatrical release ahead of their third EP, WILD. KATSEYE: WILD HEARTS is a captivating journey into the group's bold new era while celebrating the fans who helped make it possible. Featuring never-before-seen footage, EYEKONS fan videos, and intimate interviews from the group members, the film explores the powerful bond between KATSEYE and their global fandom. A love letter to the EYEKONS who helped build this movement, KATSEYE: WILD HEARTS reveals why this group's story is only just beginning. From the intense pressure of Dream Academy to chart-topping viral success, audiences experience the highs, setbacks, sacrifices, and breakthrough moments that transformed KATSEYE on their path to global pop stardom. Praised by outlets including The New York Times, Vogue, Rolling Stone, and Billboard, KATSEYE has earned acclaim for their relentless dedication to their craft and electrifying live performances. As one of pop's most exciting emerging global acts, the group continues to solidify its place as a worldwide force. From the same team that created Netflix’s POP STAR ACADEMY, KATSEYE: WILD HEARTS is produced by Interscope Films and Boardwalk Pictures, in partnership with HYBE X GEFFEN, and directed by Nadia Hallgren",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260713_KATSEYEWILDHEARTS_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/katseye-wild-hearts",
-      "poster_path": "posters/katseye-wild-hearts-ecf7f0c65c4c6ca2.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/katseye-wild-hearts-ecf7f0c65c4c6ca2.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "gdn",
-      "slug": "gdn",
-      "name": "G.D.N",
-      "release_date": "07 August 2026",
-      "genres": [
-        "Biography"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
       "classification": "P12",
-      "director": "Krishnakumar Ramkumar",
+      "director": "Upie Guava",
       "cast": [
-        "Madhavan",
-        "Sathyaraj",
-        "Jayaram",
-        "Yogibabu",
-        "Dushara Vijayan"
+        "Messi Gusti",
+        "Lutesha",
+        "Rio Dewanto",
+        "Livy Renata",
+        "Bimo Kusumo",
+        "Kristo Immanuel"
       ],
-      "synopsis": "GDN captures the struggles, resilience and vision of legendary inventor G. D. Naidu as his groundbreaking innovations challenged powerful institutions in a rapidly changing India.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GDN_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/gdn",
-      "poster_path": "posters/gdn-6fdc5f2b764a70e8.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gdn-6fdc5f2b764a70e8.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "Pelangi is an Indonesian child born on Mars. Together with her robot friends, she embarks on a great journey that will determine the future of Earth.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_PelangidiMars_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/pelangi-di-mars",
+      "poster_path": "posters/pelangi-di-mars-30080897fb82c874.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/pelangi-di-mars-30080897fb82c874.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
     },
     {
-      "id": "dc",
-      "slug": "dc",
-      "name": "DC",
-      "release_date": "07 August 2026",
+      "id": "operasi-pesta-copet",
+      "slug": "operasi-pesta-copet",
+      "name": "Operasi Pesta Copet",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Edy Khemod",
+      "cast": [
+        "Kristo Immanuel",
+        "Zulfa Maharani",
+        "Kawai Labiba",
+        "Iqbaal Ramadhan"
+      ],
+      "synopsis": "Four youngsters, including a woman, are chasing their next big scheme. They plan a massive pickpocketing operation in the middle of Pestapora, a crowded and lively local music festival.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_OperasiPestaCopet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/operasi-pesta-copet",
+      "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "onslaught",
+      "slug": "onslaught",
+      "name": "Onslaught",
+      "release_date": "03 September 2026",
       "genres": [
         "Action"
       ],
@@ -553,24 +640,85 @@
         "BM"
       ],
       "classification": "18",
-      "director": "Arun Matheeswaran",
+      "director": "Adam Wingard",
       "cast": [
-        "Lokesh Kanagaraj",
-        "Wamiqa Gabbi",
-        "Sanjana."
+        "Adria Arjona",
+        "Dan Stevens",
+        "Eric Wareheim",
+        "Drew Starkey"
       ],
-      "synopsis": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stakes in their fight.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260805_DC_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/dc",
-      "poster_path": "posters/dc-d866b14a02d53fde.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dc-d866b14a02d53fde.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/onslaught",
+      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
     },
     {
-      "id": "tiket-sehala",
-      "slug": "tiket-sehala",
-      "name": "Tiket Sehala",
-      "release_date": "06 August 2026",
+      "id": "fall-2-deadpoint",
+      "slug": "fall-2-deadpoint",
+      "name": "Fall 2: Deadpoint",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Michael Spierig, Peter Spierig",
+      "cast": [
+        "Virginia Gardner",
+        "Grace Caroline Currey",
+        "Harriet Slater"
+      ],
+      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
+      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "cerita-lila",
+      "slug": "cerita-lila",
+      "name": "Cerita Lila",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Bobby Prasetyo",
+      "cast": [
+        "Lutesha",
+        "Shareefa Daanish",
+        "Myesha Lin",
+        "Firzanah Alya",
+        "Sara Wijayant"
+      ],
+      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
+      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "special-spiderman-brand-new-day",
+      "slug": "special-spiderman-brand-new-day",
+      "name": "(SPECIAL) Spider-Man: Brand New Day",
+      "release_date": "28 August 2026",
       "genres": [
         "Action"
       ],
@@ -582,175 +730,22 @@
         "BM"
       ],
       "classification": "13",
-      "director": "RAHILA ALI",
+      "director": "Destin Daniel Cretton",
       "cast": [
-        "NOKI K-CLIQUE",
-        "AINEE MUSTAFA",
-        "JAA SUZURAN",
-        "SHARIFAH SAKINAH",
-        "HYUNJUN SUK",
-        "HA JU YOUNG"
+        "Tom Holland",
+        "Zendaya",
+        "Sadie Sink",
+        "Jacob Batalon",
+        "Mark Ruffalo",
+        "Jon Bernthal",
+        "Michael Mando"
       ],
-      "synopsis": "TIKET SEHALA takes audiences on a dark and gripping journey into the lives of a group of Malaysia workers trapped in a brutal human trafficking network in South Korea. Alif, Putri and Taqy become victims of a ruthless syndicate that exploits people's desperation and vulnerable circumstances for its own gain.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260721_TiketSehala_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/tiket-sehala",
-      "poster_path": "posters/tiket-sehala-6b813b6ceda145e3.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tiket-sehala-6b813b6ceda145e3.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "the-irregular-at-magic-high-school-the-movie",
-      "slug": "the-irregular-at-magic-high-school-the-movie",
-      "name": "The Irregular at Magic High School THE MOVIE",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Jimmy Stone",
-      "cast": [
-        "Saori Hayami",
-        "Yuichi Nakamura",
-        "Ai Kayano",
-        "Chiwa Saito",
-        "Daisuke Ono",
-        "Emiri Kato",
-        "Kiyono Yasuno",
-        "Maaya Uchida",
-        "Shion Wakayama",
-        "Shuichiro Umeda"
-      ],
-      "synopsis": "It is the year 2096. Almost a century has passed since magic was established as actual technology. A pair of siblings were about to enter the winter season of their second year in high school. Tatsuya, the older brother, bears a fatal flaw in his magic abilities. Meanwhile, the beautiful and intelligent, perfect younger sister, Miyuki, has an unmatched magical talent. An irregular and a star student. Despite their differences, the pair of siblings were living alongside each other in harmony. That is, until they received a certain letter... The letter contained an invitation to the New Year's Banquet, to be hosted at the Yotsuba Clan's headmanor. The Head of the Yotsuba Clan, Maya Yotsuba, and the heads of each family of the Fours will be in attendance... There, the next Head of the Yotsuba Clan will be announced, and a shocking truth will be revealed.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260722_TheIrregularatMagicHighSchoolTHEMOVIE_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-irregular-at-magic-high-school-the-movie",
-      "poster_path": "posters/the-irregular-at-magic-high-school-the-movie-7004c32a5f81bccb.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-irregular-at-magic-high-school-the-movie-7004c32a5f81bccb.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "siccin-9",
-      "slug": "siccin-9",
-      "name": "Siccin 9",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Alper Mestci",
-      "cast": [
-        "Burcu Almeman",
-        "Fahrettin Avci",
-        "Buse Kayali"
-      ],
-      "synopsis": "An ancient curse awakened by a mother's scream has waited in silence for decades. When her grandson crosses the threshold of his father's home, the cycle of darkness begins anew.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Siccin9_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/siccin-9",
-      "poster_path": "posters/siccin-9-c1147de1668cf3bd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/siccin-9-c1147de1668cf3bd.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "possessed",
-      "slug": "possessed",
-      "name": "Possessed",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Kasidej Sundararjun",
-      "cast": [
-        "Kasidej Sundararjun",
-        "Thanadon Buarabat"
-      ],
-      "synopsis": "Nut, a young nurse, returns to her hometown to care for her recovering mother, but she encounters a terrifying case that involves Mac, a boy who is believed to be possessed.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Possessed_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/possessed",
-      "poster_path": "posters/possessed-7456ef7dad8c72e6.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/possessed-7456ef7dad8c72e6.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "irumbuth-thottam",
-      "slug": "irumbuth-thottam",
-      "name": "Irumbuth Thottam",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Jaydev Jayakumar",
-      "cast": [
-        "Irfan Zaini",
-        "Logavarman",
-        "Marie Dashani",
-        "Mohana Raj",
-        "Dhurgaashini",
-        "Vino Shan"
-      ],
-      "synopsis": "Police officers Rahim(Irfan Zaini) and Easwaran(Logavarman) begin investigating the disappearance of 15-year-old student in the town of Sri Tebong. As the investigation unfolds, they uncover hidden secrets, unexpected connections, and dark truths buried within the community and the mysteries hidden behind ordinary lives.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260708_IRUMBUTHTHOTTAM_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/irumbuth-thottam",
-      "poster_path": "posters/irumbuth-thottam-7d6b2db14c383a2f.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/irumbuth-thottam-7d6b2db14c383a2f.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "above-below",
-      "slug": "above-below",
-      "name": "Above & Below",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Thriller"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Jesse V. Johnson",
-      "cast": [
-        "Ramiro Alonso",
-        "Antonio Banderas",
-        "Ryan Bertroche"
-      ],
-      "synopsis": "Friends embark on a dream vacation of parties and diving, but their trip takes a terrifying turn when criminals attack them at sea.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260803_AboveBelow_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/above-below",
-      "poster_path": "posters/above-below-000dac67ae045af4.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/above-below-000dac67ae045af4.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
+      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260619_SPECIALSpider-ManBrandNewDay_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/special-spiderman-brand-new-day",
+      "poster_path": "posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]
 }
