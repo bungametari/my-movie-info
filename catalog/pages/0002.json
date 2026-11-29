@@ -1,6 +1,34 @@
 {
   "movies": [
     {
+      "id": "the-age-of-goodbyes",
+      "slug": "the-age-of-goodbyes",
+      "name": "The Age of Goodbyes",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Edmund Yeo",
+      "cast": [
+        "Vivian Sung",
+        "Stanley Yau",
+        "Liu Tzu-Chuan",
+        "Li Xuan Siow"
+      ],
+      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
+      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "paket-santet",
       "slug": "paket-santet",
       "name": "Paket Santet",
@@ -713,39 +741,6 @@
       "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "special-spiderman-brand-new-day",
-      "slug": "special-spiderman-brand-new-day",
-      "name": "(SPECIAL) Spider-Man: Brand New Day",
-      "release_date": "28 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Destin Daniel Cretton",
-      "cast": [
-        "Tom Holland",
-        "Zendaya",
-        "Sadie Sink",
-        "Jacob Batalon",
-        "Mark Ruffalo",
-        "Jon Bernthal",
-        "Michael Mando"
-      ],
-      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260619_SPECIALSpider-ManBrandNewDay_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/special-spiderman-brand-new-day",
-      "poster_path": "posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]
 }

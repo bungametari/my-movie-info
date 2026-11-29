@@ -1,6 +1,39 @@
 {
   "movies": [
     {
+      "id": "special-spiderman-brand-new-day",
+      "slug": "special-spiderman-brand-new-day",
+      "name": "(SPECIAL) Spider-Man: Brand New Day",
+      "release_date": "28 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Sadie Sink",
+        "Jacob Batalon",
+        "Mark Ruffalo",
+        "Jon Bernthal",
+        "Michael Mando"
+      ],
+      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260619_SPECIALSpider-ManBrandNewDay_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/special-spiderman-brand-new-day",
+      "poster_path": "posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
       "id": "peluru-senja-the-ghost-and-the-gun",
       "slug": "peluru-senja-the-ghost-and-the-gun",
       "name": "Peluru Senja (The Ghost And The Gun)",
@@ -728,41 +761,6 @@
       "source_url": "https://www.gsc.com.my/movie/insidious-out-of-the-further",
       "poster_path": "posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "slug": "chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "name": "Chiikawa the Movie: The Secret of the Mermaid Isla",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Kei Oikawa",
-      "cast": [
-        "Haruka Aoki",
-        "Makoto Tanaka",
-        "Ari Ozawa",
-        "Yuka Iguchi",
-        "Takayuki Asai",
-        "Yuma Uchida",
-        "Miyuri Shimabukuro",
-        "Momo Harumi",
-        "Tsuguo Mogami"
-      ],
-      "synopsis": "Hachiware and his friends find a brochure promising rewards and free food on a \"special island\". Lured by the offers, they board with skeptical sea otters and arrive at the mysterious island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260804_ChiikawatheMovieTheSecretoftheMermaidIsla_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/chiikawa-the-movie-the-secret-of-the-mermaid-isla",
-      "poster_path": "posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chiikawa-the-movie-the-secret-of-the-mermaid-isla-9210d4df3ec28e33.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]

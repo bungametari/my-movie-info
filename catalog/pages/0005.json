@@ -1,6 +1,35 @@
 {
   "movies": [
     {
+      "id": "evil-dead-burn",
+      "slug": "evil-dead-burn",
+      "name": "Evil Dead Burn",
+      "release_date": "09 July 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Sébastien Vanicek",
+      "cast": [
+        "Luciane Buchanan",
+        "Hunter Doohan",
+        "Souheila Yacoub"
+      ],
+      "synopsis": "After the loss of her husband, a woman seeks solace with her in-laws. As one by one they transform into deadites, she comes to discover that the vows she took in life - survive even in death.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260422_EvilDeadBurn_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/evil-dead-burn",
+      "poster_path": "posters/evil-dead-burn-c80758e8c9731cc2.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/evil-dead-burn-c80758e8c9731cc2.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
       "id": "minions-monsters",
       "slug": "minions-monsters",
       "name": "Minions & Monsters",

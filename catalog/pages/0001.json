@@ -592,6 +592,33 @@
       "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
+      "id": "fff26-arco",
+      "slug": "fff26-arco",
+      "name": "(FFF26) Arco",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "FRN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Ugo Bienvenu",
+      "cast": [
+        "Margot Ringard Oldra",
+        "Oscar Tresanini",
+        "Nathanaël Perrot"
+      ],
+      "synopsis": "In 2075, a girl witnesses a mysterious boy in a rainbow suit fall from the sky. He comes from an idyllic far future where time travel is possible. She shelters him and will do whatever it takes to help him return to his time.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261022_FFF26Arco_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fff26-arco",
+      "poster_path": "posters/fff26-arco-10f23184b6790384.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fff26-arco-10f23184b6790384.jpg",
+      "first_seen_at": "2026-11-29T19:17:02Z"
+    },
+    {
       "id": "detective-conan-the-counterfeit-case-of-ultra-30",
       "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
       "name": "Detective Conan: The Counterfeit Case of Ultra 30",
@@ -675,34 +702,6 @@
       "source_url": "https://www.gsc.com.my/movie/bisikan",
       "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-age-of-goodbyes",
-      "slug": "the-age-of-goodbyes",
-      "name": "The Age of Goodbyes",
-      "release_date": "12 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "Edmund Yeo",
-      "cast": [
-        "Vivian Sung",
-        "Stanley Yau",
-        "Liu Tzu-Chuan",
-        "Li Xuan Siow"
-      ],
-      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
-      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]
