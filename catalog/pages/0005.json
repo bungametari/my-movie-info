@@ -1,6 +1,35 @@
 {
   "movies": [
     {
+      "id": "moana",
+      "slug": "moana",
+      "name": "Moana",
+      "release_date": "09 July 2026",
+      "genres": [
+        "Adventure"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Thomas Kail",
+      "cast": [
+        "Catherine Laga'aia",
+        "Dwayne Johnson",
+        "John Tui"
+      ],
+      "synopsis": "Live-action adaptation of the 2016 Disney animated film 'Moana'.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/251118_Moana_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/moana",
+      "poster_path": "posters/moana-023665bbf1acfe4e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/moana-023665bbf1acfe4e.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
       "id": "evil-dead-burn",
       "slug": "evil-dead-burn",
       "name": "Evil Dead Burn",

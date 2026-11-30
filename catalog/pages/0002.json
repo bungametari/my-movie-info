@@ -1,6 +1,36 @@
 {
   "movies": [
     {
+      "id": "bisikan",
+      "slug": "bisikan",
+      "name": "Bisikan",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "OPIE ZAMI",
+      "cast": [
+        "IMAN ZULKARNAIN",
+        "VANIDAH IMRAN",
+        "AZHAN RANI",
+        "FATIN AFEEFA",
+        "PUTERI RAYANNA RAYQA HERDA",
+        "ALTIMET"
+      ],
+      "synopsis": "A young man haunted by past trauma and hated by his father begins to experience disturbing whispers and horrifying visions in an old mansion. As he struggles to save his family, he becomes trapped between reality and his own imagination.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_Bisikan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan",
+      "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "the-age-of-goodbyes",
       "slug": "the-age-of-goodbyes",
       "name": "The Age of Goodbyes",
@@ -709,37 +739,6 @@
       "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
       "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "cerita-lila",
-      "slug": "cerita-lila",
-      "name": "Cerita Lila",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Bobby Prasetyo",
-      "cast": [
-        "Lutesha",
-        "Shareefa Daanish",
-        "Myesha Lin",
-        "Firzanah Alya",
-        "Sara Wijayant"
-      ],
-      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
-      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z"
     }
   ]
