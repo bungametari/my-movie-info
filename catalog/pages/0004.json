@@ -1,6 +1,67 @@
 {
   "movies": [
     {
+      "id": "make-zhonghe-great-again",
+      "slug": "make-zhonghe-great-again",
+      "name": "Make Zhonghe Great Again",
+      "release_date": "20 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Dong Runnian",
+      "cast": [
+        "Zhang Ruoyun",
+        "Bai Ke",
+        "Gao Ye",
+        "Da Peng"
+      ],
+      "synopsis": "When Liu Ben crosses paths with an unexpected partner, Ma Jie, the two unlikely underdogs join forces to navigate the challenges of the modern workplace. Through a series of bold and unconventional moves, they set out to uncover the hidden rules behind climbing the corporate ladder. Together, this perfectly mismatched duo attempts to crack the code to success and beat the system at its own game.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260817_MakeZhongheGreatAgain_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/make-zhonghe-great-again",
+      "poster_path": "posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
+      "id": "kulyas-2",
+      "slug": "kulyas-2",
+      "name": "Kulyas 2",
+      "release_date": "20 August 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Yunus Sevik",
+      "cast": [
+        "Seda Basayvaz",
+        "Can Yavuz",
+        "Muharrem Findicak",
+        "Cihan Yildiz",
+        "Gul Arslan"
+      ],
+      "synopsis": "Helen performs forbidden spells to win back her lover, unknowingly awakening the ancient curse of the Kulyas jinn. Set across Istanbul, Kars, and the U.S., she must fight terrifying forces to end the dark legacy threatening her bloodline.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260817_Kulyas2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kulyas-2",
+      "poster_path": "posters/kulyas-2-39ee255bb7b056ec.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kulyas-2-39ee255bb7b056ec.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
       "id": "insidious-out-of-the-further",
       "slug": "insidious-out-of-the-further",
       "name": "Insidious: Out of The Further",
@@ -705,69 +766,6 @@
       "source_url": "https://www.gsc.com.my/movie/the-odyssey",
       "poster_path": "posters/the-odyssey-1765b6af734ab9c9.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-odyssey-1765b6af734ab9c9.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "special-the-odyssey",
-      "slug": "special-the-odyssey",
-      "name": "(SPECIAL) The Odyssey",
-      "release_date": "16 July 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "NA",
-      "director": "Christopher Nolan",
-      "cast": [
-        "Jon Bernthal",
-        "Anne Hathaway",
-        "Matt Damon",
-        "Tom Holland",
-        "Zendaya",
-        "Robert Pattinson",
-        "Charlize Theron",
-        "Elliot Page",
-        "Mia Goth",
-        "Lupita Nyong'o",
-        "Benny Safdie",
-        "Cosmo Jarvis"
-      ],
-      "synopsis": "Follows Odysseus in his perilous journey home after the Trojan War, showcasing his encounters with Polyphemus, the Sirens, Circe, and finishing with his reunion with his wife, Penelope.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260630_SPECIALTheOdyssey_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/special-the-odyssey",
-      "poster_path": "posters/special-the-odyssey-194e64050177825f.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-the-odyssey-194e64050177825f.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "doraemon-the-movie-nobita-and-the-castle-of-the-u",
-      "slug": "doraemon-the-movie-nobita-and-the-castle-of-the-u",
-      "name": "Doraemon the Movie: Nobita and the castle of the u",
-      "release_date": "16 July 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Doraemon the Movie: Nobita and the castle of the u at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260713_DoraemontheMovieNobitaandthecastleoftheu_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/doraemon-the-movie-nobita-and-the-castle-of-the-u",
-      "poster_path": "posters/doraemon-the-movie-nobita-and-the-castle-of-the-u-cad09ded88ce5f2b.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/doraemon-the-movie-nobita-and-the-castle-of-the-u-cad09ded88ce5f2b.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z"
     }
   ]

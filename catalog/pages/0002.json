@@ -1,6 +1,62 @@
 {
   "movies": [
     {
+      "id": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "name": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Fumiharu Kamanaka",
+      "cast": [
+        "Minami Takayama",
+        "Kappei Yamaguchi",
+        "Akemi Okamura",
+        "Rikiya Koyama",
+        "Ryo Horikawa"
+      ],
+      "synopsis": "Japan is buzzing over the release of a brand-new 10,000-yen note featuring Touto Tower. Amid the excitement, Conan, the Detective Boys, Dr. Agasa, Ran and Sonoko set off on a tour of the Japan Banknote Printing Bureau’s factory in Nagano. Meanwhile, the Metropolitan Police Department has called together Superintendent Kuroda, Megure, Sato, Takagi and the rest of Division One, along with Yuya Kazami and his team from Public Security. Document examiner Toko Satomi has confirmed that a new 10,000-yen note recovered from a murder Sato and Takagi were investigating is a fake, and a task force is promptly set up. As it is the 30th counterfeit note ever discovered in Japan, the investigation is codenamed “Case No. 30”, and the forgery itself is dubbed “Ultra 30”.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261110_DetectiveConanTheCounterfeitCaseofUltra30_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/detective-conan-the-counterfeit-case-of-ultra-30",
+      "poster_path": "posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan-desa-gringsing",
+      "slug": "bisikan-desa-gringsing",
+      "name": "Bisikan Desa Gringsing",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 49 mins",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ivander Tedjasukmana",
+      "cast": [
+        "Aghniny Haque",
+        "Surya Saputra",
+        "Fatma Faisal Nahdi"
+      ],
+      "synopsis": "Hesti searches for her missing father in a cursed village haunted by Fatimah, a murdered woman seeking revenge. She discovers dark secrets, survives the spirit’s wrath, and escapes while the true killers face fatal justice.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261116_BisikanDesaGrinsing_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan-desa-gringsing",
+      "poster_path": "posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "bisikan",
       "slug": "bisikan",
       "name": "Bisikan",
@@ -680,65 +736,6 @@
       "source_url": "https://www.gsc.com.my/movie/operasi-pesta-copet",
       "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "onslaught",
-      "slug": "onslaught",
-      "name": "Onslaught",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Adam Wingard",
-      "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim",
-        "Drew Starkey"
-      ],
-      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/onslaught",
-      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "fall-2-deadpoint",
-      "slug": "fall-2-deadpoint",
-      "name": "Fall 2: Deadpoint",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Thriller"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Michael Spierig, Peter Spierig",
-      "cast": [
-        "Virginia Gardner",
-        "Grace Caroline Currey",
-        "Harriet Slater"
-      ],
-      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
-      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z"
     }
   ]

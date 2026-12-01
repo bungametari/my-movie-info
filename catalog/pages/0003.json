@@ -1,6 +1,65 @@
 {
   "movies": [
     {
+      "id": "onslaught",
+      "slug": "onslaught",
+      "name": "Onslaught",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Adam Wingard",
+      "cast": [
+        "Adria Arjona",
+        "Dan Stevens",
+        "Eric Wareheim",
+        "Drew Starkey"
+      ],
+      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/onslaught",
+      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
+      "id": "fall-2-deadpoint",
+      "slug": "fall-2-deadpoint",
+      "name": "Fall 2: Deadpoint",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Michael Spierig, Peter Spierig",
+      "cast": [
+        "Virginia Gardner",
+        "Grace Caroline Currey",
+        "Harriet Slater"
+      ],
+      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
+      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z"
+    },
+    {
       "id": "cerita-lila",
       "slug": "cerita-lila",
       "name": "Cerita Lila",
@@ -702,67 +761,6 @@
       "source_url": "https://www.gsc.com.my/movie/malay-dub-paw-patrol-the-dino-movie",
       "poster_path": "posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/malay-dub-paw-patrol-the-dino-movie-d6d5a4e31f272c54.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "make-zhonghe-great-again",
-      "slug": "make-zhonghe-great-again",
-      "name": "Make Zhonghe Great Again",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Dong Runnian",
-      "cast": [
-        "Zhang Ruoyun",
-        "Bai Ke",
-        "Gao Ye",
-        "Da Peng"
-      ],
-      "synopsis": "When Liu Ben crosses paths with an unexpected partner, Ma Jie, the two unlikely underdogs join forces to navigate the challenges of the modern workplace. Through a series of bold and unconventional moves, they set out to uncover the hidden rules behind climbing the corporate ladder. Together, this perfectly mismatched duo attempts to crack the code to success and beat the system at its own game.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_MakeZhongheGreatAgain_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/make-zhonghe-great-again",
-      "poster_path": "posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "kulyas-2",
-      "slug": "kulyas-2",
-      "name": "Kulyas 2",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Yunus Sevik",
-      "cast": [
-        "Seda Basayvaz",
-        "Can Yavuz",
-        "Muharrem Findicak",
-        "Cihan Yildiz",
-        "Gul Arslan"
-      ],
-      "synopsis": "Helen performs forbidden spells to win back her lover, unknowingly awakening the ancient curse of the Kulyas jinn. Set across Istanbul, Kars, and the U.S., she must fight terrifying forces to end the dark legacy threatening her bloodline.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_Kulyas2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kulyas-2",
-      "poster_path": "posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kulyas-2-39ee255bb7b056ec.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]
