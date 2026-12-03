@@ -1,6 +1,167 @@
 {
   "movies": [
     {
+      "id": "train",
+      "slug": "train",
+      "name": "Train",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Mysskin",
+      "cast": [
+        "Vijay Sethupathi",
+        "Nassar",
+        "Shruti Haasan (special cameo)",
+        "Narain",
+        "Yugi Sethu",
+        "K.S. Ravikumar",
+        "Sampath Raj",
+        "Kalaiyarasan",
+        "Jayaram",
+        "and Dimple Hayathi."
+      ],
+      "synopsis": "Protagonist boards Blue Mountain Express train to Chennai. In Train he is forced to investigate a few murders. Who murdered them, the reason behind these murders, and what happened to him by the end of the journey form the rest of the story.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_Train_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/train",
+      "poster_path": "posters/train-73d58758b329485a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/train-73d58758b329485a.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
+      "id": "maatrubhumi-may-war-rest-in-peace",
+      "slug": "maatrubhumi-may-war-rest-in-peace",
+      "name": "Maatrubhumi: May War Rest in Peace",
+      "release_date": "04 December 2026",
+      "genres": [
+        "War"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Apoorva Lakhia",
+      "cast": [
+        "Salman Khan",
+        "Chitrangada Singh",
+        "Anoop Bikram Shahi",
+        "Prashant Tamang"
+      ],
+      "synopsis": "The war film is directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi and Prashant Tamang in his final film appearance.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_MaatrubhumiMayWarRestinPeace_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/maatrubhumi-may-war-rest-in-peace",
+      "poster_path": "posters/maatrubhumi-may-war-rest-in-peace-a3d4726b62156245.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/maatrubhumi-may-war-rest-in-peace-a3d4726b62156245.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
+      "id": "hello-kadhal",
+      "slug": "hello-kadhal",
+      "name": "Hello Kadhal",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Romance"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Nikhil Muraly",
+      "cast": [
+        "Aarya",
+        "Nikila Vimal"
+      ],
+      "synopsis": "Three strangers — Jayanthan, Veena, and Shruthi — cross paths in an unexpected journey filled with laughter, emotions, and heartwarming connections that change their perspectives on life, love, and relationships.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_HelloKadhal_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hello-kadhal",
+      "poster_path": "posters/hello-kadhal-715f13a8499a484f.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hello-kadhal-715f13a8499a484f.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
+      "id": "eetha",
+      "slug": "eetha",
+      "name": "Eetha",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Biography"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Laxman Utekar",
+      "cast": [
+        "Shraddha Kapoor",
+        "Nana Patekar",
+        "Randeep Hooda"
+      ],
+      "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer, rose from humble beginnings to become one of Maharashtra`s most celebrated folk theatre artists.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_Eetha_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/eetha",
+      "poster_path": "posters/eetha-75d01a5d1c989e2c.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/eetha-75d01a5d1c989e2c.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
+      "id": "donghua-wntr-tales-of-herding-gods-1",
+      "slug": "donghua-wntr-tales-of-herding-gods-1",
+      "name": "(Donghua Wntr) Tales of Herding Gods 1",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "CHI"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "",
+      "cast": [],
+      "synopsis": "“Never go out after dark.” That is the only ancestral rule of the Great Wasteland. Yet in this god-forsaken land, nine “crippled” elders of Canlao Village raise an orphan. They say he was born extraordinary, temper his body, and wait for him to awaken. Then invaders storm the Great Wasteland, and the divine-demonic sounds of Goddess Pass erupt inside him—is the “Domineering Body” merely a lie? And yet it may be the lie that turns a mortal into a god!",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrTalesofHerdingGods1_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-tales-of-herding-gods-1",
+      "poster_path": "posters/donghua-wntr-tales-of-herding-gods-1-af140402ba84070d.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-tales-of-herding-gods-1-af140402ba84070d.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
+      "id": "donghua-wntr-a-mortals-journey-5",
+      "slug": "donghua-wntr-a-mortals-journey-5",
+      "name": "(Donghua Wntr) A Mortal's Journey 5",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "CHI"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "",
+      "cast": [],
+      "synopsis": "After forming his Golden Core, Han Li enters the Void Heaven Hall with Missing Map of Void Heaven, hoping to seize a slim chance at Nascent Soul—only to find every step perilous amid watchful Nascent Soul cultivators of both righteous and demonic paths. Xuan Gu’s alliance hides a body-seizing scheme; Ji Yin’s offer of discipleship serves another purpose; and the Blood Jade Spider thrusts Han Li into the eye of the storm. In the Ice and Fire Tunnels, ant swarms close in, while the Exquisitely Marvelous Illusory Realm stirs his forgotten childhood. As the doors of the Void Heaven Hall close, the real killing game has only just begun...",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrAMortal'sJourney5_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-a-mortals-journey-5",
+      "poster_path": "posters/donghua-wntr-a-mortals-journey-5-0be4d82f056bd8eb.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-a-mortals-journey-5-0be4d82f056bd8eb.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
       "id": "you-can-see-everything",
       "slug": "you-can-see-everything",
       "name": "You Can See Everything",
@@ -328,6 +489,29 @@
       "first_seen_at": "2026-12-02T19:17:02Z"
     },
     {
+      "id": "rerun-colony",
+      "slug": "rerun-colony",
+      "name": "(Rerun) Colony",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "KOR"
+      ],
+      "running_time": "0 hr 1 min",
+      "subtitles": [],
+      "classification": "16",
+      "director": "",
+      "cast": [],
+      "synopsis": "Check showtimes and book tickets for (Rerun) Colony at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_RerunColony_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/rerun-colony",
+      "poster_path": "posters/rerun-colony-9d1c0b2cd5b40d30.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rerun-colony-9d1c0b2cd5b40d30.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
       "id": "rascal-does-not-dream-of-a-dear-friend",
       "slug": "rascal-does-not-dream-of-a-dear-friend",
       "name": "Rascal Does Not Dream of a Dear Friend",
@@ -495,183 +679,6 @@
       "poster_path": "posters/imaxrerun-dune-434b092b80d69f1f.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/imaxrerun-dune-434b092b80d69f1f.jpg",
       "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "dead-tide",
-      "slug": "dead-tide",
-      "name": "Dead Tide",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Romance"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Kethsvin Chee",
-      "cast": [
-        "Jack Tan",
-        "Moon Lee"
-      ],
-      "synopsis": "A recently released murderer, Zhong, returns to his fishing village because of his father's death. Ten years ago, Zhong was convicted of manslaughter and imprisoned for accidentally killing a young man from a neighbouring village. Haunted by guilt, Zhong seeks out the victim's family, who have since moved away, hoping for their forgiveness. Along the way, he encounters Xue, a mentally ill woman confined to a stilt house. The two, both longing for redemption, help heal each other's past wounds.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261127_DeadTide_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/dead-tide",
-      "poster_path": "posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "coyote-vs-acme",
-      "slug": "coyote-vs-acme",
-      "name": "Coyote Vs. Acme",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Dave Green",
-      "cast": [
-        "John Cena",
-        "Lana Condor",
-        "Will Forte"
-      ],
-      "synopsis": "A story set in the ACME warehouse, the manufacturer of anything and everything used by the Looney Tunes characters.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260416_CoyoteVsAcme_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/coyote-vs-acme",
-      "poster_path": "posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "donghua-wntr-heaven-officials-blessing-ova",
-      "slug": "donghua-wntr-heaven-officials-blessing-ova",
-      "name": "(Donghua Wntr) Heaven Official's Blessing Ova",
-      "release_date": "29 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "CHI"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "",
-      "cast": [],
-      "synopsis": "This short film features five iconic scenes. It opens with the Shangyuan Heavenly Ceremonial Procession in the Kingdom of Xianle, where Crown Prince Xie Lian saves the falling Hong Hong'er. Years of wandering follow, until the two reunite eight hundred years later in the Red Maple Forest. The second chapter takes place during the Lantern Festival in the bustling City of Ghost, where Xie Lian and Hua Cheng stroll through the night and, egged on by the ghosts, playfully solve lantern riddles. The third chapter descends to the dark riverbed, where Xie Lian is threatened by a Fetus Spirit and rescued just in time by Hua Cheng; the two then return together to City of Ghost. The fourth chapter reveals the murals and statues in the Cave of the Gods, uncovering Hua Cheng’s eight-hundred-year silent devotion; the two express their feelings for one another and hold each other tightly. The final chapter depicts the Cave of the Gods in Xianjing, where Hua Cheng lights three thousand blessing lanterns for Xie Lian at the Thousand Lanterns Palace, and Xie Lian wins first place at the Mid-Autumn Banquet.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrHeavenOfficial'sBlessingOva_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-heaven-officials-blessing-ova",
-      "poster_path": "posters/donghua-wntr-heaven-officials-blessing-ova-7a41d737000fc052.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-heaven-officials-blessing-ova-7a41d737000fc052.jpg",
-      "first_seen_at": "2026-12-01T19:17:02Z"
-    },
-    {
-      "id": "donghua-wntr-link-click-3-part-1",
-      "slug": "donghua-wntr-link-click-3-part-1",
-      "name": "(Donghua Wntr) Link Click 3 Part 1",
-      "release_date": "28 November 2026",
-      "genres": [
-        "Mystery"
-      ],
-      "spoken_languages": [
-        "CHI"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "",
-      "cast": [],
-      "synopsis": "After Xia Fei returns safely from captivity, an old photograph linked to his forgotten childhood draws Cheng Xiaoshi and Lu Guang into a new investigation. The clues lead to Bahati Language School and a fire connected to Cheng Xiaoshi’s parents. But Vein’s reappearance and Liu Xiao’s hidden plans put everyone in danger once more, while Lu Guang’s unsettling actions leave Cheng Xiaoshi questioning his partner. Determined to discover why his father left and recover his own lost childhood memories, Cheng Xiaoshi ventures into the past through photographs. As his desire to change what happened disrupts the course of time, can Lu Guang and Qiao Ling help him find his way home?",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrLinkClick3Part1_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-link-click-3-part-1",
-      "poster_path": "posters/donghua-wntr-link-click-3-part-1-8378ea906c54dacd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-link-click-3-part-1-8378ea906c54dacd.jpg",
-      "first_seen_at": "2026-12-01T19:17:02Z"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "slug": "yeh-prem-mol-liya",
-      "name": "Yeh Prem Mol Liya",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Family"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Sooraj R. Barjatya",
-      "cast": [
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Anupam Kher"
-      ],
-      "synopsis": "the family-oriented romantic film stars Ayushmann Khurrana and Sharvari in the leads.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_YehPremMolLiya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
-      "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "niram",
-      "slug": "niram",
-      "name": "Niram",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Balaram Krishna",
-      "cast": [
-        "Preethi Asrani",
-        "Suresh Chakravarthi",
-        "Mugen Rao",
-        "Tanya Hope"
-      ],
-      "synopsis": "When multiple women disappear from a medical college, an investigator hunts for clues connecting the cases. Among the missing is a medical student who confronts her kidnapper.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_Niram_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/niram",
-      "poster_path": "posters/niram-662507bac371d069.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/niram-662507bac371d069.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "gunmaaster-g9",
-      "slug": "gunmaaster-g9",
-      "name": "Gunmaaster G9",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Gunmaaster G9 at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/logo.jpg",
-      "source_url": "https://www.gsc.com.my/movie/gunmaaster-g9",
-      "poster_path": "posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "first_seen_at": "2026-11-30T19:17:02Z"
     }
   ]
 }

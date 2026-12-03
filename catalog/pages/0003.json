@@ -1,6 +1,205 @@
 {
   "movies": [
     {
+      "id": "fff26-dont-look-now-were-being-shot-at-la-g",
+      "slug": "fff26-dont-look-now-were-being-shot-at-la-g",
+      "name": "(FFF26) Don't Look Now: We're Being Shot At (La G",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "FRN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Gérard Oury",
+      "cast": [
+        "Marie Dubois",
+        "Louis de Funes",
+        "Bourvil"
+      ],
+      "synopsis": "During World War II, two French civilians and a downed English Bomber Crew set out from Paris to cross the demarcation line between Nazi-occupied Northern France and the South.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261022_FFF26Don'tLookNowWe'reBeingShotAtLaG_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fff26-dont-look-now-were-being-shot-at-la-g",
+      "poster_path": "posters/fff26-dont-look-now-were-being-shot-at-la-g-032a0089a351903a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fff26-dont-look-now-were-being-shot-at-la-g-032a0089a351903a.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "fff26-arco",
+      "slug": "fff26-arco",
+      "name": "(FFF26) Arco",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "FRN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Ugo Bienvenu",
+      "cast": [
+        "Margot Ringard Oldra",
+        "Oscar Tresanini",
+        "Nathanaël Perrot"
+      ],
+      "synopsis": "In 2075, a girl witnesses a mysterious boy in a rainbow suit fall from the sky. He comes from an idyllic far future where time travel is possible. She shelters him and will do whatever it takes to help him return to his time.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261022_FFF26Arco_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fff26-arco",
+      "poster_path": "posters/fff26-arco-10f23184b6790384.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fff26-arco-10f23184b6790384.jpg",
+      "first_seen_at": "2026-11-29T19:17:02Z"
+    },
+    {
+      "id": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "name": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Fumiharu Kamanaka",
+      "cast": [
+        "Minami Takayama",
+        "Kappei Yamaguchi",
+        "Akemi Okamura",
+        "Rikiya Koyama",
+        "Ryo Horikawa"
+      ],
+      "synopsis": "Japan is buzzing over the release of a brand-new 10,000-yen note featuring Touto Tower. Amid the excitement, Conan, the Detective Boys, Dr. Agasa, Ran and Sonoko set off on a tour of the Japan Banknote Printing Bureau’s factory in Nagano. Meanwhile, the Metropolitan Police Department has called together Superintendent Kuroda, Megure, Sato, Takagi and the rest of Division One, along with Yuya Kazami and his team from Public Security. Document examiner Toko Satomi has confirmed that a new 10,000-yen note recovered from a murder Sato and Takagi were investigating is a fake, and a task force is promptly set up. As it is the 30th counterfeit note ever discovered in Japan, the investigation is codenamed “Case No. 30”, and the forgery itself is dubbed “Ultra 30”.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261110_DetectiveConanTheCounterfeitCaseofUltra30_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/detective-conan-the-counterfeit-case-of-ultra-30",
+      "poster_path": "posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan-desa-gringsing",
+      "slug": "bisikan-desa-gringsing",
+      "name": "Bisikan Desa Gringsing",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 49 mins",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ivander Tedjasukmana",
+      "cast": [
+        "Aghniny Haque",
+        "Surya Saputra",
+        "Fatma Faisal Nahdi"
+      ],
+      "synopsis": "Hesti searches for her missing father in a cursed village haunted by Fatimah, a murdered woman seeking revenge. She discovers dark secrets, survives the spirit’s wrath, and escapes while the true killers face fatal justice.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261116_BisikanDesaGrinsing_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan-desa-gringsing",
+      "poster_path": "posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan",
+      "slug": "bisikan",
+      "name": "Bisikan",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "OPIE ZAMI",
+      "cast": [
+        "IMAN ZULKARNAIN",
+        "VANIDAH IMRAN",
+        "AZHAN RANI",
+        "FATIN AFEEFA",
+        "PUTERI RAYANNA RAYQA HERDA",
+        "ALTIMET"
+      ],
+      "synopsis": "A young man haunted by past trauma and hated by his father begins to experience disturbing whispers and horrifying visions in an old mansion. As he struggles to save his family, he becomes trapped between reality and his own imagination.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_Bisikan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan",
+      "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-age-of-goodbyes",
+      "slug": "the-age-of-goodbyes",
+      "name": "The Age of Goodbyes",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Edmund Yeo",
+      "cast": [
+        "Vivian Sung",
+        "Stanley Yau",
+        "Liu Tzu-Chuan",
+        "Li Xuan Siow"
+      ],
+      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
+      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "paket-santet",
+      "slug": "paket-santet",
+      "name": "Paket Santet",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 40 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Dinna Jasanti",
+      "cast": [
+        "Fatih Unru",
+        "Yasamin Jasem",
+        "Gabriella Ekaputri",
+        "Fadly Faisal",
+        "Fiki Naki",
+        "Farandika",
+        "Azela Putri"
+      ],
+      "synopsis": "Follows a college student caught in a deadly chain of events sparked by a mysterious package that leaves their young sibling in a coma.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_PaketSantet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/paket-santet",
+      "poster_path": "posters/paket-santet-3180ffbc68e42f44.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paket-santet-3180ffbc68e42f44.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "my-dear-ex",
       "slug": "my-dear-ex",
       "name": "My Dear Ex",
@@ -524,222 +723,6 @@
       "poster_path": "posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/train-to-busan-10th-anniversary-6b12234a28dd1dea.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "tikus",
-      "slug": "tikus",
-      "name": "Tikus",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Mystery"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Ellina Abdul Majid",
-      "cast": [
-        "Qiu Qatina",
-        "Nicholas Chin",
-        "Fattah Fawzy",
-        "Harris Andria",
-        "Iski Senna"
-      ],
-      "synopsis": "A group of guests attending a healing programme at a resort becomes stranded when heavy rain cuts off all routes out. The situation worsens when it is revealed that there is a murderer among them.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Tikus_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/tikus",
-      "poster_path": "posters/tikus-d1d459772c0c09c9.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tikus-d1d459772c0c09c9.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "pelangi-di-mars",
-      "slug": "pelangi-di-mars",
-      "name": "Pelangi di Mars",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Upie Guava",
-      "cast": [
-        "Messi Gusti",
-        "Lutesha",
-        "Rio Dewanto",
-        "Livy Renata",
-        "Bimo Kusumo",
-        "Kristo Immanuel"
-      ],
-      "synopsis": "Pelangi is an Indonesian child born on Mars. Together with her robot friends, she embarks on a great journey that will determine the future of Earth.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_PelangidiMars_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/pelangi-di-mars",
-      "poster_path": "posters/pelangi-di-mars-30080897fb82c874.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/pelangi-di-mars-30080897fb82c874.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "operasi-pesta-copet",
-      "slug": "operasi-pesta-copet",
-      "name": "Operasi Pesta Copet",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Edy Khemod",
-      "cast": [
-        "Kristo Immanuel",
-        "Zulfa Maharani",
-        "Kawai Labiba",
-        "Iqbaal Ramadhan"
-      ],
-      "synopsis": "Four youngsters, including a woman, are chasing their next big scheme. They plan a massive pickpocketing operation in the middle of Pestapora, a crowded and lively local music festival.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_OperasiPestaCopet_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/operasi-pesta-copet",
-      "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "onslaught",
-      "slug": "onslaught",
-      "name": "Onslaught",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Adam Wingard",
-      "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim",
-        "Drew Starkey"
-      ],
-      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/onslaught",
-      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "fall-2-deadpoint",
-      "slug": "fall-2-deadpoint",
-      "name": "Fall 2: Deadpoint",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Thriller"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Michael Spierig, Peter Spierig",
-      "cast": [
-        "Virginia Gardner",
-        "Grace Caroline Currey",
-        "Harriet Slater"
-      ],
-      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
-      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "cerita-lila",
-      "slug": "cerita-lila",
-      "name": "Cerita Lila",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Bobby Prasetyo",
-      "cast": [
-        "Lutesha",
-        "Shareefa Daanish",
-        "Myesha Lin",
-        "Firzanah Alya",
-        "Sara Wijayant"
-      ],
-      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
-      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z"
-    },
-    {
-      "id": "special-spiderman-brand-new-day",
-      "slug": "special-spiderman-brand-new-day",
-      "name": "(SPECIAL) Spider-Man: Brand New Day",
-      "release_date": "28 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Destin Daniel Cretton",
-      "cast": [
-        "Tom Holland",
-        "Zendaya",
-        "Sadie Sink",
-        "Jacob Batalon",
-        "Mark Ruffalo",
-        "Jon Bernthal",
-        "Michael Mando"
-      ],
-      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260619_SPECIALSpider-ManBrandNewDay_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/special-spiderman-brand-new-day",
-      "poster_path": "posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/special-spiderman-brand-new-day-e6d954f9f370e107.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]
 }
