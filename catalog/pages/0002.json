@@ -1,131 +1,10 @@
 {
   "movies": [
     {
-      "id": "rerun-project-hail-mary",
-      "slug": "rerun-project-hail-mary",
-      "name": "(Rerun) Project Hail Mary",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for (Rerun) Project Hail Mary at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261202_RerunProjectHailMary_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rerun-project-hail-mary",
-      "poster_path": "posters/rerun-project-hail-mary-9d24e9cd146916bd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rerun-project-hail-mary-9d24e9cd146916bd.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "rerun-michael",
-      "slug": "rerun-michael",
-      "name": "(Rerun) Michael",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Biography"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for (Rerun) Michael at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261202_RerunMichael_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rerun-michael",
-      "poster_path": "posters/rerun-michael-64f80e801f12c87e.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rerun-michael-64f80e801f12c87e.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "rerun-dear-you",
-      "slug": "rerun-dear-you",
-      "name": "(Rerun) Dear You",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "TEO"
-      ],
-      "running_time": "0 hr 4 mins",
-      "subtitles": [],
-      "classification": "16",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for (Rerun) Dear You at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261202_RerunDearYou_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rerun-dear-you",
-      "poster_path": "posters/rerun-dear-you-5524c81d9ea8661e.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rerun-dear-you-5524c81d9ea8661e.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "rerun-colony",
-      "slug": "rerun-colony",
-      "name": "(Rerun) Colony",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "KOR"
-      ],
-      "running_time": "0 hr 1 min",
-      "subtitles": [],
-      "classification": "16",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for (Rerun) Colony at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261202_RerunColony_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rerun-colony",
-      "poster_path": "posters/rerun-colony-9d1c0b2cd5b40d30.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rerun-colony-9d1c0b2cd5b40d30.jpg",
-      "first_seen_at": "2026-12-03T19:17:02Z"
-    },
-    {
-      "id": "rascal-does-not-dream-of-a-dear-friend",
-      "slug": "rascal-does-not-dream-of-a-dear-friend",
-      "name": "Rascal Does Not Dream of a Dear Friend",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Soichi Masui",
-      "cast": [
-        "Kaito Ishikawa",
-        "Asami Seto",
-        "Sora Amamiya",
-        "Aya Yamane",
-        "Konomi Kohara"
-      ],
-      "synopsis": "“Actually, I’m Touko Kirishima.” The audience cheers as the true identity of Touko Kirishima is revealed to be none other than nationally famed actress Mai Sakurajima. This is the same dream Sakuta Azusagawa had on Christmas Eve. Ever since Mai’s shocking reveal on April 1st, all the impossible happenings in everyone’s dreams start to come true. The hashtag #DREAMING, where posts about dreams become reality, disappears, and Sakuta experiences a distortion between reality and his own perception. As this happens, Sakuta receives a message from himself in the other possible world. “Stop Touko Kirishima, before reality is rewritten.” Sakuta searches for Touko Kirishima to return the world to its original state. This is a story about overcoming Puberty Syndrome itself.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261110_RascalDoesNotDreamofaDearFriend_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rascal-does-not-dream-of-a-dear-friend",
-      "poster_path": "posters/rascal-does-not-dream-of-a-dear-friend-845679650b9b02df.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rascal-does-not-dream-of-a-dear-friend-845679650b9b02df.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "laut-bercerita",
-      "slug": "laut-bercerita",
-      "name": "Laut Bercerita",
-      "release_date": "03 December 2026",
+      "id": "akal-imitasi",
+      "slug": "akal-imitasi",
+      "name": "Akal Imitasi",
+      "release_date": "26 November 2026",
       "genres": [
         "Drama"
       ],
@@ -134,26 +13,86 @@
       ],
       "running_time": "N/A",
       "subtitles": [],
-      "classification": "16",
-      "director": "Yosep Anggi Noen",
+      "classification": "P12",
+      "director": "Zhaddam Aldhy Nurdin",
       "cast": [
-        "Reza Rahadian",
-        "Yunita Siregar",
-        "Dian Sastrowardoyo",
-        "Eva Celia"
+        "Zaskia Alya Kyla",
+        "Tika Bravani",
+        "Teuku Rifnu Wikana",
+        "Rance Allen Wright",
+        "Kaysha Varisa Wahab"
       ],
-      "synopsis": "During the volatile final months of Indonesia`s New Order regime, young student activist Biru Laut is active in his perilous commitment to pro-democracy underground movements. He disappears mysteriously, and his family begins a grueling quest to find him and other missing student activists following his forced disappearance.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261130_LautBercerita_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/laut-bercerita",
-      "poster_path": "posters/laut-bercerita-b79daedb6a4e42ba.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/laut-bercerita-b79daedb6a4e42ba.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
+      "synopsis": "In 2029, the world of education is transformed by the arrival of PIKO, an Artificial Intelligence-based learning system. Amid this technological advancement, Ika and her mother, Mrs. Lilis, begin to question the true meaning of learning.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261123_AkalImitasi_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/akal-imitasi",
+      "poster_path": "posters/akal-imitasi-efba56a28b6e7753.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/akal-imitasi-efba56a28b6e7753.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "imaxrerun-the-odyssey",
-      "slug": "imaxrerun-the-odyssey",
-      "name": "(IMAX)(Rerun) The Odyssey",
-      "release_date": "03 December 2026",
+      "id": "ah-girl",
+      "slug": "ah-girl",
+      "name": "Ah Girl",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Family"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ang Geck Geck Priscilla",
+      "cast": [
+        "Ong Xuan Jing",
+        "Sydney Wong",
+        "Doreen Toh",
+        "James Seah",
+        "Carrie Wong"
+      ],
+      "synopsis": "In 1990s Singapore, as 7-year-old Ah Girl starts school, she is pulled into the chaotic and complicated world her parents create when they separate.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261123_AhGirl_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ah-girl",
+      "poster_path": "posters/ah-girl-a0f4149f8a6e1880.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ah-girl-a0f4149f8a6e1880.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "traces-of-justice",
+      "slug": "traces-of-justice",
+      "name": "Traces Of Justice",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Chen Sicheng",
+      "cast": [
+        "Zhang Yi",
+        "Ma Li",
+        "Chen Minghao",
+        "Karry Wang",
+        "Fan Chengcheng",
+        "Arthur Chen"
+      ],
+      "synopsis": "Criminal investigation police officer Cui Xun has dedicated over half a century to criminal investigation, solving numerous major cases with his colleagues. This detective, who always upholds the principle of “serving the people,” has not only witnessed the gradual development and growth of the public security cause but also the rise and prosperity of the new China.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261101_TracesOfJustices_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/traces-of-justice",
+      "poster_path": "posters/traces-of-justice-545ba7677e729350.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/traces-of-justice-545ba7677e729350.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "name": "The Hunger Games: Sunrise on The Reaping",
+      "release_date": "19 November 2026",
       "genres": [
         "Action"
       ],
@@ -163,235 +102,31 @@
       "running_time": "N/A",
       "subtitles": [],
       "classification": "16",
-      "director": "Christopher Nolan",
+      "director": "Francis Lawrence",
       "cast": [
-        "Matt Damon",
-        "Jon Bernthal",
-        "Anne Hathaway",
-        "Tom Holland",
-        "Zendaya",
-        "Robert Pattinson",
-        "Charlize Theron",
-        "Elliot Page",
-        "Mia Goth",
-        "Lupita Nyong'o",
-        "Benny Safdie",
-        "Cosmo Jarvis"
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Ralph Fiennes",
+        "Glenn Close",
+        "Kieran Culkin",
+        "Elle Fanning",
+        "Mckenna Grace",
+        "Maya Hawke",
+        "Whitney Peak",
+        "Kelvin Harrison Jr."
       ],
-      "synopsis": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261130_IMAXRerunTheOdyssey_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/imaxrerun-the-odyssey",
-      "poster_path": "posters/imaxrerun-the-odyssey-d5ebe4b2ef050b6b.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/imaxrerun-the-odyssey-d5ebe4b2ef050b6b.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "imaxrerun-dune-part-two",
-      "slug": "imaxrerun-dune-part-two",
-      "name": "(IMAX)(Rerun) Dune: Part Two",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "Denis Villeneuve",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista",
-        "Christopher Walken",
-        "Léa Seydoux",
-        "Stellan Skarsgård",
-        "Charlotte Rampling",
-        "Souheila Yacoub",
-        "Roger Yuan and Babs Olusanmokun",
-        "with a cameo by Anya Taylor-Joy."
-      ],
-      "synopsis": "Paul Atreides unites with the Fremen while on a warpath of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the universe, he endeavors to prevent a terrible future.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261119_IMAXRerunDunePartTwo_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/imaxrerun-dune-part-two",
-      "poster_path": "posters/imaxrerun-dune-part-two-ca20a8b78e97f7a7.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/imaxrerun-dune-part-two-ca20a8b78e97f7a7.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "imaxrerun-dune",
-      "slug": "imaxrerun-dune",
-      "name": "(IMAX)(Rerun) Dune",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "Denis Villeneuve",
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Josh Brolin",
-        "Stellan Skarsgård",
-        "Dave Bautista",
-        "Stephen McKinley Henderson",
-        "Zendaya",
-        "Chang Chen",
-        "Sharon Duncan-Brewster",
-        "Charlotte Rampling",
-        "Jason Momoa",
-        "Javier Bardem."
-      ],
-      "synopsis": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261119_IMAXRerunDune_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/imaxrerun-dune",
-      "poster_path": "posters/imaxrerun-dune-434b092b80d69f1f.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/imaxrerun-dune-434b092b80d69f1f.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "dead-tide",
-      "slug": "dead-tide",
-      "name": "Dead Tide",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Romance"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Kethsvin Chee",
-      "cast": [
-        "Jack Tan",
-        "Moon Lee"
-      ],
-      "synopsis": "A recently released murderer, Zhong, returns to his fishing village because of his father's death. Ten years ago, Zhong was convicted of manslaughter and imprisoned for accidentally killing a young man from a neighbouring village. Haunted by guilt, Zhong seeks out the victim's family, who have since moved away, hoping for their forgiveness. Along the way, he encounters Xue, a mentally ill woman confined to a stilt house. The two, both longing for redemption, help heal each other's past wounds.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261127_DeadTide_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/dead-tide",
-      "poster_path": "posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "coyote-vs-acme",
-      "slug": "coyote-vs-acme",
-      "name": "Coyote Vs. Acme",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Dave Green",
-      "cast": [
-        "John Cena",
-        "Lana Condor",
-        "Will Forte"
-      ],
-      "synopsis": "A story set in the ACME warehouse, the manufacturer of anything and everything used by the Looney Tunes characters.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260416_CoyoteVsAcme_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/coyote-vs-acme",
-      "poster_path": "posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "donghua-wntr-heaven-officials-blessing-ova",
-      "slug": "donghua-wntr-heaven-officials-blessing-ova",
-      "name": "(Donghua Wntr) Heaven Official's Blessing Ova",
-      "release_date": "29 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "CHI"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "",
-      "cast": [],
-      "synopsis": "This short film features five iconic scenes. It opens with the Shangyuan Heavenly Ceremonial Procession in the Kingdom of Xianle, where Crown Prince Xie Lian saves the falling Hong Hong'er. Years of wandering follow, until the two reunite eight hundred years later in the Red Maple Forest. The second chapter takes place during the Lantern Festival in the bustling City of Ghost, where Xie Lian and Hua Cheng stroll through the night and, egged on by the ghosts, playfully solve lantern riddles. The third chapter descends to the dark riverbed, where Xie Lian is threatened by a Fetus Spirit and rescued just in time by Hua Cheng; the two then return together to City of Ghost. The fourth chapter reveals the murals and statues in the Cave of the Gods, uncovering Hua Cheng’s eight-hundred-year silent devotion; the two express their feelings for one another and hold each other tightly. The final chapter depicts the Cave of the Gods in Xianjing, where Hua Cheng lights three thousand blessing lanterns for Xie Lian at the Thousand Lanterns Palace, and Xie Lian wins first place at the Mid-Autumn Banquet.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrHeavenOfficial'sBlessingOva_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-heaven-officials-blessing-ova",
-      "poster_path": "posters/donghua-wntr-heaven-officials-blessing-ova-7a41d737000fc052.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-heaven-officials-blessing-ova-7a41d737000fc052.jpg",
-      "first_seen_at": "2026-12-01T19:17:02Z"
-    },
-    {
-      "id": "donghua-wntr-link-click-3-part-1",
-      "slug": "donghua-wntr-link-click-3-part-1",
-      "name": "(Donghua Wntr) Link Click 3 Part 1",
-      "release_date": "28 November 2026",
-      "genres": [
-        "Mystery"
-      ],
-      "spoken_languages": [
-        "CHI"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "",
-      "cast": [],
-      "synopsis": "After Xia Fei returns safely from captivity, an old photograph linked to his forgotten childhood draws Cheng Xiaoshi and Lu Guang into a new investigation. The clues lead to Bahati Language School and a fire connected to Cheng Xiaoshi’s parents. But Vein’s reappearance and Liu Xiao’s hidden plans put everyone in danger once more, while Lu Guang’s unsettling actions leave Cheng Xiaoshi questioning his partner. Determined to discover why his father left and recover his own lost childhood memories, Cheng Xiaoshi ventures into the past through photographs. As his desire to change what happened disrupts the course of time, can Lu Guang and Qiao Ling help him find his way home?",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DonghuaWntrLinkClick3Part1_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/donghua-wntr-link-click-3-part-1",
-      "poster_path": "posters/donghua-wntr-link-click-3-part-1-8378ea906c54dacd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/donghua-wntr-link-click-3-part-1-8378ea906c54dacd.jpg",
-      "first_seen_at": "2026-12-01T19:17:02Z"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "slug": "yeh-prem-mol-liya",
-      "name": "Yeh Prem Mol Liya",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Family"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Sooraj R. Barjatya",
-      "cast": [
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Anupam Kher"
-      ],
-      "synopsis": "the family-oriented romantic film stars Ayushmann Khurrana and Sharvari in the leads.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_YehPremMolLiya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
-      "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
+      "synopsis": "Explores Panem 24 years before Katniss' saga, starting on the morning of the reaping for the 50th Hunger Games, where a young Haymitch Abernathy participates.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250402_TheHungerGamesSunriseonTheReaping_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-hunger-games-sunrise-on-the-reaping",
+      "poster_path": "posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "niram",
-      "slug": "niram",
-      "name": "Niram",
-      "release_date": "27 November 2026",
+      "id": "john-doe",
+      "slug": "john-doe",
+      "name": "John Doe",
+      "release_date": "19 November 2026",
       "genres": [
         "Crime"
       ],
@@ -401,268 +136,25 @@
       "running_time": "N/A",
       "subtitles": [],
       "classification": "16",
-      "director": "Balaram Krishna",
+      "director": "Madhumita Sundararaman",
       "cast": [
-        "Preethi Asrani",
-        "Suresh Chakravarthi",
-        "Mugen Rao",
-        "Tanya Hope"
+        "Arjun Das",
+        "Sanchana Natarajan",
+        "Anupama Kumar",
+        "Srishti Singh"
       ],
-      "synopsis": "When multiple women disappear from a medical college, an investigator hunts for clues connecting the cases. Among the missing is a medical student who confronts her kidnapper.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_Niram_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/niram",
-      "poster_path": "posters/niram-662507bac371d069.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/niram-662507bac371d069.jpg",
+      "synopsis": "A police officer investigates a young boy`s disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261118_JohnDoe_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/john-doe",
+      "poster_path": "posters/john-doe-762490587f322a48.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/john-doe-762490587f322a48.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     },
     {
-      "id": "gunmaaster-g9",
-      "slug": "gunmaaster-g9",
-      "name": "Gunmaaster G9",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Gunmaaster G9 at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/logo.jpg",
-      "source_url": "https://www.gsc.com.my/movie/gunmaaster-g9",
-      "poster_path": "posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "first_seen_at": "2026-11-30T19:17:02Z"
-    },
-    {
-      "id": "delivery-boy",
-      "slug": "delivery-boy",
-      "name": "Delivery Boy",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Nani Darla",
-      "cast": [
-        "Leo Sivakumar",
-        "Radhikaa Sarathkumar",
-        "Brigida Saga"
-      ],
-      "synopsis": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DeliveryBoy_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/delivery-boy",
-      "poster_path": "posters/delivery-boy-ec637be6439dcd88.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/delivery-boy-ec637be6439dcd88.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "bachelor-party-deux",
-      "slug": "bachelor-party-deux",
-      "name": "Bachelor Party D'Eux",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "MAL"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Amal Neerad",
-      "cast": [
-        "Naslen",
-        "Kunchacko Boban",
-        "Tovino Thomas",
-        "Soubin Shahir",
-        "Sharafudheen",
-        "Sreenath Bhasi"
-      ],
-      "synopsis": "When the city around them descends into chaos, a loyal crew of thieves bound by their own code must pull off a risky escape together, refusing to leave anyone behind no matter how deadly the obstacles get.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261126_BachelorPartyD'Eux_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/bachelor-party-deux",
-      "poster_path": "posters/bachelor-party-deux-1adeebee475050f7.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bachelor-party-deux-1adeebee475050f7.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "tomorrow-x-together-vr-concert-endless-ride",
-      "slug": "tomorrow-x-together-vr-concert-endless-ride",
-      "name": "TOMORROW X TOGETHER VR CONCERT: ENDLESS RIDE",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Concert"
-      ],
-      "spoken_languages": [
-        "KOR"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "",
-      "cast": [
-        "TOMORROW X TOGETHER"
-      ],
-      "synopsis": "A single ticket unfolds right before your eyes. In that moment, inside a train bathed in shimmering sunlight, the journey with TOMORROW X TOGETHER begins. From a romantic pink desert where the beat of ‘LO$ER=LO?ER’ awakens your heartbeat, past the desperate cry of ‘0X1=LOVESONG’ toward a sea of falling meteors, all the way to a cold city where reality is twisted—following this endlessly unfolding path, where will we finally arrive? The place where the promise to 'Stick With You' with MOA echoes. <TOMORROW X TOGETHER VR CONCERT : ENDLESS RIDE> Now, let’s set off into the most dazzling panorama of youth!",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261015_TOMORROWXTOGETHERVRCONCERTENDLESSRIDE_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/tomorrow-x-together-vr-concert-endless-ride",
-      "poster_path": "posters/tomorrow-x-together-vr-concert-endless-ride-ac0272e4873589a6.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tomorrow-x-together-vr-concert-endless-ride-ac0272e4873589a6.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-nine-emperor",
-      "slug": "the-nine-emperor",
-      "name": "The Nine Emperor",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Don Hoe",
-      "cast": [
-        "Philip Keung",
-        "Yuan Teng",
-        "Jean Tan",
-        "Jovi Heng"
-      ],
-      "synopsis": "During the Nine Emperor Gods Festival, a mysterious spirit possession reveals a hidden death and a terrifying conspiracy. As evil forces grow stronger, a devoted temple master and his son, who has lost faith in the gods, must overcome their painful past and work together to uncover the truth.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261122_TheNineEmperor_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-nine-emperor",
-      "poster_path": "posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "takluk-2-op-daulat",
-      "slug": "takluk-2-op-daulat",
-      "name": "Takluk 2: OP Daulat",
-      "release_date": "26 November 2026",
-      "genres": [
-        "War"
-      ],
-      "spoken_languages": [
-        "BM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "Zulkarnain Azhar",
-      "cast": [
-        "Syafiq Kyle",
-        "Remy Ishak",
-        "Kamal Adli",
-        "Fadlan Hazim",
-        "Eman Manan",
-        "Nas-T",
-        "Luqman Hafidz",
-        "Taufiq Hanafi",
-        "Sara Ali"
-      ],
-      "synopsis": "Filem ini diinspirasikan daripada insiden sebenar yang terjadi semasa Op Daulat yang pernah menggegarkan negara pada 11 Februari 2013. Waktu itu, pengganas Sulu telah menceroboh Kampung Tanduo di Lahad Datu, Sabah. Pada akhir Ops Daulat, seramai 56 pengganas dilaporkan terbunuh bersama enam orang awam. Pertempuran juga mengakibatkan 12 orang wira negara gugur di medan perang setelah bergadai nyawa demi melindungi kedaulatan tanah air.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260903_Takluk2OpDaulat_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/takluk-2-op-daulat",
-      "poster_path": "posters/takluk-2-op-daulat-35c906d174694312.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/takluk-2-op-daulat-35c906d174694312.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "remember",
-      "slug": "remember",
-      "name": "Remember",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "TAG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Remember at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Remember_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/remember",
-      "poster_path": "posters/remember-acbdf6d9b1f8137a.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/remember-acbdf6d9b1f8137a.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "inherit",
-      "slug": "inherit",
-      "name": "Inherit",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "THA"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Banjong Pisanthanakun",
-      "cast": [
-        "Davika Hoorne",
-        "Baipor Thitiya Jirapornsilp",
-        "Sinjai Plengpanich",
-        "Trin Settachoke"
-      ],
-      "synopsis": "Woranart returns home looking as young and beautiful as when she disappeared 50 years ago. At over 80 years old, she still turns heads. However, she has not returned for a reunion with her wealthy family but to find a new host for the centipede demon within her, which seeks to pass its curse onto Woranart`s 18-year-old granddaughter, Oui.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Inherit_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/inherit",
-      "poster_path": "posters/inherit-8b21987d00cc5d16.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/inherit-8b21987d00cc5d16.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "hexed",
-      "slug": "hexed",
-      "name": "Hexed",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Jason Hand, Josie Trinidad",
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones"
-      ],
-      "synopsis": "An awkward teen and his Type-A mother learn his peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260417_Hexed_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/hexed",
-      "poster_path": "posters/hexed-9ea48b4dfa05ed9d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hexed-9ea48b4dfa05ed9d.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "focker-inlaw",
-      "slug": "focker-inlaw",
-      "name": "Focker In-Law",
-      "release_date": "26 November 2026",
+      "id": "how-to-rob-a-bank",
+      "slug": "how-to-rob-a-bank",
+      "name": "How To Rob A Bank",
+      "release_date": "19 November 2026",
       "genres": [
         "Comedy"
       ],
@@ -672,17 +164,575 @@
       "running_time": "N/A",
       "subtitles": [],
       "classification": "16",
-      "director": "John Hamburg",
+      "director": "David Leitch",
       "cast": [
-        "RobertDeNiro",
-        "Ben Stiller",
-        "Ariana Grande"
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "Zoë Kravitz"
       ],
-      "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260416_Focker-In-Law_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/focker-inlaw",
-      "poster_path": "posters/focker-inlaw-795fc68d4ca5f538.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/focker-inlaw-795fc68d4ca5f538.jpg",
+      "synopsis": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their beliefs - and their most ambitious heist yet.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260612_HowToRobABank_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/how-to-rob-a-bank",
+      "poster_path": "posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "name": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Fumiharu Kamanaka",
+      "cast": [
+        "Minami Takayama",
+        "Kappei Yamaguchi",
+        "Akemi Okamura",
+        "Rikiya Koyama",
+        "Ryo Horikawa"
+      ],
+      "synopsis": "Japan is buzzing over the release of a brand-new 10,000-yen note featuring Touto Tower. Amid the excitement, Conan, the Detective Boys, Dr. Agasa, Ran and Sonoko set off on a tour of the Japan Banknote Printing Bureau’s factory in Nagano. Meanwhile, the Metropolitan Police Department has called together Superintendent Kuroda, Megure, Sato, Takagi and the rest of Division One, along with Yuya Kazami and his team from Public Security. Document examiner Toko Satomi has confirmed that a new 10,000-yen note recovered from a murder Sato and Takagi were investigating is a fake, and a task force is promptly set up. As it is the 30th counterfeit note ever discovered in Japan, the investigation is codenamed “Case No. 30”, and the forgery itself is dubbed “Ultra 30”.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261110_DetectiveConanTheCounterfeitCaseofUltra30_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/detective-conan-the-counterfeit-case-of-ultra-30",
+      "poster_path": "posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan-desa-gringsing",
+      "slug": "bisikan-desa-gringsing",
+      "name": "Bisikan Desa Gringsing",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 49 mins",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ivander Tedjasukmana",
+      "cast": [
+        "Aghniny Haque",
+        "Surya Saputra",
+        "Fatma Faisal Nahdi"
+      ],
+      "synopsis": "Hesti searches for her missing father in a cursed village haunted by Fatimah, a murdered woman seeking revenge. She discovers dark secrets, survives the spirit’s wrath, and escapes while the true killers face fatal justice.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261116_BisikanDesaGrinsing_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan-desa-gringsing",
+      "poster_path": "posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan",
+      "slug": "bisikan",
+      "name": "Bisikan",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "OPIE ZAMI",
+      "cast": [
+        "IMAN ZULKARNAIN",
+        "VANIDAH IMRAN",
+        "AZHAN RANI",
+        "FATIN AFEEFA",
+        "PUTERI RAYANNA RAYQA HERDA",
+        "ALTIMET"
+      ],
+      "synopsis": "A young man haunted by past trauma and hated by his father begins to experience disturbing whispers and horrifying visions in an old mansion. As he struggles to save his family, he becomes trapped between reality and his own imagination.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_Bisikan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan",
+      "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-age-of-goodbyes",
+      "slug": "the-age-of-goodbyes",
+      "name": "The Age of Goodbyes",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Edmund Yeo",
+      "cast": [
+        "Vivian Sung",
+        "Stanley Yau",
+        "Liu Tzu-Chuan",
+        "Li Xuan Siow"
+      ],
+      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
+      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "paket-santet",
+      "slug": "paket-santet",
+      "name": "Paket Santet",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 40 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Dinna Jasanti",
+      "cast": [
+        "Fatih Unru",
+        "Yasamin Jasem",
+        "Gabriella Ekaputri",
+        "Fadly Faisal",
+        "Fiki Naki",
+        "Farandika",
+        "Azela Putri"
+      ],
+      "synopsis": "Follows a college student caught in a deadly chain of events sparked by a mysterious package that leaves their young sibling in a coma.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_PaketSantet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/paket-santet",
+      "poster_path": "posters/paket-santet-3180ffbc68e42f44.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paket-santet-3180ffbc68e42f44.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "my-dear-ex",
+      "slug": "my-dear-ex",
+      "name": "My Dear Ex",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "AK SHAKTHIVELL",
+      "cast": [
+        "KUBEN MAHADEVAN",
+        "PUNITAH SHANMUGAM",
+        "THIA LAKSHANA",
+        "JAY KISHEN",
+        "YOGESWARAN MAHASEN",
+        "ANTHONY",
+        "JEGAN"
+      ],
+      "synopsis": "Eight years after Anu left him heartbroken, Ram is stunned when his father proposes her as his potential bride. Their reunion brings buried feelings and unresolved questions to the surface. But when Ram asks Anu’s sister, Janaki, to date him for seven days, the past begins to threaten all three of their futures.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_MyDearEx_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/my-dear-ex",
+      "poster_path": "posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "kacau",
+      "slug": "kacau",
+      "name": "Kacau",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "MUZZAMER RAHMAN",
+      "cast": [
+        "ARFIE SHAH",
+        "EVANATIE SANNIE",
+        "FIMIE DON",
+        "IDAN AEDAN",
+        "KHAYRISYAH KEMAL",
+        "NUREL BAHARIN",
+        "SADIQ M. JAMIL"
+      ],
+      "synopsis": "A group of friends enters an abandoned shopping mall to play Spirit of the Coin. When Malika, the entity that resides within the building, appears, things take a terrifying turn. One by one, they are haunted by the entity. As they struggle to find a way out, Jimie and his friends are forced to confront their fears, guilt, and hidden secrets, testing their friendship throughout an increasingly chaotic and dangerous night.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261021_Kacau_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kacau",
+      "poster_path": "posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ghost-soldier",
+      "slug": "ghost-soldier",
+      "name": "Ghost Soldier",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "William Eubank",
+      "cast": [
+        "Jim Caviezel",
+        "Olivia Thirlby",
+        "Beau Knapp",
+        "Garret Dillahunt",
+        "Shea Whigham."
+      ],
+      "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbors’ land for a massive payday, Fitz takes action — he’s actually a former Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can’t win.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261101_GhostSoldier_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ghost-soldier",
+      "poster_path": "posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ebenezer",
+      "slug": "ebenezer",
+      "name": "Ebenezer",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Fantasy"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "1 hr 56 mins",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Ti West",
+      "cast": [
+        "Johnny Depp",
+        "Sam Claflin",
+        "Ian McKellen"
+      ],
+      "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260727_Ebenezer_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ebenezer",
+      "poster_path": "posters/ebenezer-cb0d8a3e472ca3b4.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ebenezer-cb0d8a3e472ca3b4.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "scene",
+      "slug": "scene",
+      "name": "Scene",
+      "release_date": "06 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "",
+      "cast": [
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen K. Gafoor"
+      ],
+      "synopsis": "The story follows an eccentric police officer (DSP Inbaraj) and his quirky team whose lives take an unexpected and chaotic turn after they are assigned a new mission involving an erstwhile law enforcement officer who was thrown out of the force.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261028_Scene_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/scene",
+      "poster_path": "posters/scene-4b5715c834d3ed27.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/scene-4b5715c834d3ed27.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-rope-curse-4-kuntilanak",
+      "slug": "the-rope-curse-4-kuntilanak",
+      "name": "The Rope Curse 4: Kuntilanak",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Liao Shih-Han",
+      "cast": [
+        "Vera Chen",
+        "Chen Bor Jeng",
+        "Wilson Hsu",
+        "Travis Hu"
+      ],
+      "synopsis": "Zhen Hong returns to Indonesia, carrying the ashes of his sister Mila. He has two reasons for the journey: to fulfill her final wish and to find their estranged Chinese father. Meanwhile, Jia Min`s aunt witnesses Mila`s tragic death and is immediately possessed by an evil spirit. Master Xi discovers that she is missing one of her three souls and seven spirits, a condition that can only be resolved by finding the source of the matter. They travel to Indonesia, where bizarre occurrences lead them to realise the events are connected to the local legend of Kuntilanak.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261102_TheRopeCurse4Kuntilanak_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-rope-curse-4-kuntilanak",
+      "poster_path": "posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "slug": "the-cat-in-the-hat",
+      "name": "The Cat In The Hat",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Alessandro Carloni, Erica Rivinoja",
+      "cast": [
+        "Matt Berry",
+        "Bill Hader",
+        "Quinta Brunson",
+        "Bowen Yang",
+        "America Ferrera",
+        "Xochitl Gomez",
+        "Tiago Martinez",
+        "Paula Pell",
+        "Tituss Burgess",
+        "Giancarlo Esposito"
+      ],
+      "synopsis": "A clever cat brings chaos and mischief to a pair of siblings struggling with their move to a new town.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250702_TheCatInTheHat_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-cat-in-the-hat",
+      "poster_path": "posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "sayang-sayang",
+      "slug": "sayang-sayang",
+      "name": "Sayang Sayang",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Tang Hsiang-Chu",
+      "cast": [
+        "Mhia Firdaus",
+        "Nandagopall Mohan",
+        "Sasha Tang",
+        "Lee Lee-Zen",
+        "Jo Kukathas",
+        "Ong Ai Leng",
+        "Farah Ahmad",
+        "Amir Ahnaf",
+        "Khir Rahman"
+      ],
+      "synopsis": "Set against the backdrop of Malaysia`s East Coast, the film follows three deaf youths from different backgrounds, Ajay, Mina and San San, as they navigate identity, dreams and their place in the world. Bound by family, community and love, their stories unfold into a moving portrait of acceptance, understanding and human connection across cultural and social differences.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261102_SayangSayang_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/sayang-sayang",
+      "poster_path": "posters/sayang-sayang-46301d758f3b17ac.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sayang-sayang-46301d758f3b17ac.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "ramayana-rise-of-a-legend-tamil",
+      "slug": "ramayana-rise-of-a-legend-tamil",
+      "name": "Ramayana: Rise of A Legend (Tamil)",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Fantasy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Ravi Dubey",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Vivek Oberoi"
+      ],
+      "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260929_Ramayana_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
+      "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "hachan-shake-your-booty",
+      "slug": "hachan-shake-your-booty",
+      "name": "Ha-Chan, Shake Your Booty!",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "2 hr 2 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Josef Kubota Wladyka",
+      "cast": [
+        "Rinko Kikuchi",
+        "Alberto Guerra",
+        "1Alejandro Edda"
+      ],
+      "synopsis": "Haru and Luis love competing in Tokyo's ballroom dance scene, but after tragedy strikes, Haru withdraws into isolation. When friends coax her back to the studio, she develops an infatuation with the new instructor.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260828_Ha-ChanShakeYourBooty_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hachan-shake-your-booty",
+      "poster_path": "posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "godzilla-minus-zero",
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Takashi Yamazaki",
+      "cast": [
+        "Ryûnosuke Kamiki",
+        "Minami Hamabe",
+        "Miou Tanaka"
+      ],
+      "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GodzillaMinusZero_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/godzilla-minus-zero",
+      "poster_path": "posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "baga",
+      "slug": "baga",
+      "name": "Baga",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ariff Zulkarnain",
+      "cast": [
+        "Amir Ahnaf",
+        "Amirah Razak",
+        "Wan Hanafi Su"
+      ],
+      "synopsis": "Set in a conservative seaside village on Malaysia`s East Coast, the film follows Jani and Melur, two young lovers trapped between inherited realities and dreams of escape. When an unexpected pregnancy forces them into a difficult choice, Jani turns to the drug trade in a desperate attempt to secure their future. As love collides with addiction, poverty, and tradition, the couple must confront the cost of survival in a community where opportunities are scarce and every choice carries consequences.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261025_BagaEsokUntukSiapa_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/baga",
+      "poster_path": "posters/baga-d329eab7b49a8cdd.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/baga-d329eab7b49a8cdd.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "kudrat-1968-high-council",
+      "slug": "kudrat-1968-high-council",
+      "name": "Kudrat 1968: High Council",
+      "release_date": "29 October 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Zulaikha Zakaria, Khairi Asyraf",
+      "cast": [
+        "Zarif Ghazzi",
+        "Mierul Aiman",
+        "Dai Fuad",
+        "Akmal Asyraf",
+        "Chech Harith",
+        "Evertts Gomes",
+        "Zamarul Hisham"
+      ],
+      "synopsis": "Apabila Abbas kembali ke KUDRAT, sekolah itu dikepung pihak berkuasa secara mengejut berikutan kematian seorang pelajar yang telah lama disembunyikan oleh pihak pengurusan. Ketegangan antara pelajar elit dan pelajar biasiswa semakin memuncak. Ketika Piji nekad untuk menjatuhkan Pa, Abbas dan Kuda pula berjuang untuk menegakkan keadilan, sekaligus membongkar rahsia gelap yang mengancam seluruh institusi tersebut.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261015_Kudrat1968HighCouncil_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kudrat-1968-high-council",
+      "poster_path": "posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "slug": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "name": "Crayon Shinchan Movie: Spooky! My Yokai Vacation",
+      "release_date": "22 October 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Masaki Watanabe",
+      "cast": [
+        "Yumiko Kobayashi",
+        "Miki Narahashi",
+        "Toshiyuki Morikawa",
+        "Satomi Koorogi",
+        "Cho",
+        "Kikumi Umeda",
+        "Yoshimasa Hosoya"
+      ],
+      "synopsis": "One summer, mysterious supernatural phenomena begin appearing all across Japan, capturing the nation’s attention. Amid all the commotion, the Nohara family sets off for Akita Prefecture to visit Hiroshi’s hometown during their summer vacation. Unbeknownst to them, a suspicious figure watches them from the shadows of the garden. Looking forward to their long-awaited homecoming and the local fireworks festival, the Noharas spend a peaceful time at Grandpa Ginnosuke’s house. But the morning after they arrive in Akita, something inexplicable happens. Their room is mysteriously covered with flyers advertising “Obake-tion Village.” Excited by the promise of “All-you-can-eat Chocobi!”, Shinnosuke eagerly begs his family to take him there, and the Noharas decide to visit. As they travel through the ever-changing countryside of Akita, they stumble upon the forbidden entrance to the hidden Land of Yokai, a place no human is meant to enter. After wandering into the Land of Yokai, Hiroshi and Misae are exposed as humans. As punishment, their “butt-balls” are stolen, transforming them into yokai themselves! Worse still, anyone who loses their butt-balls doesn’t just become a yokai, they also gradually lose all memories of their life as a human.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_CrayonShinchantheMovieSpookyMyYokaiVacati_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "poster_path": "posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]
