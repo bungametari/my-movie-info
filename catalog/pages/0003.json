@@ -1,6 +1,149 @@
 {
   "movies": [
     {
+      "id": "hachan-shake-your-booty",
+      "slug": "hachan-shake-your-booty",
+      "name": "Ha-Chan, Shake Your Booty!",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "2 hr 2 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Josef Kubota Wladyka",
+      "cast": [
+        "Rinko Kikuchi",
+        "Alberto Guerra",
+        "1Alejandro Edda"
+      ],
+      "synopsis": "Haru and Luis love competing in Tokyo's ballroom dance scene, but after tragedy strikes, Haru withdraws into isolation. When friends coax her back to the studio, she develops an infatuation with the new instructor.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260828_Ha-ChanShakeYourBooty_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hachan-shake-your-booty",
+      "poster_path": "posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "godzilla-minus-zero",
+      "slug": "godzilla-minus-zero",
+      "name": "Godzilla Minus Zero",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Takashi Yamazaki",
+      "cast": [
+        "Ryûnosuke Kamiki",
+        "Minami Hamabe",
+        "Miou Tanaka"
+      ],
+      "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GodzillaMinusZero_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/godzilla-minus-zero",
+      "poster_path": "posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/godzilla-minus-zero-ae789106774c4d72.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "baga",
+      "slug": "baga",
+      "name": "Baga",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ariff Zulkarnain",
+      "cast": [
+        "Amir Ahnaf",
+        "Amirah Razak",
+        "Wan Hanafi Su"
+      ],
+      "synopsis": "Set in a conservative seaside village on Malaysia`s East Coast, the film follows Jani and Melur, two young lovers trapped between inherited realities and dreams of escape. When an unexpected pregnancy forces them into a difficult choice, Jani turns to the drug trade in a desperate attempt to secure their future. As love collides with addiction, poverty, and tradition, the couple must confront the cost of survival in a community where opportunities are scarce and every choice carries consequences.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261025_BagaEsokUntukSiapa_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/baga",
+      "poster_path": "posters/baga-d329eab7b49a8cdd.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/baga-d329eab7b49a8cdd.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "kudrat-1968-high-council",
+      "slug": "kudrat-1968-high-council",
+      "name": "Kudrat 1968: High Council",
+      "release_date": "29 October 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Zulaikha Zakaria, Khairi Asyraf",
+      "cast": [
+        "Zarif Ghazzi",
+        "Mierul Aiman",
+        "Dai Fuad",
+        "Akmal Asyraf",
+        "Chech Harith",
+        "Evertts Gomes",
+        "Zamarul Hisham"
+      ],
+      "synopsis": "Apabila Abbas kembali ke KUDRAT, sekolah itu dikepung pihak berkuasa secara mengejut berikutan kematian seorang pelajar yang telah lama disembunyikan oleh pihak pengurusan. Ketegangan antara pelajar elit dan pelajar biasiswa semakin memuncak. Ketika Piji nekad untuk menjatuhkan Pa, Abbas dan Kuda pula berjuang untuk menegakkan keadilan, sekaligus membongkar rahsia gelap yang mengancam seluruh institusi tersebut.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261015_Kudrat1968HighCouncil_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kudrat-1968-high-council",
+      "poster_path": "posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "slug": "crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "name": "Crayon Shinchan Movie: Spooky! My Yokai Vacation",
+      "release_date": "22 October 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Masaki Watanabe",
+      "cast": [
+        "Yumiko Kobayashi",
+        "Miki Narahashi",
+        "Toshiyuki Morikawa",
+        "Satomi Koorogi",
+        "Cho",
+        "Kikumi Umeda",
+        "Yoshimasa Hosoya"
+      ],
+      "synopsis": "One summer, mysterious supernatural phenomena begin appearing all across Japan, capturing the nation’s attention. Amid all the commotion, the Nohara family sets off for Akita Prefecture to visit Hiroshi’s hometown during their summer vacation. Unbeknownst to them, a suspicious figure watches them from the shadows of the garden. Looking forward to their long-awaited homecoming and the local fireworks festival, the Noharas spend a peaceful time at Grandpa Ginnosuke’s house. But the morning after they arrive in Akita, something inexplicable happens. Their room is mysteriously covered with flyers advertising “Obake-tion Village.” Excited by the promise of “All-you-can-eat Chocobi!”, Shinnosuke eagerly begs his family to take him there, and the Noharas decide to visit. As they travel through the ever-changing countryside of Akita, they stumble upon the forbidden entrance to the hidden Land of Yokai, a place no human is meant to enter. After wandering into the Land of Yokai, Hiroshi and Misae are exposed as humans. As punishment, their “butt-balls” are stolen, transforming them into yokai themselves! Worse still, anyone who loses their butt-balls doesn’t just become a yokai, they also gradually lose all memories of their life as a human.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_CrayonShinchantheMovieSpookyMyYokaiVacati_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/crayon-shinchan-movie-spooky-my-yokai-vacation",
+      "poster_path": "posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "clayface",
       "slug": "clayface",
       "name": "Clayface",
@@ -607,154 +750,6 @@
       "source_url": "https://www.gsc.com.my/movie/rumah-tanpa-cahaya",
       "poster_path": "posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "paw-patrol-the-dino-movie",
-      "slug": "paw-patrol-the-dino-movie",
-      "name": "Paw Patrol: The Dino Movie",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Cal Brunker",
-      "cast": [
-        "Mckenna Grace",
-        "Fortune Feimster",
-        "Terry Crews"
-      ],
-      "synopsis": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_PawPetrolTheDinoMovie_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/paw-patrol-the-dino-movie",
-      "poster_path": "posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paw-patrol-the-dino-movie-92a0f9be93ea5712.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "mutiny",
-      "slug": "mutiny",
-      "name": "Mutiny",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Jean-François Richet",
-      "cast": [
-        "Jason Statham",
-        "Annabelle Wallis",
-        "Ramon Tikaram"
-      ],
-      "synopsis": "After his billionaire industrialist boss is murdered in front of him, Cole Reed is set up to take the fall for the crime -- leaving him on the run as he works to uncover an international conspiracy.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260420_Mutiny_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/mutiny",
-      "poster_path": "posters/mutiny-f3dfd5a9365802c3.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/mutiny-f3dfd5a9365802c3.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "make-zhonghe-great-again",
-      "slug": "make-zhonghe-great-again",
-      "name": "Make Zhonghe Great Again",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Dong Runnian",
-      "cast": [
-        "Zhang Ruoyun",
-        "Bai Ke",
-        "Gao Ye",
-        "Da Peng"
-      ],
-      "synopsis": "When Liu Ben crosses paths with an unexpected partner, Ma Jie, the two unlikely underdogs join forces to navigate the challenges of the modern workplace. Through a series of bold and unconventional moves, they set out to uncover the hidden rules behind climbing the corporate ladder. Together, this perfectly mismatched duo attempts to crack the code to success and beat the system at its own game.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_MakeZhongheGreatAgain_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/make-zhonghe-great-again",
-      "poster_path": "posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/make-zhonghe-great-again-60b13a18a4068d45.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "kulyas-2",
-      "slug": "kulyas-2",
-      "name": "Kulyas 2",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Yunus Sevik",
-      "cast": [
-        "Seda Basayvaz",
-        "Can Yavuz",
-        "Muharrem Findicak",
-        "Cihan Yildiz",
-        "Gul Arslan"
-      ],
-      "synopsis": "Helen performs forbidden spells to win back her lover, unknowingly awakening the ancient curse of the Kulyas jinn. Set across Istanbul, Kars, and the U.S., she must fight terrifying forces to end the dark legacy threatening her bloodline.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_Kulyas2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kulyas-2",
-      "poster_path": "posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kulyas-2-39ee255bb7b056ec.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "insidious-out-of-the-further",
-      "slug": "insidious-out-of-the-further",
-      "name": "Insidious: Out of The Further",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Jacob Chase",
-      "cast": [
-        "Sam Spruell",
-        "Lin Shaye",
-        "Maisie Richardson-Sellers"
-      ],
-      "synopsis": "The horror series returns to its supernatural roots. A new protagonist faces mysterious apparitions that go far beyond classic haunting phenomena. Evil finds new ways into reality.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260414_InsidiousOutOfTheFurther_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/insidious-out-of-the-further",
-      "poster_path": "posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/insidious-out-of-the-further-bd29f14c5b1ad078.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]

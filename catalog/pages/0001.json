@@ -1,6 +1,148 @@
 {
   "movies": [
     {
+      "id": "rajakkal",
+      "slug": "rajakkal",
+      "name": "Rajakkal",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "C. Martin Raj",
+      "cast": [
+        "Irfan Zaini",
+        "Ravin Rao Santheran",
+        "Thevaguru Suppiah",
+        "Parvin Nair Surendran",
+        "C. Martin Raj"
+      ],
+      "synopsis": "Five friends. Ten years apart. One night that promises to be anything but ordinary.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261207_Rajakkal_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/rajakkal",
+      "poster_path": "posters/rajakkal-71ca636715052695.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rajakkal-71ca636715052695.jpg",
+      "first_seen_at": "2026-12-09T19:17:04Z"
+    },
+    {
+      "id": "igau",
+      "slug": "igau",
+      "name": "Igau",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Raihan Darman",
+      "cast": [
+        "Adriana Adnan",
+        "Niezam Zaidi",
+        "Fauzi Nawawi",
+        "Izuan Razali"
+      ],
+      "synopsis": "While photographing in the woods, Amar collapses and is rescued by a woman named Bella. The two soon face a series of mysterious events that blur the line between the real world and the supernatural. As they search for answers, the boundaries between reality, dreams and the spirit realm start to blur, and the unsettling mystery of people vanishing in the woods.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261207_Igau_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/igau",
+      "poster_path": "posters/igau-36b9b9580c31edbc.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/igau-36b9b9580c31edbc.jpg",
+      "first_seen_at": "2026-12-09T19:17:04Z"
+    },
+    {
+      "id": "cinta-lama-babak-kedua",
+      "slug": "cinta-lama-babak-kedua",
+      "name": "Cinta Lama Babak Kedua",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Romance"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Ivander Tedjasukmana",
+      "cast": [
+        "Sintya Marisca",
+        "Iskak Khivano",
+        "Widyawati",
+        "Slamet Rahardjo"
+      ],
+      "synopsis": "Raka and Ambar are preparing for their wedding when their plans are thrown into disarray. Raka`s grandmother, Sita, discovers that Ambar`s grandfather, Aby, is a former flame who once broke her heart. Ambar`s attempt to reconcile the two only sparks fresh conflict and strains her relationship with Raka. When Sita and Aby unexpectedly meet again in Bandung, their old feelings resurface, further complicating matters for their grandchildren.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261207_CintaLamaBabakKedua_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/cinta-lama-babak-kedua",
+      "poster_path": "posters/cinta-lama-babak-kedua-353cf03a61adb812.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cinta-lama-babak-kedua-353cf03a61adb812.jpg",
+      "first_seen_at": "2026-12-09T19:17:04Z"
+    },
+    {
+      "id": "bas-malam",
+      "slug": "bas-malam",
+      "name": "Bas Malam",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Shera Anwar, Zura Anwar",
+      "cast": [
+        "Beto Kusyairy",
+        "Azhan Rani",
+        "Zahiril Adzim",
+        "Fikree Bakar",
+        "Adam Shamil",
+        "Amy Dangin"
+      ],
+      "synopsis": "An express bus which makes multiple stops traveling from Kota Kinabalu to Tawau. The trip turns into a nightmare when the bus breaks down and becomes stranded on a deserted stretch of road. On board are six individuals who share a dark secret that links them all together. As the night deepens, a series of mysterious and terrifying events unfolds, claiming their lives one by one.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261207_BasMalam_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bas-malam",
+      "poster_path": "posters/bas-malam-9fe7e05bdd64a3bd.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bas-malam-9fe7e05bdd64a3bd.jpg",
+      "first_seen_at": "2026-12-09T19:17:04Z"
+    },
+    {
+      "id": "above-the-below",
+      "slug": "above-the-below",
+      "name": "Above The Below",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Idris Elba, Martin Owen",
+      "cast": [
+        "Idris Elba",
+        "Hero Fiennes Tiffin",
+        "Caitlin Fitzgerald"
+      ],
+      "synopsis": "Three astronauts are trapped when their damaged spacecraft hurled through the atmosphere and plunges into the depths of the ocean. With oxygen rapidly running out and hope fading, they are forced to make an unthinkable choice: who will risk everything to reach the surface and who will remain behind with the wreckage below.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261207_AboveTheBelow_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/above-the-below",
+      "poster_path": "posters/above-the-below-33c73a95016411bb.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/above-the-below-33c73a95016411bb.jpg",
+      "first_seen_at": "2026-12-09T19:17:04Z"
+    },
+    {
       "id": "train",
       "slug": "train",
       "name": "Train",
@@ -554,143 +696,6 @@
       "source_url": "https://www.gsc.com.my/movie/the-nine-emperor",
       "poster_path": "posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "takluk-2-op-daulat",
-      "slug": "takluk-2-op-daulat",
-      "name": "Takluk 2: OP Daulat",
-      "release_date": "26 November 2026",
-      "genres": [
-        "War"
-      ],
-      "spoken_languages": [
-        "BM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "Zulkarnain Azhar",
-      "cast": [
-        "Syafiq Kyle",
-        "Remy Ishak",
-        "Kamal Adli",
-        "Fadlan Hazim",
-        "Eman Manan",
-        "Nas-T",
-        "Luqman Hafidz",
-        "Taufiq Hanafi",
-        "Sara Ali"
-      ],
-      "synopsis": "Filem ini diinspirasikan daripada insiden sebenar yang terjadi semasa Op Daulat yang pernah menggegarkan negara pada 11 Februari 2013. Waktu itu, pengganas Sulu telah menceroboh Kampung Tanduo di Lahad Datu, Sabah. Pada akhir Ops Daulat, seramai 56 pengganas dilaporkan terbunuh bersama enam orang awam. Pertempuran juga mengakibatkan 12 orang wira negara gugur di medan perang setelah bergadai nyawa demi melindungi kedaulatan tanah air.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260903_Takluk2OpDaulat_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/takluk-2-op-daulat",
-      "poster_path": "posters/takluk-2-op-daulat-35c906d174694312.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/takluk-2-op-daulat-35c906d174694312.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "remember",
-      "slug": "remember",
-      "name": "Remember",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "TAG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Remember at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Remember_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/remember",
-      "poster_path": "posters/remember-acbdf6d9b1f8137a.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/remember-acbdf6d9b1f8137a.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "inherit",
-      "slug": "inherit",
-      "name": "Inherit",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "THA"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Banjong Pisanthanakun",
-      "cast": [
-        "Davika Hoorne",
-        "Baipor Thitiya Jirapornsilp",
-        "Sinjai Plengpanich",
-        "Trin Settachoke"
-      ],
-      "synopsis": "Woranart returns home looking as young and beautiful as when she disappeared 50 years ago. At over 80 years old, she still turns heads. However, she has not returned for a reunion with her wealthy family but to find a new host for the centipede demon within her, which seeks to pass its curse onto Woranart`s 18-year-old granddaughter, Oui.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Inherit_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/inherit",
-      "poster_path": "posters/inherit-8b21987d00cc5d16.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/inherit-8b21987d00cc5d16.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "hexed",
-      "slug": "hexed",
-      "name": "Hexed",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Jason Hand, Josie Trinidad",
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones"
-      ],
-      "synopsis": "An awkward teen and his Type-A mother learn his peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260417_Hexed_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/hexed",
-      "poster_path": "posters/hexed-9ea48b4dfa05ed9d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hexed-9ea48b4dfa05ed9d.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "focker-inlaw",
-      "slug": "focker-inlaw",
-      "name": "Focker In-Law",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Comedy"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "John Hamburg",
-      "cast": [
-        "RobertDeNiro",
-        "Ben Stiller",
-        "Ariana Grande"
-      ],
-      "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260416_Focker-In-Law_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/focker-inlaw",
-      "poster_path": "posters/focker-inlaw-795fc68d4ca5f538.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/focker-inlaw-795fc68d4ca5f538.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]

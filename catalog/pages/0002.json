@@ -1,6 +1,143 @@
 {
   "movies": [
     {
+      "id": "takluk-2-op-daulat",
+      "slug": "takluk-2-op-daulat",
+      "name": "Takluk 2: OP Daulat",
+      "release_date": "26 November 2026",
+      "genres": [
+        "War"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Zulkarnain Azhar",
+      "cast": [
+        "Syafiq Kyle",
+        "Remy Ishak",
+        "Kamal Adli",
+        "Fadlan Hazim",
+        "Eman Manan",
+        "Nas-T",
+        "Luqman Hafidz",
+        "Taufiq Hanafi",
+        "Sara Ali"
+      ],
+      "synopsis": "Filem ini diinspirasikan daripada insiden sebenar yang terjadi semasa Op Daulat yang pernah menggegarkan negara pada 11 Februari 2013. Waktu itu, pengganas Sulu telah menceroboh Kampung Tanduo di Lahad Datu, Sabah. Pada akhir Ops Daulat, seramai 56 pengganas dilaporkan terbunuh bersama enam orang awam. Pertempuran juga mengakibatkan 12 orang wira negara gugur di medan perang setelah bergadai nyawa demi melindungi kedaulatan tanah air.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260903_Takluk2OpDaulat_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/takluk-2-op-daulat",
+      "poster_path": "posters/takluk-2-op-daulat-35c906d174694312.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/takluk-2-op-daulat-35c906d174694312.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "remember",
+      "slug": "remember",
+      "name": "Remember",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "TAG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "",
+      "cast": [],
+      "synopsis": "Check showtimes and book tickets for Remember at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Remember_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/remember",
+      "poster_path": "posters/remember-acbdf6d9b1f8137a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/remember-acbdf6d9b1f8137a.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "inherit",
+      "slug": "inherit",
+      "name": "Inherit",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "THA"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Banjong Pisanthanakun",
+      "cast": [
+        "Davika Hoorne",
+        "Baipor Thitiya Jirapornsilp",
+        "Sinjai Plengpanich",
+        "Trin Settachoke"
+      ],
+      "synopsis": "Woranart returns home looking as young and beautiful as when she disappeared 50 years ago. At over 80 years old, she still turns heads. However, she has not returned for a reunion with her wealthy family but to find a new host for the centipede demon within her, which seeks to pass its curse onto Woranart`s 18-year-old granddaughter, Oui.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261123_Inherit_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/inherit",
+      "poster_path": "posters/inherit-8b21987d00cc5d16.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/inherit-8b21987d00cc5d16.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "hexed",
+      "slug": "hexed",
+      "name": "Hexed",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Jason Hand, Josie Trinidad",
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones"
+      ],
+      "synopsis": "An awkward teen and his Type-A mother learn his peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260417_Hexed_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hexed",
+      "poster_path": "posters/hexed-9ea48b4dfa05ed9d.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hexed-9ea48b4dfa05ed9d.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "focker-inlaw",
+      "slug": "focker-inlaw",
+      "name": "Focker In-Law",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "John Hamburg",
+      "cast": [
+        "RobertDeNiro",
+        "Ben Stiller",
+        "Ariana Grande"
+      ],
+      "synopsis": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260416_Focker-In-Law_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/focker-inlaw",
+      "poster_path": "posters/focker-inlaw-795fc68d4ca5f538.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/focker-inlaw-795fc68d4ca5f538.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "akal-imitasi",
       "slug": "akal-imitasi",
       "name": "Akal Imitasi",
@@ -590,149 +727,6 @@
       "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
       "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "hachan-shake-your-booty",
-      "slug": "hachan-shake-your-booty",
-      "name": "Ha-Chan, Shake Your Booty!",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Comedy"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "2 hr 2 mins",
-      "subtitles": [],
-      "classification": "18",
-      "director": "Josef Kubota Wladyka",
-      "cast": [
-        "Rinko Kikuchi",
-        "Alberto Guerra",
-        "1Alejandro Edda"
-      ],
-      "synopsis": "Haru and Luis love competing in Tokyo's ballroom dance scene, but after tragedy strikes, Haru withdraws into isolation. When friends coax her back to the studio, she develops an infatuation with the new instructor.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260828_Ha-ChanShakeYourBooty_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/hachan-shake-your-booty",
-      "poster_path": "posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hachan-shake-your-booty-6d438119d73ab5cc.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "godzilla-minus-zero",
-      "slug": "godzilla-minus-zero",
-      "name": "Godzilla Minus Zero",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Takashi Yamazaki",
-      "cast": [
-        "Ryûnosuke Kamiki",
-        "Minami Hamabe",
-        "Miou Tanaka"
-      ],
-      "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GodzillaMinusZero_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/godzilla-minus-zero",
-      "poster_path": "posters/godzilla-minus-zero-ae789106774c4d72.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/godzilla-minus-zero-ae789106774c4d72.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "baga",
-      "slug": "baga",
-      "name": "Baga",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "BM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Ariff Zulkarnain",
-      "cast": [
-        "Amir Ahnaf",
-        "Amirah Razak",
-        "Wan Hanafi Su"
-      ],
-      "synopsis": "Set in a conservative seaside village on Malaysia`s East Coast, the film follows Jani and Melur, two young lovers trapped between inherited realities and dreams of escape. When an unexpected pregnancy forces them into a difficult choice, Jani turns to the drug trade in a desperate attempt to secure their future. As love collides with addiction, poverty, and tradition, the couple must confront the cost of survival in a community where opportunities are scarce and every choice carries consequences.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261025_BagaEsokUntukSiapa_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/baga",
-      "poster_path": "posters/baga-d329eab7b49a8cdd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/baga-d329eab7b49a8cdd.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "kudrat-1968-high-council",
-      "slug": "kudrat-1968-high-council",
-      "name": "Kudrat 1968: High Council",
-      "release_date": "29 October 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "BM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Zulaikha Zakaria, Khairi Asyraf",
-      "cast": [
-        "Zarif Ghazzi",
-        "Mierul Aiman",
-        "Dai Fuad",
-        "Akmal Asyraf",
-        "Chech Harith",
-        "Evertts Gomes",
-        "Zamarul Hisham"
-      ],
-      "synopsis": "Apabila Abbas kembali ke KUDRAT, sekolah itu dikepung pihak berkuasa secara mengejut berikutan kematian seorang pelajar yang telah lama disembunyikan oleh pihak pengurusan. Ketegangan antara pelajar elit dan pelajar biasiswa semakin memuncak. Ketika Piji nekad untuk menjatuhkan Pa, Abbas dan Kuda pula berjuang untuk menegakkan keadilan, sekaligus membongkar rahsia gelap yang mengancam seluruh institusi tersebut.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261015_Kudrat1968HighCouncil_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kudrat-1968-high-council",
-      "poster_path": "posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "crayon-shinchan-movie-spooky-my-yokai-vacation",
-      "slug": "crayon-shinchan-movie-spooky-my-yokai-vacation",
-      "name": "Crayon Shinchan Movie: Spooky! My Yokai Vacation",
-      "release_date": "22 October 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Masaki Watanabe",
-      "cast": [
-        "Yumiko Kobayashi",
-        "Miki Narahashi",
-        "Toshiyuki Morikawa",
-        "Satomi Koorogi",
-        "Cho",
-        "Kikumi Umeda",
-        "Yoshimasa Hosoya"
-      ],
-      "synopsis": "One summer, mysterious supernatural phenomena begin appearing all across Japan, capturing the nation’s attention. Amid all the commotion, the Nohara family sets off for Akita Prefecture to visit Hiroshi’s hometown during their summer vacation. Unbeknownst to them, a suspicious figure watches them from the shadows of the garden. Looking forward to their long-awaited homecoming and the local fireworks festival, the Noharas spend a peaceful time at Grandpa Ginnosuke’s house. But the morning after they arrive in Akita, something inexplicable happens. Their room is mysteriously covered with flyers advertising “Obake-tion Village.” Excited by the promise of “All-you-can-eat Chocobi!”, Shinnosuke eagerly begs his family to take him there, and the Noharas decide to visit. As they travel through the ever-changing countryside of Akita, they stumble upon the forbidden entrance to the hidden Land of Yokai, a place no human is meant to enter. After wandering into the Land of Yokai, Hiroshi and Misae are exposed as humans. As punishment, their “butt-balls” are stolen, transforming them into yokai themselves! Worse still, anyone who loses their butt-balls doesn’t just become a yokai, they also gradually lose all memories of their life as a human.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261014_CrayonShinchantheMovieSpookyMyYokaiVacati_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/crayon-shinchan-movie-spooky-my-yokai-vacation",
-      "poster_path": "posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/crayon-shinchan-movie-spooky-my-yokai-vacation-d4cf784361ee0696.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]
