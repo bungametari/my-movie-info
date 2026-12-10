@@ -1,6 +1,34 @@
 {
   "movies": [
     {
+      "id": "the-nine-emperor",
+      "slug": "the-nine-emperor",
+      "name": "The Nine Emperor",
+      "release_date": "26 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Don Hoe",
+      "cast": [
+        "Philip Keung",
+        "Yuan Teng",
+        "Jean Tan",
+        "Jovi Heng"
+      ],
+      "synopsis": "During the Nine Emperor Gods Festival, a mysterious spirit possession reveals a hidden death and a terrifying conspiracy. As evil forces grow stronger, a devoted temple master and his son, who has lost faith in the gods, must overcome their painful past and work together to uncover the truth.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261122_TheNineEmperor_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-nine-emperor",
+      "poster_path": "posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "takluk-2-op-daulat",
       "slug": "takluk-2-op-daulat",
       "name": "Takluk 2: OP Daulat",
@@ -697,36 +725,6 @@
       "source_url": "https://www.gsc.com.my/movie/sayang-sayang",
       "poster_path": "posters/sayang-sayang-46301d758f3b17ac.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sayang-sayang-46301d758f3b17ac.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "ramayana-rise-of-a-legend-tamil",
-      "slug": "ramayana-rise-of-a-legend-tamil",
-      "name": "Ramayana: Rise of A Legend (Tamil)",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Fantasy"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Nitesh Tiwari",
-      "cast": [
-        "Ranbir Kapoor",
-        "Ravi Dubey",
-        "Sai Pallavi",
-        "Yash",
-        "Sunny Deol",
-        "Vivek Oberoi"
-      ],
-      "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260929_Ramayana_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
-      "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]

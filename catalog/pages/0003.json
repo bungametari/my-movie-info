@@ -1,6 +1,36 @@
 {
   "movies": [
     {
+      "id": "ramayana-rise-of-a-legend-tamil",
+      "slug": "ramayana-rise-of-a-legend-tamil",
+      "name": "Ramayana: Rise of A Legend (Tamil)",
+      "release_date": "05 November 2026",
+      "genres": [
+        "Fantasy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Nitesh Tiwari",
+      "cast": [
+        "Ranbir Kapoor",
+        "Ravi Dubey",
+        "Sai Pallavi",
+        "Yash",
+        "Sunny Deol",
+        "Vivek Oberoi"
+      ],
+      "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260929_Ramayana_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
+      "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "hachan-shake-your-booty",
       "slug": "hachan-shake-your-booty",
       "name": "Ha-Chan, Shake Your Booty!",
@@ -720,36 +750,6 @@
       "source_url": "https://www.gsc.com.my/movie/irumudi-telugu",
       "poster_path": "posters/irumudi-telugu-be2239e2ce1b93a0.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/irumudi-telugu-be2239e2ce1b93a0.jpg",
-      "first_seen_at": "2026-08-23T19:17:02Z"
-    },
-    {
-      "id": "rumah-tanpa-cahaya",
-      "slug": "rumah-tanpa-cahaya",
-      "name": "Rumah Tanpa Cahaya",
-      "release_date": "20 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Odi Harahap",
-      "cast": [
-        "Ira Wibowo",
-        "Donny Damara",
-        "Lavicky Nicholas",
-        "Ridwan Ghany"
-      ],
-      "synopsis": "Nurul is the heart of the Qomar family. A mother who raised her two sons with love while running the Empal Gentong food stall that fed and sustained the household, welcoming even beggars with open arms. When she suddenly passes away, the family falls apart. The once lively stall goes silent, Qomar is consumed by loneliness, and their sons Samsul and Azizi finally grasp how much their mother meant to them. As they journey through grief and disconnection, they search for the light that can bring them back together.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260817_RumahTanpaCahaya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rumah-tanpa-cahaya",
-      "poster_path": "posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
       "first_seen_at": "2026-08-23T19:17:02Z"
     }
   ]

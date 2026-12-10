@@ -116,6 +116,34 @@
       "first_seen_at": "2026-12-09T19:17:04Z"
     },
     {
+      "id": "autopsy-dead-body-can-talk",
+      "slug": "autopsy-dead-body-can-talk",
+      "name": "Autopsy: Dead Body Can Talk",
+      "release_date": "10 December 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ozan Ruz",
+      "cast": [
+        "Masayu Anastasia",
+        "Samuel Rizal",
+        "Teuku Rifnu Wikana",
+        "Ge Pamungkas"
+      ],
+      "synopsis": "When forensic specialist Dr. Sumy Hastry performed an autopsy on a mutilated, unidentified woman, she begins to experience a range of premonitions and unexplained clues that go beyond formal forensic logic. Accompanied by her assistant, Yatna, and a documentary filmmaker, Mojo, Hastry investigates a series of mysterious deaths. Their investigation meets with skepticism from police investigator Rendra. Hastry`s intuition begins to test her integrity, family life, and professional credibility.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261209_AutopsyDeadBodyCanTalk_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/autopsy-dead-body-can-talk",
+      "poster_path": "posters/autopsy-dead-body-can-talk-23c8231e31b6ace8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/autopsy-dead-body-can-talk-23c8231e31b6ace8.jpg",
+      "first_seen_at": "2026-12-10T19:17:04Z"
+    },
+    {
       "id": "above-the-below",
       "slug": "above-the-below",
       "name": "Above The Below",
@@ -668,34 +696,6 @@
       "source_url": "https://www.gsc.com.my/movie/bachelor-party-deux",
       "poster_path": "posters/bachelor-party-deux-1adeebee475050f7.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bachelor-party-deux-1adeebee475050f7.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-nine-emperor",
-      "slug": "the-nine-emperor",
-      "name": "The Nine Emperor",
-      "release_date": "26 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Don Hoe",
-      "cast": [
-        "Philip Keung",
-        "Yuan Teng",
-        "Jean Tan",
-        "Jovi Heng"
-      ],
-      "synopsis": "During the Nine Emperor Gods Festival, a mysterious spirit possession reveals a hidden death and a terrifying conspiracy. As evil forces grow stronger, a devoted temple master and his son, who has lost faith in the gods, must overcome their painful past and work together to uncover the truth.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261122_TheNineEmperor_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-nine-emperor",
-      "poster_path": "posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-nine-emperor-3c1b3c180ce359a8.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]

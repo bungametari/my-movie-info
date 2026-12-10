@@ -1,6 +1,39 @@
 {
   "movies": [
     {
+      "id": "its-my-time",
+      "slug": "its-my-time",
+      "name": "It's My Time",
+      "release_date": "23 July 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Bai Xue",
+      "cast": [
+        "Michelle Yeoh",
+        "Liu Haoran",
+        "Sarina",
+        "Bai Ke",
+        "Han Tongsheng",
+        "Qi Xi",
+        "Liu Yang"
+      ],
+      "synopsis": "Zhao Yanhong (Michelle Yeoh) is a spirited grandmother whose energy seems decades younger than her age. Fearless, outspoken and impossible to underestimate, she refuses to let society decide what growing older should look like. After unexpectedly discovering her extraordinary talent for solving Magic Cubes, she crosses paths with Wu Youwei (Liu Haoran), a brilliant but disillusioned former world champion. Together, they embark on an unexpected journey into the competitive world of speedcubing, where each encourages the other to overcome personal setbacks and rediscover life's possibilities. As one woman begins chasing her dreams at seventy and one young prodigy searches for redemption, both discover that every twist of the cube brings them closer to rebuilding not only the puzzle—but also themselves.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260708_It'sMyTime_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/its-my-time",
+      "poster_path": "posters/its-my-time-449bb0725fe28325.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/its-my-time-449bb0725fe28325.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
       "id": "the-odyssey",
       "slug": "the-odyssey",
       "name": "The Odyssey",

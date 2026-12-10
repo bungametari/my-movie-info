@@ -1,6 +1,36 @@
 {
   "movies": [
     {
+      "id": "rumah-tanpa-cahaya",
+      "slug": "rumah-tanpa-cahaya",
+      "name": "Rumah Tanpa Cahaya",
+      "release_date": "20 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Odi Harahap",
+      "cast": [
+        "Ira Wibowo",
+        "Donny Damara",
+        "Lavicky Nicholas",
+        "Ridwan Ghany"
+      ],
+      "synopsis": "Nurul is the heart of the Qomar family. A mother who raised her two sons with love while running the Empal Gentong food stall that fed and sustained the household, welcoming even beggars with open arms. When she suddenly passes away, the family falls apart. The once lively stall goes silent, Qomar is consumed by loneliness, and their sons Samsul and Azizi finally grasp how much their mother meant to them. As they journey through grief and disconnection, they search for the light that can bring them back together.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260817_RumahTanpaCahaya_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/rumah-tanpa-cahaya",
+      "poster_path": "posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rumah-tanpa-cahaya-8223a4f0ce514134.jpg",
+      "first_seen_at": "2026-08-23T19:17:02Z"
+    },
+    {
       "id": "paw-patrol-the-dino-movie",
       "slug": "paw-patrol-the-dino-movie",
       "name": "Paw Patrol: The Dino Movie",
@@ -726,39 +756,6 @@
       "source_url": "https://www.gsc.com.my/movie/jana-nayagan",
       "poster_path": "posters/jana-nayagan-60765fd2ba2a9338.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/jana-nayagan-60765fd2ba2a9338.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "its-my-time",
-      "slug": "its-my-time",
-      "name": "It's My Time",
-      "release_date": "23 July 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Bai Xue",
-      "cast": [
-        "Michelle Yeoh",
-        "Liu Haoran",
-        "Sarina",
-        "Bai Ke",
-        "Han Tongsheng",
-        "Qi Xi",
-        "Liu Yang"
-      ],
-      "synopsis": "Zhao Yanhong (Michelle Yeoh) is a spirited grandmother whose energy seems decades younger than her age. Fearless, outspoken and impossible to underestimate, she refuses to let society decide what growing older should look like. After unexpectedly discovering her extraordinary talent for solving Magic Cubes, she crosses paths with Wu Youwei (Liu Haoran), a brilliant but disillusioned former world champion. Together, they embark on an unexpected journey into the competitive world of speedcubing, where each encourages the other to overcome personal setbacks and rediscover life's possibilities. As one woman begins chasing her dreams at seventy and one young prodigy searches for redemption, both discover that every twist of the cube brings them closer to rebuilding not only the puzzle—but also themselves.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260708_It'sMyTime_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/its-my-time",
-      "poster_path": "posters/its-my-time-449bb0725fe28325.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/its-my-time-449bb0725fe28325.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z"
     }
   ]
