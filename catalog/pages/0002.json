@@ -1,6 +1,86 @@
 {
   "movies": [
     {
+      "id": "gunmaaster-g9",
+      "slug": "gunmaaster-g9",
+      "name": "Gunmaaster G9",
+      "release_date": "27 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "",
+      "cast": [],
+      "synopsis": "Check showtimes and book tickets for Gunmaaster G9 at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/logo.jpg",
+      "source_url": "https://www.gsc.com.my/movie/gunmaaster-g9",
+      "poster_path": "posters/gunmaaster-g9-1d9d9a824e494527.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gunmaaster-g9-1d9d9a824e494527.jpg",
+      "first_seen_at": "2026-11-30T19:17:02Z"
+    },
+    {
+      "id": "delivery-boy",
+      "slug": "delivery-boy",
+      "name": "Delivery Boy",
+      "release_date": "27 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Nani Darla",
+      "cast": [
+        "Leo Sivakumar",
+        "Radhikaa Sarathkumar",
+        "Brigida Saga"
+      ],
+      "synopsis": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DeliveryBoy_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/delivery-boy",
+      "poster_path": "posters/delivery-boy-ec637be6439dcd88.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/delivery-boy-ec637be6439dcd88.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bachelor-party-deux",
+      "slug": "bachelor-party-deux",
+      "name": "Bachelor Party D'Eux",
+      "release_date": "27 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "MAL"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Amal Neerad",
+      "cast": [
+        "Naslen",
+        "Kunchacko Boban",
+        "Tovino Thomas",
+        "Soubin Shahir",
+        "Sharafudheen",
+        "Sreenath Bhasi"
+      ],
+      "synopsis": "When the city around them descends into chaos, a loyal crew of thieves bound by their own code must pull off a risky escape together, refusing to leave anyone behind no matter how deadly the obstacles get.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261126_BachelorPartyD'Eux_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bachelor-party-deux",
+      "poster_path": "posters/bachelor-party-deux-1adeebee475050f7.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bachelor-party-deux-1adeebee475050f7.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "the-nine-emperor",
       "slug": "the-nine-emperor",
       "name": "The Nine Emperor",
@@ -630,101 +710,6 @@
       "source_url": "https://www.gsc.com.my/movie/scene",
       "poster_path": "posters/scene-4b5715c834d3ed27.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/scene-4b5715c834d3ed27.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-rope-curse-4-kuntilanak",
-      "slug": "the-rope-curse-4-kuntilanak",
-      "name": "The Rope Curse 4: Kuntilanak",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Liao Shih-Han",
-      "cast": [
-        "Vera Chen",
-        "Chen Bor Jeng",
-        "Wilson Hsu",
-        "Travis Hu"
-      ],
-      "synopsis": "Zhen Hong returns to Indonesia, carrying the ashes of his sister Mila. He has two reasons for the journey: to fulfill her final wish and to find their estranged Chinese father. Meanwhile, Jia Min`s aunt witnesses Mila`s tragic death and is immediately possessed by an evil spirit. Master Xi discovers that she is missing one of her three souls and seven spirits, a condition that can only be resolved by finding the source of the matter. They travel to Indonesia, where bizarre occurrences lead them to realise the events are connected to the local legend of Kuntilanak.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261102_TheRopeCurse4Kuntilanak_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-rope-curse-4-kuntilanak",
-      "poster_path": "posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-rope-curse-4-kuntilanak-a5f362c3f265fc98.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-cat-in-the-hat",
-      "slug": "the-cat-in-the-hat",
-      "name": "The Cat In The Hat",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Alessandro Carloni, Erica Rivinoja",
-      "cast": [
-        "Matt Berry",
-        "Bill Hader",
-        "Quinta Brunson",
-        "Bowen Yang",
-        "America Ferrera",
-        "Xochitl Gomez",
-        "Tiago Martinez",
-        "Paula Pell",
-        "Tituss Burgess",
-        "Giancarlo Esposito"
-      ],
-      "synopsis": "A clever cat brings chaos and mischief to a pair of siblings struggling with their move to a new town.",
-      "poster_source_url": "https://poster.gsc.com.my/2025/250702_TheCatInTheHat_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-cat-in-the-hat",
-      "poster_path": "posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "sayang-sayang",
-      "slug": "sayang-sayang",
-      "name": "Sayang Sayang",
-      "release_date": "05 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Tang Hsiang-Chu",
-      "cast": [
-        "Mhia Firdaus",
-        "Nandagopall Mohan",
-        "Sasha Tang",
-        "Lee Lee-Zen",
-        "Jo Kukathas",
-        "Ong Ai Leng",
-        "Farah Ahmad",
-        "Amir Ahnaf",
-        "Khir Rahman"
-      ],
-      "synopsis": "Set against the backdrop of Malaysia`s East Coast, the film follows three deaf youths from different backgrounds, Ajay, Mina and San San, as they navigate identity, dreams and their place in the world. Bound by family, community and love, their stories unfold into a moving portrait of acceptance, understanding and human connection across cultural and social differences.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261102_SayangSayang_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/sayang-sayang",
-      "poster_path": "posters/sayang-sayang-46301d758f3b17ac.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sayang-sayang-46301d758f3b17ac.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]

@@ -1,6 +1,95 @@
 {
   "movies": [
     {
+      "id": "above-below",
+      "slug": "above-below",
+      "name": "Above & Below",
+      "release_date": "06 August 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "1 hr 36 mins",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Jesse V. Johnson",
+      "cast": [
+        "Ramiro Alonso",
+        "Antonio Banderas",
+        "Ryan Bertroche"
+      ],
+      "synopsis": "Friends embark on a dream vacation of parties and diving, but their trip takes a terrifying turn when criminals attack them at sea.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260803_AboveBelow_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/above-below",
+      "poster_path": "posters/above-below-000dac67ae045af4.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/above-below-000dac67ae045af4.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "spiderman-brand-new-day",
+      "slug": "spiderman-brand-new-day",
+      "name": "Spider-Man: Brand New Day",
+      "release_date": "30 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Destin Daniel Cretton",
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Sadie Sink",
+        "Jacob Batalon",
+        "Mark Ruffalo",
+        "Jon Bernthal",
+        "Michael Mando"
+      ],
+      "synopsis": "It's a BRAND-NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn’t remember him --and the pressure of seeing his old friends move on without him --sparks a change in Peter he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves -a powerful villain no one can even see. The world may have forgotten Peter Parker, but he hasn’t forgotten them.",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250401_Spider-ManBrandNewDay_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/spiderman-brand-new-day",
+      "poster_path": "posters/spiderman-brand-new-day-42ec0b8e23f30dde.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/spiderman-brand-new-day-42ec0b8e23f30dde.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
+      "id": "jana-nayagan",
+      "slug": "jana-nayagan",
+      "name": "Jana Nayagan",
+      "release_date": "23 July 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "H. Vinoth",
+      "cast": [
+        "Thalapathy Vijay",
+        "Pooja Hegde",
+        "Bobby Deol"
+      ],
+      "synopsis": "Thalapthy Vijay is adamant about getting even with a powerful businessman who cost him money. He is prepared to square off against the formidable foe and resolve their issues amicably.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260105_JanaNayagan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/jana-nayagan",
+      "poster_path": "posters/jana-nayagan-60765fd2ba2a9338.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/jana-nayagan-60765fd2ba2a9338.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z"
+    },
+    {
       "id": "its-my-time",
       "slug": "its-my-time",
       "name": "It's My Time",

@@ -1,6 +1,87 @@
 {
   "movies": [
     {
+      "id": "family-boy",
+      "slug": "family-boy",
+      "name": "Family Boy",
+      "release_date": "11 December 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Mithun Manickam",
+      "cast": [
+        "Mithun Manickam",
+        "M. Sukumar",
+        "Saran Suthakaran",
+        "Anugraha S Nambiar"
+      ],
+      "synopsis": "Check showtimes and book tickets for Family Boy at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261209_FamilyBoy_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/family-boy",
+      "poster_path": "posters/family-boy-4d11752d53925b2c.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/family-boy-4d11752d53925b2c.jpg",
+      "first_seen_at": "2026-12-11T19:17:04Z"
+    },
+    {
+      "id": "arivu",
+      "slug": "arivu",
+      "name": "Arivu",
+      "release_date": "11 December 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Sathyasiva",
+      "cast": [
+        "Vijay Kumar",
+        "Kayal Anandhi",
+        "I.M. Vijayan",
+        "Singampuli"
+      ],
+      "synopsis": "A teacher in a mountain village attempts to recruit students but discovers the women have been conditioned to fear education, putting him and his romantic interest in danger.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261209_Arivu_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/arivu",
+      "poster_path": "posters/arivu-04cffe2302a4e3ac.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/arivu-04cffe2302a4e3ac.jpg",
+      "first_seen_at": "2026-12-11T19:17:04Z"
+    },
+    {
+      "id": "america-aavi",
+      "slug": "america-aavi",
+      "name": "America Aavi",
+      "release_date": "11 December 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Napoleon",
+      "cast": [
+        "Thanjai JPR"
+      ],
+      "synopsis": "Check showtimes and book tickets for America Aavi at GSC Cinemas Malaysia.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261209_AmericaAavi_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/america-aavi",
+      "poster_path": "posters/america-aavi-a6482c5e0bce3933.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/america-aavi-a6482c5e0bce3933.jpg",
+      "first_seen_at": "2026-12-11T19:17:04Z"
+    },
+    {
       "id": "rajakkal",
       "slug": "rajakkal",
       "name": "Rajakkal",
@@ -616,86 +697,6 @@
       "source_url": "https://www.gsc.com.my/movie/niram",
       "poster_path": "posters/niram-662507bac371d069.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/niram-662507bac371d069.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "gunmaaster-g9",
-      "slug": "gunmaaster-g9",
-      "name": "Gunmaaster G9",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "",
-      "cast": [],
-      "synopsis": "Check showtimes and book tickets for Gunmaaster G9 at GSC Cinemas Malaysia.",
-      "poster_source_url": "https://poster.gsc.com.my/logo.jpg",
-      "source_url": "https://www.gsc.com.my/movie/gunmaaster-g9",
-      "poster_path": "posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gunmaaster-g9-1d9d9a824e494527.jpg",
-      "first_seen_at": "2026-11-30T19:17:02Z"
-    },
-    {
-      "id": "delivery-boy",
-      "slug": "delivery-boy",
-      "name": "Delivery Boy",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Nani Darla",
-      "cast": [
-        "Leo Sivakumar",
-        "Radhikaa Sarathkumar",
-        "Brigida Saga"
-      ],
-      "synopsis": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_DeliveryBoy_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/delivery-boy",
-      "poster_path": "posters/delivery-boy-ec637be6439dcd88.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/delivery-boy-ec637be6439dcd88.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "bachelor-party-deux",
-      "slug": "bachelor-party-deux",
-      "name": "Bachelor Party D'Eux",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "MAL"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Amal Neerad",
-      "cast": [
-        "Naslen",
-        "Kunchacko Boban",
-        "Tovino Thomas",
-        "Soubin Shahir",
-        "Sharafudheen",
-        "Sreenath Bhasi"
-      ],
-      "synopsis": "When the city around them descends into chaos, a loyal crew of thieves bound by their own code must pull off a risky escape together, refusing to leave anyone behind no matter how deadly the obstacles get.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261126_BachelorPartyD'Eux_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/bachelor-party-deux",
-      "poster_path": "posters/bachelor-party-deux-1adeebee475050f7.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bachelor-party-deux-1adeebee475050f7.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]
