@@ -1,6 +1,42 @@
 {
   "movies": [
     {
+      "id": "all-wishes-come-true",
+      "slug": "all-wishes-come-true",
+      "name": "All Wishes Come True",
+      "release_date": "27 August 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Mu Zhengyang",
+      "cast": [
+        "Chen Hao",
+        "Li Shaozhe",
+        "Lidong",
+        "Huang Guo",
+        "Dong Tianyi",
+        "Yu Pengli",
+        "Huang Yushuo",
+        "Zhang Yunqi",
+        "Deng Xiansen",
+        "Cao Zhishan"
+      ],
+      "synopsis": "Eight grassroots mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the \"Eight Immortals.\"",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260810_AllWishesComeTrue_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/all-wishes-come-true",
+      "poster_path": "posters/all-wishes-come-true-1f60dbb7fd644a8d.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/all-wishes-come-true-1f60dbb7fd644a8d.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z"
+    },
+    {
       "id": "toxic",
       "slug": "toxic",
       "name": "Toxic",
@@ -727,38 +763,6 @@
       "source_url": "https://www.gsc.com.my/movie/possessed",
       "poster_path": "posters/possessed-7456ef7dad8c72e6.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/possessed-7456ef7dad8c72e6.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z"
-    },
-    {
-      "id": "irumbuth-thottam",
-      "slug": "irumbuth-thottam",
-      "name": "Irumbuth Thottam",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Jaydev Jayakumar",
-      "cast": [
-        "Irfan Zaini",
-        "Logavarman",
-        "Marie Dashani",
-        "Mohana Raj",
-        "Dhurgaashini",
-        "Vino Shan"
-      ],
-      "synopsis": "Police officers Rahim(Irfan Zaini) and Easwaran(Logavarman) begin investigating the disappearance of 15-year-old student in the town of Sri Tebong. As the investigation unfolds, they uncover hidden secrets, unexpected connections, and dark truths buried within the community and the mysteries hidden behind ordinary lives.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260708_IRUMBUTHTHOTTAM_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/irumbuth-thottam",
-      "poster_path": "posters/irumbuth-thottam-7d6b2db14c383a2f.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/irumbuth-thottam-7d6b2db14c383a2f.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z"
     }
   ]

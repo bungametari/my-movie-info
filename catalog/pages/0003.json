@@ -1,6 +1,33 @@
 {
   "movies": [
     {
+      "id": "scene",
+      "slug": "scene",
+      "name": "Scene",
+      "release_date": "06 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "",
+      "cast": [
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen K. Gafoor"
+      ],
+      "synopsis": "The story follows an eccentric police officer (DSP Inbaraj) and his quirky team whose lives take an unexpected and chaotic turn after they are assigned a new mission involving an erstwhile law enforcement officer who was thrown out of the force.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261028_Scene_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/scene",
+      "poster_path": "posters/scene-4b5715c834d3ed27.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/scene-4b5715c834d3ed27.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "the-rope-curse-4-kuntilanak",
       "slug": "the-rope-curse-4-kuntilanak",
       "name": "The Rope Curse 4: Kuntilanak",
@@ -56,6 +83,7 @@
         "Giancarlo Esposito"
       ],
       "synopsis": "A clever cat brings chaos and mischief to a pair of siblings struggling with their move to a new town.",
+      "trailer_youtube_id": "IXCXHPHovSE",
       "poster_source_url": "https://poster.gsc.com.my/2025/250702_TheCatInTheHat_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/the-cat-in-the-hat",
       "poster_path": "posters/the-cat-in-the-hat-eb2595c97d80ba34.jpg",
@@ -119,6 +147,7 @@
         "Vivek Oberoi"
       ],
       "synopsis": "Based on the celebrated ancient epic known to billions, Namit Malhotra's Ramayana: Rise of a Legend tells the story of Rama, a prince bound by sacrifice; Ravana, an immortal king driven by vengeance; and the prophecy that binds their fates together. It stars Ranbir Kapoor, Yash and Sai Pallavi.",
+      "trailer_youtube_id": "TOrBJUaZNM8",
       "poster_source_url": "https://poster.gsc.com.my/2026/260929_Ramayana_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/ramayana-rise-of-a-legend-tamil",
       "poster_path": "posters/ramayana-rise-of-a-legend-tamil-10144c7df3035aa8.jpg",
@@ -173,6 +202,7 @@
         "Miou Tanaka"
       ],
       "synopsis": "Set in 1949, the Shikishima family confronts a fresh catastrophe two years after surviving their previous ordeal with the legendary monster.",
+      "trailer_youtube_id": "MsZduDhrE_0",
       "poster_source_url": "https://poster.gsc.com.my/2026/260805_GodzillaMinusZero_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/godzilla-minus-zero",
       "poster_path": "posters/godzilla-minus-zero-ae789106774c4d72.jpg",
@@ -231,6 +261,7 @@
         "Zamarul Hisham"
       ],
       "synopsis": "Apabila Abbas kembali ke KUDRAT, sekolah itu dikepung pihak berkuasa secara mengejut berikutan kematian seorang pelajar yang telah lama disembunyikan oleh pihak pengurusan. Ketegangan antara pelajar elit dan pelajar biasiswa semakin memuncak. Ketika Piji nekad untuk menjatuhkan Pa, Abbas dan Kuda pula berjuang untuk menegakkan keadilan, sekaligus membongkar rahsia gelap yang mengancam seluruh institusi tersebut.",
+      "trailer_youtube_id": "A-hxDLeaWnY",
       "poster_source_url": "https://poster.gsc.com.my/2026/261015_Kudrat1968HighCouncil_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/kudrat-1968-high-council",
       "poster_path": "posters/kudrat-1968-high-council-c0787e766430cb5a.jpg",
@@ -290,6 +321,7 @@
         "Naomi Ackie"
       ],
       "synopsis": "A shape-shifting creature made of magical clay haunts Gotham City, alternating between villain and ally of Batman. Multiple tragic figures have taken on the Clayface mantle over the years.",
+      "trailer_youtube_id": "9BXtDDlPCVU",
       "poster_source_url": "https://poster.gsc.com.my/2026/260423_Clayface_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/clayface",
       "poster_path": "posters/clayface-dfb70b94bd4dffda.jpg",
@@ -717,42 +749,6 @@
       "source_url": "https://www.gsc.com.my/movie/chelot",
       "poster_path": "posters/chelot-af169c953ecf5041.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chelot-af169c953ecf5041.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z"
-    },
-    {
-      "id": "all-wishes-come-true",
-      "slug": "all-wishes-come-true",
-      "name": "All Wishes Come True",
-      "release_date": "27 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Mu Zhengyang",
-      "cast": [
-        "Chen Hao",
-        "Li Shaozhe",
-        "Lidong",
-        "Huang Guo",
-        "Dong Tianyi",
-        "Yu Pengli",
-        "Huang Yushuo",
-        "Zhang Yunqi",
-        "Deng Xiansen",
-        "Cao Zhishan"
-      ],
-      "synopsis": "Eight grassroots mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the \"Eight Immortals.\"",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260810_AllWishesComeTrue_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/all-wishes-come-true",
-      "poster_path": "posters/all-wishes-come-true-1f60dbb7fd644a8d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/all-wishes-come-true-1f60dbb7fd644a8d.jpg",
       "first_seen_at": "2026-08-29T20:55:47Z"
     }
   ]

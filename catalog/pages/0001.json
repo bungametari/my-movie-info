@@ -1,6 +1,34 @@
 {
   "movies": [
     {
+      "id": "mr-bhaarath",
+      "slug": "mr-bhaarath",
+      "name": "Mr Bhaarath",
+      "release_date": "11 December 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Niranjan",
+      "cast": [
+        "Adithya Kathir",
+        "Bala Saravanan",
+        "Samyuktha Viswanathan"
+      ],
+      "synopsis": "A naive young man with a childlike view unwittingly disrupts his older brother`s efforts to honour a family tradition before marriage. An unexpected romance emerges as his sincerity helps others gain new perspective.",
+      "trailer_youtube_id": "FYC3FA3v11E",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261209_MrBhaarath_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/mr-bhaarath",
+      "poster_path": "posters/mr-bhaarath-b25dcfede1a271fe.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/mr-bhaarath-b25dcfede1a271fe.jpg",
+      "first_seen_at": "2026-12-12T11:08:26Z"
+    },
+    {
       "id": "family-boy",
       "slug": "family-boy",
       "name": "Family Boy",
@@ -22,6 +50,7 @@
         "Anugraha S Nambiar"
       ],
       "synopsis": "Check showtimes and book tickets for Family Boy at GSC Cinemas Malaysia.",
+      "trailer_youtube_id": "cxC3G0bMt8I",
       "poster_source_url": "https://poster.gsc.com.my/2026/261209_FamilyBoy_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/family-boy",
       "poster_path": "posters/family-boy-4d11752d53925b2c.jpg",
@@ -50,6 +79,7 @@
         "Singampuli"
       ],
       "synopsis": "A teacher in a mountain village attempts to recruit students but discovers the women have been conditioned to fear education, putting him and his romantic interest in danger.",
+      "trailer_youtube_id": "v9Tg2zkl8co",
       "poster_source_url": "https://poster.gsc.com.my/2026/261209_Arivu_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/arivu",
       "poster_path": "posters/arivu-04cffe2302a4e3ac.jpg",
@@ -75,6 +105,7 @@
         "Thanjai JPR"
       ],
       "synopsis": "Check showtimes and book tickets for America Aavi at GSC Cinemas Malaysia.",
+      "trailer_youtube_id": "8d6crXSbbI0",
       "poster_source_url": "https://poster.gsc.com.my/2026/261209_AmericaAavi_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/america-aavi",
       "poster_path": "posters/america-aavi-a6482c5e0bce3933.jpg",
@@ -104,6 +135,7 @@
         "C. Martin Raj"
       ],
       "synopsis": "Five friends. Ten years apart. One night that promises to be anything but ordinary.",
+      "trailer_youtube_id": "jxdDABF8FPc",
       "poster_source_url": "https://poster.gsc.com.my/2026/261207_Rajakkal_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/rajakkal",
       "poster_path": "posters/rajakkal-71ca636715052695.jpg",
@@ -132,6 +164,7 @@
         "Izuan Razali"
       ],
       "synopsis": "While photographing in the woods, Amar collapses and is rescued by a woman named Bella. The two soon face a series of mysterious events that blur the line between the real world and the supernatural. As they search for answers, the boundaries between reality, dreams and the spirit realm start to blur, and the unsettling mystery of people vanishing in the woods.",
+      "trailer_youtube_id": "-O_DRfobNuM",
       "poster_source_url": "https://poster.gsc.com.my/2026/261207_Igau_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/igau",
       "poster_path": "posters/igau-36b9b9580c31edbc.jpg",
@@ -160,6 +193,7 @@
         "Slamet Rahardjo"
       ],
       "synopsis": "Raka and Ambar are preparing for their wedding when their plans are thrown into disarray. Raka`s grandmother, Sita, discovers that Ambar`s grandfather, Aby, is a former flame who once broke her heart. Ambar`s attempt to reconcile the two only sparks fresh conflict and strains her relationship with Raka. When Sita and Aby unexpectedly meet again in Bandung, their old feelings resurface, further complicating matters for their grandchildren.",
+      "trailer_youtube_id": "HFKPYdJlbVw",
       "poster_source_url": "https://poster.gsc.com.my/2026/261207_CintaLamaBabakKedua_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/cinta-lama-babak-kedua",
       "poster_path": "posters/cinta-lama-babak-kedua-353cf03a61adb812.jpg",
@@ -190,6 +224,7 @@
         "Amy Dangin"
       ],
       "synopsis": "An express bus which makes multiple stops traveling from Kota Kinabalu to Tawau. The trip turns into a nightmare when the bus breaks down and becomes stranded on a deserted stretch of road. On board are six individuals who share a dark secret that links them all together. As the night deepens, a series of mysterious and terrifying events unfolds, claiming their lives one by one.",
+      "trailer_youtube_id": "rIvzTultthk",
       "poster_source_url": "https://poster.gsc.com.my/2026/261207_BasMalam_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/bas-malam",
       "poster_path": "posters/bas-malam-9fe7e05bdd64a3bd.jpg",
@@ -218,6 +253,7 @@
         "Ge Pamungkas"
       ],
       "synopsis": "When forensic specialist Dr. Sumy Hastry performed an autopsy on a mutilated, unidentified woman, she begins to experience a range of premonitions and unexplained clues that go beyond formal forensic logic. Accompanied by her assistant, Yatna, and a documentary filmmaker, Mojo, Hastry investigates a series of mysterious deaths. Their investigation meets with skepticism from police investigator Rendra. Hastry`s intuition begins to test her integrity, family life, and professional credibility.",
+      "trailer_youtube_id": "AoaXHnRgwks",
       "poster_source_url": "https://poster.gsc.com.my/2026/261209_AutopsyDeadBodyCanTalk_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/autopsy-dead-body-can-talk",
       "poster_path": "posters/autopsy-dead-body-can-talk-23c8231e31b6ace8.jpg",
@@ -245,6 +281,7 @@
         "Caitlin Fitzgerald"
       ],
       "synopsis": "Three astronauts are trapped when their damaged spacecraft hurled through the atmosphere and plunges into the depths of the ocean. With oxygen rapidly running out and hope fading, they are forced to make an unthinkable choice: who will risk everything to reach the surface and who will remain behind with the wreckage below.",
+      "trailer_youtube_id": "uO4wsV7HEUY",
       "poster_source_url": "https://poster.gsc.com.my/2026/261207_AboveTheBelow_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/above-the-below",
       "poster_path": "posters/above-the-below-33c73a95016411bb.jpg",
@@ -279,6 +316,7 @@
         "and Dimple Hayathi."
       ],
       "synopsis": "Protagonist boards Blue Mountain Express train to Chennai. In Train he is forced to investigate a few murders. Who murdered them, the reason behind these murders, and what happened to him by the end of the journey form the rest of the story.",
+      "trailer_youtube_id": "RpjvbsqyUUQ",
       "poster_source_url": "https://poster.gsc.com.my/2026/261202_Train_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/train",
       "poster_path": "posters/train-73d58758b329485a.jpg",
@@ -307,6 +345,7 @@
         "Prashant Tamang"
       ],
       "synopsis": "The war film is directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi and Prashant Tamang in his final film appearance.",
+      "trailer_youtube_id": "WWthtnGbxUM",
       "poster_source_url": "https://poster.gsc.com.my/2026/261202_MaatrubhumiMayWarRestinPeace_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/maatrubhumi-may-war-rest-in-peace",
       "poster_path": "posters/maatrubhumi-may-war-rest-in-peace-a3d4726b62156245.jpg",
@@ -333,6 +372,7 @@
         "Nikila Vimal"
       ],
       "synopsis": "Three strangers — Jayanthan, Veena, and Shruthi — cross paths in an unexpected journey filled with laughter, emotions, and heartwarming connections that change their perspectives on life, love, and relationships.",
+      "trailer_youtube_id": "w_xelqOAdRk",
       "poster_source_url": "https://poster.gsc.com.my/2026/261202_HelloKadhal_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/hello-kadhal",
       "poster_path": "posters/hello-kadhal-715f13a8499a484f.jpg",
@@ -360,6 +400,7 @@
         "Randeep Hooda"
       ],
       "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer, rose from humble beginnings to become one of Maharashtra`s most celebrated folk theatre artists.",
+      "trailer_youtube_id": "OXS4CaoyWkY",
       "poster_source_url": "https://poster.gsc.com.my/2026/261202_Eetha_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/eetha",
       "poster_path": "posters/eetha-75d01a5d1c989e2c.jpg",
@@ -389,6 +430,7 @@
         "Amanda Seyfried"
       ],
       "synopsis": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+      "trailer_youtube_id": "JWiOVcQcAkY",
       "poster_source_url": "https://poster.gsc.com.my/2026/261030_YouCanSeeEverything_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/you-can-see-everything",
       "poster_path": "posters/you-can-see-everything-e3d23eb3c64a0c7e.jpg",
@@ -416,6 +458,7 @@
         "Kristen Bell"
       ],
       "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
+      "trailer_youtube_id": "1T-KNxZSJno",
       "poster_source_url": "https://poster.gsc.com.my/2026/260805_ViolentNight2_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/violent-night-2",
       "poster_path": "posters/violent-night-2-c15ef848da091295.jpg",
@@ -445,6 +488,7 @@
         "June Lojong"
       ],
       "synopsis": "After a tragic car accident leaves ER doctor Selina Tan bereft of her unborn child and her memory fractured, she retreats with her husband, Jack, to her family’s secluded estate on Pulau Carey. Amid the quiet of the island, Selina encounters Zakiah, the enigmatic housekeeper, who guides her through Mah Meri rituals and ancestral practices. As Selina seeks reprieve from her accident and tries to recover from her retrograde memory loss, visions of a mysterious woman in red blur the line between reality and imagination. Secrets emerge - Jack’s affair, past manipulations, and hidden lives intersect with Selina’s confusion of what she really did on the night of the accident. Together with unexpected allies, Selina navigates a treacherous path of obsession, betrayal, and vengeance, culminating in a harrowing confrontation where survival demands unimaginable choices.",
+      "trailer_youtube_id": "_auQI55CA8A",
       "poster_source_url": "https://poster.gsc.com.my/2026/261130_TillDeathDoUsPart_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/till-death-do-us-part",
       "poster_path": "posters/till-death-do-us-part-dbdd673b7bd253bb.jpg",
@@ -472,6 +516,7 @@
         "Amerul Affendi"
       ],
       "synopsis": "Former footballer Faiz is left paralysed after a hit-and-run accident. His life brings him together with Amelia, a scuba diving instructor committed to helping people with disabilities explore the underwater world. Their journey takes a turn when a shocking revelation exposes Kamal, a boat operator involved in fish bombing and coral theft. Kamal is also linked to the accident that left Faiz unable to walk.",
+      "trailer_youtube_id": "BtxokN3NjAc",
       "poster_source_url": "https://poster.gsc.com.my/2026/261126_TakdirTerakhir_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/takdir-terakhir",
       "poster_path": "posters/takdir-terakhir-7a75a18cdd39c64a.jpg",
@@ -557,6 +602,7 @@
         "Konomi Kohara"
       ],
       "synopsis": "“Actually, I’m Touko Kirishima.” The audience cheers as the true identity of Touko Kirishima is revealed to be none other than nationally famed actress Mai Sakurajima. This is the same dream Sakuta Azusagawa had on Christmas Eve. Ever since Mai’s shocking reveal on April 1st, all the impossible happenings in everyone’s dreams start to come true. The hashtag #DREAMING, where posts about dreams become reality, disappears, and Sakuta experiences a distortion between reality and his own perception. As this happens, Sakuta receives a message from himself in the other possible world. “Stop Touko Kirishima, before reality is rewritten.” Sakuta searches for Touko Kirishima to return the world to its original state. This is a story about overcoming Puberty Syndrome itself.",
+      "trailer_youtube_id": "",
       "poster_source_url": "https://poster.gsc.com.my/2026/261110_RascalDoesNotDreamofaDearFriend_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/rascal-does-not-dream-of-a-dear-friend",
       "poster_path": "posters/rascal-does-not-dream-of-a-dear-friend-845679650b9b02df.jpg",
@@ -611,6 +657,7 @@
         "Moon Lee"
       ],
       "synopsis": "A recently released murderer, Zhong, returns to his fishing village because of his father's death. Ten years ago, Zhong was convicted of manslaughter and imprisoned for accidentally killing a young man from a neighbouring village. Haunted by guilt, Zhong seeks out the victim's family, who have since moved away, hoping for their forgiveness. Along the way, he encounters Xue, a mentally ill woman confined to a stilt house. The two, both longing for redemption, help heal each other's past wounds.",
+      "trailer_youtube_id": "",
       "poster_source_url": "https://poster.gsc.com.my/2026/261127_DeadTide_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/dead-tide",
       "poster_path": "posters/dead-tide-5fbf0fe18949f78b.jpg",
@@ -638,6 +685,7 @@
         "Will Forte"
       ],
       "synopsis": "A story set in the ACME warehouse, the manufacturer of anything and everything used by the Looney Tunes characters.",
+      "trailer_youtube_id": "",
       "poster_source_url": "https://poster.gsc.com.my/2026/260416_CoyoteVsAcme_big.jpg",
       "source_url": "https://www.gsc.com.my/movie/coyote-vs-acme",
       "poster_path": "posters/coyote-vs-acme-934216d4192b454d.jpg",
@@ -669,34 +717,6 @@
       "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
       "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "niram",
-      "slug": "niram",
-      "name": "Niram",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Balaram Krishna",
-      "cast": [
-        "Preethi Asrani",
-        "Suresh Chakravarthi",
-        "Mugen Rao",
-        "Tanya Hope"
-      ],
-      "synopsis": "When multiple women disappear from a medical college, an investigator hunts for clues connecting the cases. Among the missing is a medical student who confronts her kidnapper.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_Niram_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/niram",
-      "poster_path": "posters/niram-662507bac371d069.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/niram-662507bac371d069.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]
