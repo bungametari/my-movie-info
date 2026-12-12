@@ -550,7 +550,8 @@
       "source_url": "https://www.gsc.com.my/movie/sumpahan-keramat-mat-kilau",
       "poster_path": "posters/sumpahan-keramat-mat-kilau-9efb32a5ef148822.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sumpahan-keramat-mat-kilau-9efb32a5ef148822.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
+      "first_seen_at": "2026-12-02T19:17:02Z",
+      "trailer_youtube_id": ""
     },
     {
       "id": "rinrada-the-influencer",
@@ -577,7 +578,8 @@
       "source_url": "https://www.gsc.com.my/movie/rinrada-the-influencer",
       "poster_path": "posters/rinrada-the-influencer-79708237b020004e.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rinrada-the-influencer-79708237b020004e.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
+      "first_seen_at": "2026-12-02T19:17:02Z",
+      "trailer_youtube_id": ""
     },
     {
       "id": "rascal-does-not-dream-of-a-dear-friend",
@@ -635,7 +637,8 @@
       "source_url": "https://www.gsc.com.my/movie/laut-bercerita",
       "poster_path": "posters/laut-bercerita-b79daedb6a4e42ba.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/laut-bercerita-b79daedb6a4e42ba.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
+      "first_seen_at": "2026-12-02T19:17:02Z",
+      "trailer_youtube_id": ""
     },
     {
       "id": "dead-tide",
@@ -717,7 +720,8 @@
       "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
       "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
     }
   ]
 }
