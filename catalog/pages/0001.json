@@ -1,6 +1,41 @@
 {
   "movies": [
     {
+      "id": "dune-part-three",
+      "slug": "dune-part-three",
+      "name": "Dune: Part Three",
+      "release_date": "16 December 2026",
+      "genres": [
+        "Science Fiction"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Denis Villeneuve",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Javier Bardem."
+      ],
+      "synopsis": "Emperor Paul Atreides faces the fallout from his ascent to power as political plots and a galaxy-wide holy war endanger the future only he can see.",
+      "trailer_youtube_id": "R7Sq_s-6AvM",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260420_DunePartThree_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/dune-part-three",
+      "poster_path": "posters/dune-part-three-f665c8e815e1ad62.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dune-part-three-f665c8e815e1ad62.jpg",
+      "first_seen_at": "2026-12-15T19:17:04Z"
+    },
+    {
       "id": "mr-bhaarath",
       "slug": "mr-bhaarath",
       "name": "Mr Bhaarath",
@@ -694,34 +729,6 @@
       "poster_path": "posters/coyote-vs-acme-934216d4192b454d.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/coyote-vs-acme-934216d4192b454d.jpg",
       "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "yeh-prem-mol-liya",
-      "slug": "yeh-prem-mol-liya",
-      "name": "Yeh Prem Mol Liya",
-      "release_date": "27 November 2026",
-      "genres": [
-        "Family"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Sooraj R. Barjatya",
-      "cast": [
-        "Ayushmann Khurrana",
-        "Sharvari",
-        "Anupam Kher"
-      ],
-      "synopsis": "the family-oriented romantic film stars Ayushmann Khurrana and Sharvari in the leads.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261125_YehPremMolLiya_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
-      "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
     }
   ]
 }

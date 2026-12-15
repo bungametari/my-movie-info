@@ -1,6 +1,35 @@
 {
   "movies": [
     {
+      "id": "possessed",
+      "slug": "possessed",
+      "name": "Possessed",
+      "release_date": "06 August 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Kasidej Sundararjun",
+      "cast": [
+        "Kasidej Sundararjun",
+        "Thanadon Buarabat"
+      ],
+      "synopsis": "Nut, a young nurse, returns to her hometown to care for her recovering mother, but she encounters a terrifying case that involves Mac, a boy who is believed to be possessed.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Possessed_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/possessed",
+      "poster_path": "posters/possessed-7456ef7dad8c72e6.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/possessed-7456ef7dad8c72e6.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "irumbuth-thottam",
       "slug": "irumbuth-thottam",
       "name": "Irumbuth Thottam",

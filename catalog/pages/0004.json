@@ -1,6 +1,38 @@
 {
   "movies": [
     {
+      "id": "chelot",
+      "slug": "chelot",
+      "name": "Chelot",
+      "release_date": "27 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Adrian Teh",
+      "cast": [
+        "Beto Kusyairy",
+        "Shukri Yahaya",
+        "Shaheizy Sam",
+        "Nadhir Nasar",
+        "Alicia Amin"
+      ],
+      "synopsis": "Haqqim, a special ops police officer, is forced to become an informant for a crime syndicate to escape his debts and save his family. His desperate move has put him and his loved ones in grave danger.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Chelot_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/chelot",
+      "poster_path": "posters/chelot-af169c953ecf5041.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/chelot-af169c953ecf5041.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "all-wishes-come-true",
       "slug": "all-wishes-come-true",
       "name": "All Wishes Come True",
@@ -758,35 +790,6 @@
       "source_url": "https://www.gsc.com.my/movie/siccin-9",
       "poster_path": "posters/siccin-9-c1147de1668cf3bd.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/siccin-9-c1147de1668cf3bd.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "possessed",
-      "slug": "possessed",
-      "name": "Possessed",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Kasidej Sundararjun",
-      "cast": [
-        "Kasidej Sundararjun",
-        "Thanadon Buarabat"
-      ],
-      "synopsis": "Nut, a young nurse, returns to her hometown to care for her recovering mother, but she encounters a terrifying case that involves Mac, a boy who is believed to be possessed.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Possessed_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/possessed",
-      "poster_path": "posters/possessed-7456ef7dad8c72e6.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/possessed-7456ef7dad8c72e6.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z",
       "trailer_youtube_id": ""
     }

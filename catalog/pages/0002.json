@@ -1,6 +1,34 @@
 {
   "movies": [
     {
+      "id": "yeh-prem-mol-liya",
+      "slug": "yeh-prem-mol-liya",
+      "name": "Yeh Prem Mol Liya",
+      "release_date": "27 November 2026",
+      "genres": [
+        "Family"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Sooraj R. Barjatya",
+      "cast": [
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Anupam Kher"
+      ],
+      "synopsis": "the family-oriented romantic film stars Ayushmann Khurrana and Sharvari in the leads.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261125_YehPremMolLiya_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/yeh-prem-mol-liya",
+      "poster_path": "posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yeh-prem-mol-liya-96762a133b7ef893.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "niram",
       "slug": "niram",
       "name": "Niram",
@@ -707,34 +735,6 @@
       "source_url": "https://www.gsc.com.my/movie/ghost-soldier",
       "poster_path": "posters/ghost-soldier-edeb22d20469ec98.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ghost-soldier-edeb22d20469ec98.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "ebenezer",
-      "slug": "ebenezer",
-      "name": "Ebenezer",
-      "release_date": "12 November 2026",
-      "genres": [
-        "Fantasy"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "1 hr 56 mins",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Ti West",
-      "cast": [
-        "Johnny Depp",
-        "Sam Claflin",
-        "Ian McKellen"
-      ],
-      "synopsis": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260727_Ebenezer_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/ebenezer",
-      "poster_path": "posters/ebenezer-cb0d8a3e472ca3b4.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ebenezer-cb0d8a3e472ca3b4.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z",
       "trailer_youtube_id": ""
     }

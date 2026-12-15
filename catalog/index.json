@@ -1,6 +1,6 @@
 {
-  "catalog_version": "9190d5237de9bc8ad4628caca01fa45605c165bf6df286aed7ab77543f6e76d7",
-  "total_movies": 112,
+  "catalog_version": "a02dc03c0ec4b3bbe67e93f5efa698add100e0d87eff66fd4491324c66c5ec11",
+  "total_movies": 113,
   "page_size": 25,
   "pages": [
     "catalog/pages/0001.json",
