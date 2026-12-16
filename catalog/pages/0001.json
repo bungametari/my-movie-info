@@ -1,6 +1,88 @@
 {
   "movies": [
     {
+      "id": "makkal-kaavalan",
+      "slug": "makkal-kaavalan",
+      "name": "Makkal Kaavalan",
+      "release_date": "17 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Santhosh Kumar",
+      "cast": [
+        "K. Manikandan",
+        "Divya Sripada",
+        "Sabumon Abdusamad",
+        "Vagai Chandrasekhar",
+        "Jensan Diwakar"
+      ],
+      "synopsis": "An honest man seeking a dignified life is cornered by a corrupt system. Forced to choose between surrender and resistance, his fight to survive turns him into an unintended protector of the people.",
+      "trailer_youtube_id": "_kmYit57O_4",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261215_MakkalKaavalan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/makkal-kaavalan",
+      "poster_path": "posters/makkal-kaavalan-7c39fdd20dd1dcbb.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/makkal-kaavalan-7c39fdd20dd1dcbb.jpg",
+      "first_seen_at": "2026-12-16T19:17:04Z"
+    },
+    {
+      "id": "avengers-doomsday",
+      "slug": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "release_date": "17 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Anthony Russo, Joe Russo",
+      "cast": [
+        "Robert Downey Jr",
+        "Pedro Pascal",
+        "Channing Tatum",
+        "James Marsden",
+        "Rebecca Romijin",
+        "Alan Cummings",
+        "Ian McKellen",
+        "Patrick Stewart",
+        "Tom Hiddleston",
+        "Hannah J. K",
+        "Winston Duke",
+        "David Harbour",
+        "Joseph Quinn",
+        "Danny Ramirez",
+        "Lewis Pullman",
+        "Kelsey Grammer",
+        "Florence Pugh",
+        "Chris Hemsworth",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Paul Rudd",
+        "Wyatt Russell",
+        "Tenoch Huerta Mejia",
+        "Ebon Moss-Bachrach",
+        "Simu Liu"
+      ],
+      "synopsis": "The Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom.",
+      "trailer_youtube_id": "HwuatYf54E0",
+      "poster_source_url": "https://poster.gsc.com.my/2024/240728_AvengersDoomsday_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/avengers-doomsday",
+      "poster_path": "posters/avengers-doomsday-9631f690811cd3ac.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/avengers-doomsday-9631f690811cd3ac.jpg",
+      "first_seen_at": "2026-12-16T19:17:04Z"
+    },
+    {
       "id": "dune-part-three",
       "slug": "dune-part-three",
       "name": "Dune: Part Three",
@@ -674,61 +756,6 @@
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/laut-bercerita-b79daedb6a4e42ba.jpg",
       "first_seen_at": "2026-12-02T19:17:02Z",
       "trailer_youtube_id": ""
-    },
-    {
-      "id": "dead-tide",
-      "slug": "dead-tide",
-      "name": "Dead Tide",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Romance"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Kethsvin Chee",
-      "cast": [
-        "Jack Tan",
-        "Moon Lee"
-      ],
-      "synopsis": "A recently released murderer, Zhong, returns to his fishing village because of his father's death. Ten years ago, Zhong was convicted of manslaughter and imprisoned for accidentally killing a young man from a neighbouring village. Haunted by guilt, Zhong seeks out the victim's family, who have since moved away, hoping for their forgiveness. Along the way, he encounters Xue, a mentally ill woman confined to a stilt house. The two, both longing for redemption, help heal each other's past wounds.",
-      "trailer_youtube_id": "",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261127_DeadTide_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/dead-tide",
-      "poster_path": "posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dead-tide-5fbf0fe18949f78b.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "coyote-vs-acme",
-      "slug": "coyote-vs-acme",
-      "name": "Coyote Vs. Acme",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Dave Green",
-      "cast": [
-        "John Cena",
-        "Lana Condor",
-        "Will Forte"
-      ],
-      "synopsis": "A story set in the ACME warehouse, the manufacturer of anything and everything used by the Looney Tunes characters.",
-      "trailer_youtube_id": "",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260416_CoyoteVsAcme_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/coyote-vs-acme",
-      "poster_path": "posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/coyote-vs-acme-934216d4192b454d.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
     }
   ]
 }

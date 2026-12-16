@@ -1,6 +1,68 @@
 {
   "movies": [
     {
+      "id": "kacau",
+      "slug": "kacau",
+      "name": "Kacau",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "MUZZAMER RAHMAN",
+      "cast": [
+        "ARFIE SHAH",
+        "EVANATIE SANNIE",
+        "FIMIE DON",
+        "IDAN AEDAN",
+        "KHAYRISYAH KEMAL",
+        "NUREL BAHARIN",
+        "SADIQ M. JAMIL"
+      ],
+      "synopsis": "A group of friends enters an abandoned shopping mall to play Spirit of the Coin. When Malika, the entity that resides within the building, appears, things take a terrifying turn. One by one, they are haunted by the entity. As they struggle to find a way out, Jimie and his friends are forced to confront their fears, guilt, and hidden secrets, testing their friendship throughout an increasingly chaotic and dangerous night.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261021_Kacau_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kacau",
+      "poster_path": "posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kacau-9dfaaa2ff4e8c440.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "ghost-soldier",
+      "slug": "ghost-soldier",
+      "name": "Ghost Soldier",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "William Eubank",
+      "cast": [
+        "Jim Caviezel",
+        "Olivia Thirlby",
+        "Beau Knapp",
+        "Garret Dillahunt",
+        "Shea Whigham."
+      ],
+      "synopsis": "In the action-thriller Ghost Soldier, Jim Caviezel stars as Henry “Fitz” Fitzgerald, a solitary man with a mysterious past, living a quiet life off the grid in his hometown. But when a powerful foreign corporation descends on his community determined to seize his and his neighbors’ land for a massive payday, Fitz takes action — he’s actually a former Special Forces soldier and advanced weapons developer. Armed with weapons no one has ever seen, a lifetime of lethal military training, and an unwavering code of justice, Fitz becomes the one thing his enemies never anticipated: a one-man war they can’t win.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261101_GhostSoldier_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/ghost-soldier",
+      "poster_path": "posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/ghost-soldier-edeb22d20469ec98.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "ebenezer",
       "slug": "ebenezer",
       "name": "Ebenezer",
@@ -703,67 +765,6 @@
       "source_url": "https://www.gsc.com.my/movie/poovellaam-kettuppaar-pkp",
       "poster_path": "posters/poovellaam-kettuppaar-pkp-309dd826a3e0fb46.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/poovellaam-kettuppaar-pkp-309dd826a3e0fb46.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "khalifa",
-      "slug": "khalifa",
-      "name": "Khalifa",
-      "release_date": "27 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Vysakh",
-      "cast": [
-        "Prithviraj Sukumaran",
-        "Malavika Sharma",
-        "Mohanlal"
-      ],
-      "synopsis": "Aamir Ali, a notorious gold smuggling kingpin who inherited his multi-million dollar criminal enterprise from a lineage of gangsters, is drawn into a web of vengeance, legacy and power.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Khalifa_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/khalifa",
-      "poster_path": "posters/khalifa-5c773c0acd04cf47.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/khalifa-5c773c0acd04cf47.jpg",
-      "first_seen_at": "2026-08-30T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "haunted-universities-4",
-      "slug": "haunted-universities-4",
-      "name": "Haunted Universities 4",
-      "release_date": "27 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Chakorn Chaiprecha, Salinee Khemcharas, Putipong Saisikaew, Thamuya Thasananukulkij",
-      "cast": [
-        "Punch Puntita Boonchuan",
-        "Jorin Khumpiraphan",
-        "Prapamonton Eiamchan",
-        "Tad Atlas"
-      ],
-      "synopsis": "Featuring four spooky campus tales from the universities in Thailand`s four regions: North, Northeast, Central, and South - directed by Chakorn Chaiprecha, Salinee Khemcharas, Putipong Saisikaew, and Thamuya Thasananukulkij.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260824_HauntedUniversities4_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/haunted-universities-4",
-      "poster_path": "posters/haunted-universities-4-359c48b14af34db1.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/haunted-universities-4-359c48b14af34db1.jpg",
       "first_seen_at": "2026-08-29T20:55:47Z",
       "trailer_youtube_id": ""
     }

@@ -1,6 +1,67 @@
 {
   "movies": [
     {
+      "id": "khalifa",
+      "slug": "khalifa",
+      "name": "Khalifa",
+      "release_date": "27 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Vysakh",
+      "cast": [
+        "Prithviraj Sukumaran",
+        "Malavika Sharma",
+        "Mohanlal"
+      ],
+      "synopsis": "Aamir Ali, a notorious gold smuggling kingpin who inherited his multi-million dollar criminal enterprise from a lineage of gangsters, is drawn into a web of vengeance, legacy and power.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Khalifa_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/khalifa",
+      "poster_path": "posters/khalifa-5c773c0acd04cf47.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/khalifa-5c773c0acd04cf47.jpg",
+      "first_seen_at": "2026-08-30T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "haunted-universities-4",
+      "slug": "haunted-universities-4",
+      "name": "Haunted Universities 4",
+      "release_date": "27 August 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Chakorn Chaiprecha, Salinee Khemcharas, Putipong Saisikaew, Thamuya Thasananukulkij",
+      "cast": [
+        "Punch Puntita Boonchuan",
+        "Jorin Khumpiraphan",
+        "Prapamonton Eiamchan",
+        "Tad Atlas"
+      ],
+      "synopsis": "Featuring four spooky campus tales from the universities in Thailand`s four regions: North, Northeast, Central, and South - directed by Chakorn Chaiprecha, Salinee Khemcharas, Putipong Saisikaew, and Thamuya Thasananukulkij.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260824_HauntedUniversities4_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/haunted-universities-4",
+      "poster_path": "posters/haunted-universities-4-359c48b14af34db1.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/haunted-universities-4-359c48b14af34db1.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "chelot",
       "slug": "chelot",
       "name": "Chelot",
@@ -723,73 +784,6 @@
       "source_url": "https://www.gsc.com.my/movie/tiket-sehala",
       "poster_path": "posters/tiket-sehala-6b813b6ceda145e3.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tiket-sehala-6b813b6ceda145e3.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "the-irregular-at-magic-high-school-the-movie",
-      "slug": "the-irregular-at-magic-high-school-the-movie",
-      "name": "The Irregular at Magic High School THE MOVIE",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Jimmy Stone",
-      "cast": [
-        "Saori Hayami",
-        "Yuichi Nakamura",
-        "Ai Kayano",
-        "Chiwa Saito",
-        "Daisuke Ono",
-        "Emiri Kato",
-        "Kiyono Yasuno",
-        "Maaya Uchida",
-        "Shion Wakayama",
-        "Shuichiro Umeda"
-      ],
-      "synopsis": "It is the year 2096. Almost a century has passed since magic was established as actual technology. A pair of siblings were about to enter the winter season of their second year in high school. Tatsuya, the older brother, bears a fatal flaw in his magic abilities. Meanwhile, the beautiful and intelligent, perfect younger sister, Miyuki, has an unmatched magical talent. An irregular and a star student. Despite their differences, the pair of siblings were living alongside each other in harmony. That is, until they received a certain letter... The letter contained an invitation to the New Year's Banquet, to be hosted at the Yotsuba Clan's headmanor. The Head of the Yotsuba Clan, Maya Yotsuba, and the heads of each family of the Fours will be in attendance... There, the next Head of the Yotsuba Clan will be announced, and a shocking truth will be revealed.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260722_TheIrregularatMagicHighSchoolTHEMOVIE_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-irregular-at-magic-high-school-the-movie",
-      "poster_path": "posters/the-irregular-at-magic-high-school-the-movie-7004c32a5f81bccb.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-irregular-at-magic-high-school-the-movie-7004c32a5f81bccb.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "siccin-9",
-      "slug": "siccin-9",
-      "name": "Siccin 9",
-      "release_date": "06 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Alper Mestci",
-      "cast": [
-        "Burcu Almeman",
-        "Fahrettin Avci",
-        "Buse Kayali"
-      ],
-      "synopsis": "An ancient curse awakened by a mother's scream has waited in silence for decades. When her grandson crosses the threshold of his father's home, the cycle of darkness begins anew.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260803_Siccin9_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/siccin-9",
-      "poster_path": "posters/siccin-9-c1147de1668cf3bd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/siccin-9-c1147de1668cf3bd.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z",
       "trailer_youtube_id": ""
     }
