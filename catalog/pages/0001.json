@@ -1,6 +1,65 @@
 {
   "movies": [
     {
+      "id": "love-bite",
+      "slug": "love-bite",
+      "name": "Love Bite",
+      "release_date": "18 December 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Selvin Raj Xavier",
+      "cast": [
+        "Santhanam",
+        "Bjorn Surrao",
+        "Aparna Das",
+        "Anandaraj",
+        "Motta Rajendran"
+      ],
+      "synopsis": "Everyday people get swept into bizarre supernatural chaos as eerie events and undead threats escalate, blending humour and horror in a wild fight for survival.",
+      "trailer_youtube_id": "k1tnE89PaxA",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261215_LoveBite_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/love-bite",
+      "poster_path": "posters/love-bite-d83e4fcbe8e72fe2.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/love-bite-d83e4fcbe8e72fe2.jpg",
+      "first_seen_at": "2026-12-17T19:17:02Z"
+    },
+    {
+      "id": "hadoota",
+      "slug": "hadoota",
+      "name": "Hadoota",
+      "release_date": "18 December 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "ARB"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Mazen Ashraf",
+      "cast": [
+        "Ahmed Helmy",
+        "Amina Khalil",
+        "Ahmed Basyoni",
+        "Maged Elmasry"
+      ],
+      "synopsis": "Hadoota, a 40-year-old thug, can`t remember the hiding place of a witness he kidnapped. He resorts to a hypnosis therapist to retrieve this missing information. But, in order to restore his memory, he needs to confront old enemies, past events, and most importantly... himself.",
+      "trailer_youtube_id": "A2EVIJ4D-V4",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261215_Hadoota_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hadoota",
+      "poster_path": "posters/hadoota-c3ae38e679c1b840.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hadoota-c3ae38e679c1b840.jpg",
+      "first_seen_at": "2026-12-17T19:17:02Z"
+    },
+    {
       "id": "makkal-kaavalan",
       "slug": "makkal-kaavalan",
       "name": "Makkal Kaavalan",
@@ -695,65 +754,6 @@
       "source_url": "https://www.gsc.com.my/movie/rinrada-the-influencer",
       "poster_path": "posters/rinrada-the-influencer-79708237b020004e.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rinrada-the-influencer-79708237b020004e.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "rascal-does-not-dream-of-a-dear-friend",
-      "slug": "rascal-does-not-dream-of-a-dear-friend",
-      "name": "Rascal Does Not Dream of a Dear Friend",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Soichi Masui",
-      "cast": [
-        "Kaito Ishikawa",
-        "Asami Seto",
-        "Sora Amamiya",
-        "Aya Yamane",
-        "Konomi Kohara"
-      ],
-      "synopsis": "“Actually, I’m Touko Kirishima.” The audience cheers as the true identity of Touko Kirishima is revealed to be none other than nationally famed actress Mai Sakurajima. This is the same dream Sakuta Azusagawa had on Christmas Eve. Ever since Mai’s shocking reveal on April 1st, all the impossible happenings in everyone’s dreams start to come true. The hashtag #DREAMING, where posts about dreams become reality, disappears, and Sakuta experiences a distortion between reality and his own perception. As this happens, Sakuta receives a message from himself in the other possible world. “Stop Touko Kirishima, before reality is rewritten.” Sakuta searches for Touko Kirishima to return the world to its original state. This is a story about overcoming Puberty Syndrome itself.",
-      "trailer_youtube_id": "",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261110_RascalDoesNotDreamofaDearFriend_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/rascal-does-not-dream-of-a-dear-friend",
-      "poster_path": "posters/rascal-does-not-dream-of-a-dear-friend-845679650b9b02df.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rascal-does-not-dream-of-a-dear-friend-845679650b9b02df.jpg",
-      "first_seen_at": "2026-12-02T19:17:02Z"
-    },
-    {
-      "id": "laut-bercerita",
-      "slug": "laut-bercerita",
-      "name": "Laut Bercerita",
-      "release_date": "03 December 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "IND"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Yosep Anggi Noen",
-      "cast": [
-        "Reza Rahadian",
-        "Yunita Siregar",
-        "Dian Sastrowardoyo",
-        "Eva Celia"
-      ],
-      "synopsis": "During the volatile final months of Indonesia`s New Order regime, young student activist Biru Laut is active in his perilous commitment to pro-democracy underground movements. He disappears mysteriously, and his family begins a grueling quest to find him and other missing student activists following his forced disappearance.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261130_LautBercerita_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/laut-bercerita",
-      "poster_path": "posters/laut-bercerita-b79daedb6a4e42ba.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/laut-bercerita-b79daedb6a4e42ba.jpg",
       "first_seen_at": "2026-12-02T19:17:02Z",
       "trailer_youtube_id": ""
     }

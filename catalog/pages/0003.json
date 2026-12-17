@@ -1,6 +1,70 @@
 {
   "movies": [
     {
+      "id": "paket-santet",
+      "slug": "paket-santet",
+      "name": "Paket Santet",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 40 mins",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Dinna Jasanti",
+      "cast": [
+        "Fatih Unru",
+        "Yasamin Jasem",
+        "Gabriella Ekaputri",
+        "Fadly Faisal",
+        "Fiki Naki",
+        "Farandika",
+        "Azela Putri"
+      ],
+      "synopsis": "Follows a college student caught in a deadly chain of events sparked by a mysterious package that leaves their young sibling in a coma.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_PaketSantet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/paket-santet",
+      "poster_path": "posters/paket-santet-3180ffbc68e42f44.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/paket-santet-3180ffbc68e42f44.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "my-dear-ex",
+      "slug": "my-dear-ex",
+      "name": "My Dear Ex",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "AK SHAKTHIVELL",
+      "cast": [
+        "KUBEN MAHADEVAN",
+        "PUNITAH SHANMUGAM",
+        "THIA LAKSHANA",
+        "JAY KISHEN",
+        "YOGESWARAN MAHASEN",
+        "ANTHONY",
+        "JEGAN"
+      ],
+      "synopsis": "Eight years after Anu left him heartbroken, Ram is stunned when his father proposes her as his potential bride. Their reunion brings buried feelings and unresolved questions to the surface. But when Ram asks Anu’s sister, Janaki, to date him for seven days, the past begins to threaten all three of their futures.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261109_MyDearEx_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/my-dear-ex",
+      "poster_path": "posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/my-dear-ex-e73cb77440a3335e.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "kacau",
       "slug": "kacau",
       "name": "Kacau",
@@ -703,68 +767,6 @@
       "source_url": "https://www.gsc.com.my/movie/hi",
       "poster_path": "posters/hi-1a41a13b3e771b86.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hi-1a41a13b3e771b86.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "the-dog-stars",
-      "slug": "the-dog-stars",
-      "name": "The Dog Stars",
-      "release_date": "27 August 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Ridley Scott",
-      "cast": [
-        "Jacob Elordi",
-        "Margaret Qualley",
-        "Josh Brolin"
-      ],
-      "synopsis": "In a post-apocalyptic world, a virus wipes out humanity. Survivors face roaming scavengers called Reapers. Protagonist Hig, a pilot, survived the flu but lost his wife.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260417_TheDogStars_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-dog-stars",
-      "poster_path": "posters/the-dog-stars-0bfad083a0bb5434.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-dog-stars-0bfad083a0bb5434.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "poovellaam-kettuppaar-pkp",
-      "slug": "poovellaam-kettuppaar-pkp",
-      "name": "Poovellaam Kettuppaar - PKP",
-      "release_date": "27 August 2026",
-      "genres": [
-        "Thriller"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Karthik Shaamalan",
-      "cast": [
-        "Shaila V",
-        "Magendran Raman",
-        "Yuvaraj Krishnasamy",
-        "Veronica Thomas",
-        "Thashrra Aghonderan"
-      ],
-      "synopsis": "A research project pulls Sathiya and Kartigeyan into the isolated world of Maaran and Nathiya. As the past meets the present, one conversation is all it takes to change their lives forever.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260824_PoovellaamKettuppaar-PKP_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/poovellaam-kettuppaar-pkp",
-      "poster_path": "posters/poovellaam-kettuppaar-pkp-309dd826a3e0fb46.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/poovellaam-kettuppaar-pkp-309dd826a3e0fb46.jpg",
       "first_seen_at": "2026-08-29T20:55:47Z",
       "trailer_youtube_id": ""
     }

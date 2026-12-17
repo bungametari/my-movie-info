@@ -1,6 +1,69 @@
 {
   "movies": [
     {
+      "id": "dc",
+      "slug": "dc",
+      "name": "DC",
+      "release_date": "07 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Arun Matheeswaran",
+      "cast": [
+        "Lokesh Kanagaraj",
+        "Wamiqa Gabbi",
+        "Sanjana."
+      ],
+      "synopsis": "Rebel Devadas joins forces with Chandra in a dangerous world where passion and peril collide. Their turbulent alliance demands bloodshed and tests loyalties as survival becomes the ultimate stakes in their fight.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_DC_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/dc",
+      "poster_path": "posters/dc-d866b14a02d53fde.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/dc-d866b14a02d53fde.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "tiket-sehala",
+      "slug": "tiket-sehala",
+      "name": "Tiket Sehala",
+      "release_date": "06 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "RAHILA ALI",
+      "cast": [
+        "NOKI K-CLIQUE",
+        "AINEE MUSTAFA",
+        "JAA SUZURAN",
+        "SHARIFAH SAKINAH",
+        "HYUNJUN SUK",
+        "HA JU YOUNG"
+      ],
+      "synopsis": "TIKET SEHALA takes audiences on a dark and gripping journey into the lives of a group of Malaysia workers trapped in a brutal human trafficking network in South Korea. Alif, Putri and Taqy become victims of a ruthless syndicate that exploits people's desperation and vulnerable circumstances for its own gain.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260721_TiketSehala_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/tiket-sehala",
+      "poster_path": "posters/tiket-sehala-6b813b6ceda145e3.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/tiket-sehala-6b813b6ceda145e3.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "the-irregular-at-magic-high-school-the-movie",
       "slug": "the-irregular-at-magic-high-school-the-movie",
       "name": "The Irregular at Magic High School THE MOVIE",
