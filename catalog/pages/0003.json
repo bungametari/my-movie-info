@@ -1,6 +1,181 @@
 {
   "movies": [
     {
+      "id": "john-doe",
+      "slug": "john-doe",
+      "name": "John Doe",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Madhumita Sundararaman",
+      "cast": [
+        "Arjun Das",
+        "Sanchana Natarajan",
+        "Anupama Kumar",
+        "Srishti Singh"
+      ],
+      "synopsis": "A police officer investigates a young boy`s disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261118_JohnDoe_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/john-doe",
+      "poster_path": "posters/john-doe-762490587f322a48.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/john-doe-762490587f322a48.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "how-to-rob-a-bank",
+      "slug": "how-to-rob-a-bank",
+      "name": "How To Rob A Bank",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Comedy"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "David Leitch",
+      "cast": [
+        "Nicholas Hoult",
+        "Tati Gabrielle",
+        "Zoë Kravitz"
+      ],
+      "synopsis": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their beliefs - and their most ambitious heist yet.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260612_HowToRobABank_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/how-to-rob-a-bank",
+      "poster_path": "posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
+      "name": "Detective Conan: The Counterfeit Case of Ultra 30",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Animation"
+      ],
+      "spoken_languages": [
+        "JPN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "P12",
+      "director": "Fumiharu Kamanaka",
+      "cast": [
+        "Minami Takayama",
+        "Kappei Yamaguchi",
+        "Akemi Okamura",
+        "Rikiya Koyama",
+        "Ryo Horikawa"
+      ],
+      "synopsis": "Japan is buzzing over the release of a brand-new 10,000-yen note featuring Touto Tower. Amid the excitement, Conan, the Detective Boys, Dr. Agasa, Ran and Sonoko set off on a tour of the Japan Banknote Printing Bureau’s factory in Nagano. Meanwhile, the Metropolitan Police Department has called together Superintendent Kuroda, Megure, Sato, Takagi and the rest of Division One, along with Yuya Kazami and his team from Public Security. Document examiner Toko Satomi has confirmed that a new 10,000-yen note recovered from a murder Sato and Takagi were investigating is a fake, and a task force is promptly set up. As it is the 30th counterfeit note ever discovered in Japan, the investigation is codenamed “Case No. 30”, and the forgery itself is dubbed “Ultra 30”.",
+      "trailer_youtube_id": "",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261110_DetectiveConanTheCounterfeitCaseofUltra30_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/detective-conan-the-counterfeit-case-of-ultra-30",
+      "poster_path": "posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "bisikan-desa-gringsing",
+      "slug": "bisikan-desa-gringsing",
+      "name": "Bisikan Desa Gringsing",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "IND"
+      ],
+      "running_time": "1 hr 49 mins",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Ivander Tedjasukmana",
+      "cast": [
+        "Aghniny Haque",
+        "Surya Saputra",
+        "Fatma Faisal Nahdi"
+      ],
+      "synopsis": "Hesti searches for her missing father in a cursed village haunted by Fatimah, a murdered woman seeking revenge. She discovers dark secrets, survives the spirit’s wrath, and escapes while the true killers face fatal justice.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261116_BisikanDesaGrinsing_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan-desa-gringsing",
+      "poster_path": "posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "bisikan",
+      "slug": "bisikan",
+      "name": "Bisikan",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "OPIE ZAMI",
+      "cast": [
+        "IMAN ZULKARNAIN",
+        "VANIDAH IMRAN",
+        "AZHAN RANI",
+        "FATIN AFEEFA",
+        "PUTERI RAYANNA RAYQA HERDA",
+        "ALTIMET"
+      ],
+      "synopsis": "A young man haunted by past trauma and hated by his father begins to experience disturbing whispers and horrifying visions in an old mansion. As he struggles to save his family, he becomes trapped between reality and his own imagination.",
+      "trailer_youtube_id": "",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261014_Bisikan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/bisikan",
+      "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
+      "id": "the-age-of-goodbyes",
+      "slug": "the-age-of-goodbyes",
+      "name": "The Age of Goodbyes",
+      "release_date": "12 November 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "MAN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Edmund Yeo",
+      "cast": [
+        "Vivian Sung",
+        "Stanley Yau",
+        "Liu Tzu-Chuan",
+        "Li Xuan Siow"
+      ],
+      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
+      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "paket-santet",
       "slug": "paket-santet",
       "name": "Paket Santet",
@@ -582,192 +757,6 @@
       "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "onslaught",
-      "slug": "onslaught",
-      "name": "Onslaught",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Adam Wingard",
-      "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim",
-        "Drew Starkey"
-      ],
-      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/onslaught",
-      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "fall-2-deadpoint",
-      "slug": "fall-2-deadpoint",
-      "name": "Fall 2: Deadpoint",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Thriller"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Michael Spierig, Peter Spierig",
-      "cast": [
-        "Virginia Gardner",
-        "Grace Caroline Currey",
-        "Harriet Slater"
-      ],
-      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
-      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "cerita-lila",
-      "slug": "cerita-lila",
-      "name": "Cerita Lila",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Bobby Prasetyo",
-      "cast": [
-        "Lutesha",
-        "Shareefa Daanish",
-        "Myesha Lin",
-        "Firzanah Alya",
-        "Sara Wijayant"
-      ],
-      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
-      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "peluru-senja-the-ghost-and-the-gun",
-      "slug": "peluru-senja-the-ghost-and-the-gun",
-      "name": "Peluru Senja (The Ghost And The Gun)",
-      "release_date": "28 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Anshul Tiwari",
-      "cast": [
-        "Hazman Al-Idrus",
-        "Fabian Loo",
-        "Asmara Abigail",
-        "Brett Tutor"
-      ],
-      "synopsis": "During the turbulent years following the end of World War II, a Malay soldier and a British soldier are left behind after the British military withdraws. Forced to overcome their differences and confront the trauma of war, they unite to protect a vulnerable village threatened by armed rebels with courage, sacrifice and humanity.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260822_PeluruSenja_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/peluru-senja-the-ghost-and-the-gun",
-      "poster_path": "posters/peluru-senja-the-ghost-and-the-gun-e839068f659d0529.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/peluru-senja-the-ghost-and-the-gun-e839068f659d0529.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "once-more",
-      "slug": "once-more",
-      "name": "Once More",
-      "release_date": "28 August 2026",
-      "genres": [
-        "Romance"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Vignesh Srikanth",
-      "cast": [
-        "Arjun Das",
-        "Aditi Shankar",
-        "Sona Olickal",
-        "Dravid Selvam"
-      ],
-      "synopsis": "A love story unfolds between two individuals from different families, social circles, and emotional worlds. What will happen when their families come together and their two worlds collide?",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260827_OnceMore_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/once-more",
-      "poster_path": "posters/once-more-a6a212905f739139.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/once-more-a6a212905f739139.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "hi",
-      "slug": "hi",
-      "name": "Hi",
-      "release_date": "28 August 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Vishnui Edavan",
-      "cast": [
-        "Nayanthara",
-        "Kavin",
-        "K.Bhagyaraj",
-        "Radhikaa Sarathkumar"
-      ],
-      "synopsis": "During the 1947 partition of India, Sikander Mirza and his family are allotted an abandoned home after fleeing to Pakistan as refugees. Their new beginning is disrupted when they discover Mai, an elderly Hindu woman who refuses to leave, insisting the house is rightfully hers. As Sikander tries to force her out, the two are drawn into an unexpected, tense standoff that forces both to confront loss, displacement, and shared humanity amid one of history`s most turbulent upheavals.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Hi_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/hi",
-      "poster_path": "posters/hi-1a41a13b3e771b86.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hi-1a41a13b3e771b86.jpg",
-      "first_seen_at": "2026-08-29T20:55:47Z",
       "trailer_youtube_id": ""
     }
   ]

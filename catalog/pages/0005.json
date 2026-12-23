@@ -1,6 +1,189 @@
 {
   "movies": [
     {
+      "id": "awarapan-2",
+      "slug": "awarapan-2",
+      "name": "Awarapan 2",
+      "release_date": "14 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Nitin Kakkar",
+      "cast": [
+        "Emraan Hashmi",
+        "Shabana Azmi",
+        "Disha Patani"
+      ],
+      "synopsis": "Shivam returns to the crime world, where his path forward demands redemption, love, and sacrifice. As relationships deepen and conflicts intensify, every choice tests his resolve and shapes his destiny.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Awarapan2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/awarapan-2",
+      "poster_path": "posters/awarapan-2-a06a581dd95219c4.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/awarapan-2-a06a581dd95219c4.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "yang-lain-boleh-hilang-asal-kau-jangan",
+      "slug": "yang-lain-boleh-hilang-asal-kau-jangan",
+      "name": "Yang Lain Boleh Hilang Asal Kau Jangan",
+      "release_date": "13 August 2026",
+      "genres": [
+        "Family"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Kuntz Agus",
+      "cast": [
+        "Lulu Tobing",
+        "Ibnu Jamil",
+        "Yasmin Napper"
+      ],
+      "synopsis": "Kesha is faced with a difficult choice: continue her education abroad or return home to accompany her mother whose memory is fading.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260804_YangLainBolehHilangAsalKauJangan_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/yang-lain-boleh-hilang-asal-kau-jangan",
+      "poster_path": "posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "the-end-of-oak-street",
+      "slug": "the-end-of-oak-street",
+      "name": "The End Of Oak Street",
+      "release_date": "13 August 2026",
+      "genres": [
+        "Science Fiction"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "David Robert Mitchell",
+      "cast": [
+        "Anne Hathaway",
+        "Ewan McGregor"
+      ],
+      "synopsis": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, a family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260327_TheEndOfOakStreet_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-end-of-oak-street",
+      "poster_path": "posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "perumahan-ladda-land",
+      "slug": "perumahan-ladda-land",
+      "name": "Perumahan Ladda Land",
+      "release_date": "13 August 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Awi Suryadi",
+      "cast": [
+        "Titi Kamal",
+        "Andri Mashadi",
+        "Anantya Rezky Kirana"
+      ],
+      "synopsis": "To provide a better life for his wife and children, Tomy takes out a mortgage to buy his dream home. This happiness doesn't last long. Since moving into the new housing complex, his family has been terrorized by various unnatural occurrences. Mysterious whispers, terrifying apparitions and dark secrets lurking within the complex threaten their safety.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260812_PerumahanLaddaLand_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/perumahan-ladda-land",
+      "poster_path": "posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "kung-fu-soccer",
+      "slug": "kung-fu-soccer",
+      "name": "Kung Fu Soccer",
+      "release_date": "13 August 2026",
+      "genres": [
+        "Sports"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Stephen Chow",
+      "cast": [
+        "Zhang Xiaofei",
+        "Dilraba Dilmurat",
+        "Lay Zhang",
+        "Takeru Satoh",
+        "Carina Lau"
+      ],
+      "synopsis": "The film follows the journey of a fictional Chinese women's soccer team called \"Emei\" as they competes in an ultimate Soccer tournament.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260715_KungFuSoccer_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/kung-fu-soccer",
+      "poster_path": "posters/kung-fu-soccer-b96efded35d4f245.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kung-fu-soccer-b96efded35d4f245.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "gdn",
+      "slug": "gdn",
+      "name": "G.D.N",
+      "release_date": "07 August 2026",
+      "genres": [
+        "Biography"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "P12",
+      "director": "Krishnakumar Ramkumar",
+      "cast": [
+        "Madhavan",
+        "Sathyaraj",
+        "Jayaram",
+        "Yogibabu",
+        "Dushara Vijayan"
+      ],
+      "synopsis": "GDN captures the struggles, resilience and vision of legendary inventor G. D. Naidu as his groundbreaking innovations challenged powerful institutions in a rapidly changing India.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GDN_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/gdn",
+      "poster_path": "posters/gdn-6fdc5f2b764a70e8.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gdn-6fdc5f2b764a70e8.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "dc",
       "slug": "dc",
       "name": "DC",

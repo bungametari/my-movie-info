@@ -1,6 +1,192 @@
 {
   "movies": [
     {
+      "id": "onslaught",
+      "slug": "onslaught",
+      "name": "Onslaught",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "18",
+      "director": "Adam Wingard",
+      "cast": [
+        "Adria Arjona",
+        "Dan Stevens",
+        "Eric Wareheim",
+        "Drew Starkey"
+      ],
+      "synopsis": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260825_Onslaught_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/onslaught",
+      "poster_path": "posters/onslaught-63df79bc2414b785.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/onslaught-63df79bc2414b785.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "fall-2-deadpoint",
+      "slug": "fall-2-deadpoint",
+      "name": "Fall 2: Deadpoint",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Michael Spierig, Peter Spierig",
+      "cast": [
+        "Virginia Gardner",
+        "Grace Caroline Currey",
+        "Harriet Slater"
+      ],
+      "synopsis": "Grieving her sister Shiloh’s death, Jax Hunter bonds with Shiloh’s bold friend Luce. They tackle Mount Kwan’s dangerous plank walk in Thailand. When a rockslide traps them on a narrow plank 3000 feet up, Jax must face her fears to survive.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260615_Fall2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/fall-2-deadpoint",
+      "poster_path": "posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/fall-2-deadpoint-da0d01aa2a4c6952.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "cerita-lila",
+      "slug": "cerita-lila",
+      "name": "Cerita Lila",
+      "release_date": "03 September 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Bobby Prasetyo",
+      "cast": [
+        "Lutesha",
+        "Shareefa Daanish",
+        "Myesha Lin",
+        "Firzanah Alya",
+        "Sara Wijayant"
+      ],
+      "synopsis": "Two twins named Lila and Lili. Their story ended tragically after they were allegedly murdered by their own mother.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260831_CeritaLila_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/cerita-lila",
+      "poster_path": "posters/cerita-lila-04681a66756b4ef0.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/cerita-lila-04681a66756b4ef0.jpg",
+      "first_seen_at": "2026-09-02T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "peluru-senja-the-ghost-and-the-gun",
+      "slug": "peluru-senja-the-ghost-and-the-gun",
+      "name": "Peluru Senja (The Ghost And The Gun)",
+      "release_date": "28 August 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Anshul Tiwari",
+      "cast": [
+        "Hazman Al-Idrus",
+        "Fabian Loo",
+        "Asmara Abigail",
+        "Brett Tutor"
+      ],
+      "synopsis": "During the turbulent years following the end of World War II, a Malay soldier and a British soldier are left behind after the British military withdraws. Forced to overcome their differences and confront the trauma of war, they unite to protect a vulnerable village threatened by armed rebels with courage, sacrifice and humanity.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260822_PeluruSenja_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/peluru-senja-the-ghost-and-the-gun",
+      "poster_path": "posters/peluru-senja-the-ghost-and-the-gun-e839068f659d0529.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/peluru-senja-the-ghost-and-the-gun-e839068f659d0529.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "once-more",
+      "slug": "once-more",
+      "name": "Once More",
+      "release_date": "28 August 2026",
+      "genres": [
+        "Romance"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Vignesh Srikanth",
+      "cast": [
+        "Arjun Das",
+        "Aditi Shankar",
+        "Sona Olickal",
+        "Dravid Selvam"
+      ],
+      "synopsis": "A love story unfolds between two individuals from different families, social circles, and emotional worlds. What will happen when their families come together and their two worlds collide?",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_OnceMore_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/once-more",
+      "poster_path": "posters/once-more-a6a212905f739139.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/once-more-a6a212905f739139.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "hi",
+      "slug": "hi",
+      "name": "Hi",
+      "release_date": "28 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "13",
+      "director": "Vishnui Edavan",
+      "cast": [
+        "Nayanthara",
+        "Kavin",
+        "K.Bhagyaraj",
+        "Radhikaa Sarathkumar"
+      ],
+      "synopsis": "During the 1947 partition of India, Sikander Mirza and his family are allotted an abandoned home after fleeing to Pakistan as refugees. Their new beginning is disrupted when they discover Mai, an elderly Hindu woman who refuses to leave, insisting the house is rightfully hers. As Sikander tries to force her out, the two are drawn into an unexpected, tense standoff that forces both to confront loss, displacement, and shared humanity amid one of history`s most turbulent upheavals.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260827_Hi_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/hi",
+      "poster_path": "posters/hi-1a41a13b3e771b86.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hi-1a41a13b3e771b86.jpg",
+      "first_seen_at": "2026-08-29T20:55:47Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "the-dog-stars",
       "slug": "the-dog-stars",
       "name": "The Dog Stars",
@@ -600,189 +786,6 @@
       "source_url": "https://www.gsc.com.my/movie/batwara-1947",
       "poster_path": "posters/batwara-1947-0ae579893a6c3a7a.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/batwara-1947-0ae579893a6c3a7a.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "awarapan-2",
-      "slug": "awarapan-2",
-      "name": "Awarapan 2",
-      "release_date": "14 August 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "18",
-      "director": "Nitin Kakkar",
-      "cast": [
-        "Emraan Hashmi",
-        "Shabana Azmi",
-        "Disha Patani"
-      ],
-      "synopsis": "Shivam returns to the crime world, where his path forward demands redemption, love, and sacrifice. As relationships deepen and conflicts intensify, every choice tests his resolve and shapes his destiny.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Awarapan2_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/awarapan-2",
-      "poster_path": "posters/awarapan-2-a06a581dd95219c4.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/awarapan-2-a06a581dd95219c4.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "yang-lain-boleh-hilang-asal-kau-jangan",
-      "slug": "yang-lain-boleh-hilang-asal-kau-jangan",
-      "name": "Yang Lain Boleh Hilang Asal Kau Jangan",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Family"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Kuntz Agus",
-      "cast": [
-        "Lulu Tobing",
-        "Ibnu Jamil",
-        "Yasmin Napper"
-      ],
-      "synopsis": "Kesha is faced with a difficult choice: continue her education abroad or return home to accompany her mother whose memory is fading.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260804_YangLainBolehHilangAsalKauJangan_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/yang-lain-boleh-hilang-asal-kau-jangan",
-      "poster_path": "posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/yang-lain-boleh-hilang-asal-kau-jangan-d1d449747c17c117.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "the-end-of-oak-street",
-      "slug": "the-end-of-oak-street",
-      "name": "The End Of Oak Street",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "David Robert Mitchell",
-      "cast": [
-        "Anne Hathaway",
-        "Ewan McGregor"
-      ],
-      "synopsis": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, a family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260327_TheEndOfOakStreet_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-end-of-oak-street",
-      "poster_path": "posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-end-of-oak-street-bd0343c94a58afa2.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "perumahan-ladda-land",
-      "slug": "perumahan-ladda-land",
-      "name": "Perumahan Ladda Land",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Awi Suryadi",
-      "cast": [
-        "Titi Kamal",
-        "Andri Mashadi",
-        "Anantya Rezky Kirana"
-      ],
-      "synopsis": "To provide a better life for his wife and children, Tomy takes out a mortgage to buy his dream home. This happiness doesn't last long. Since moving into the new housing complex, his family has been terrorized by various unnatural occurrences. Mysterious whispers, terrifying apparitions and dark secrets lurking within the complex threaten their safety.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260812_PerumahanLaddaLand_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/perumahan-ladda-land",
-      "poster_path": "posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/perumahan-ladda-land-ec2d15b382ceb8cd.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "kung-fu-soccer",
-      "slug": "kung-fu-soccer",
-      "name": "Kung Fu Soccer",
-      "release_date": "13 August 2026",
-      "genres": [
-        "Sports"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "13",
-      "director": "Stephen Chow",
-      "cast": [
-        "Zhang Xiaofei",
-        "Dilraba Dilmurat",
-        "Lay Zhang",
-        "Takeru Satoh",
-        "Carina Lau"
-      ],
-      "synopsis": "The film follows the journey of a fictional Chinese women's soccer team called \"Emei\" as they competes in an ultimate Soccer tournament.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260715_KungFuSoccer_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/kung-fu-soccer",
-      "poster_path": "posters/kung-fu-soccer-b96efded35d4f245.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/kung-fu-soccer-b96efded35d4f245.jpg",
-      "first_seen_at": "2026-08-18T11:40:38Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "gdn",
-      "slug": "gdn",
-      "name": "G.D.N",
-      "release_date": "07 August 2026",
-      "genres": [
-        "Biography"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "P12",
-      "director": "Krishnakumar Ramkumar",
-      "cast": [
-        "Madhavan",
-        "Sathyaraj",
-        "Jayaram",
-        "Yogibabu",
-        "Dushara Vijayan"
-      ],
-      "synopsis": "GDN captures the struggles, resilience and vision of legendary inventor G. D. Naidu as his groundbreaking innovations challenged powerful institutions in a rapidly changing India.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260805_GDN_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/gdn",
-      "poster_path": "posters/gdn-6fdc5f2b764a70e8.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/gdn-6fdc5f2b764a70e8.jpg",
       "first_seen_at": "2026-08-18T11:40:38Z",
       "trailer_youtube_id": ""
     }

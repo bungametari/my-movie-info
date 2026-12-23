@@ -1,6 +1,180 @@
 {
   "movies": [
     {
+      "id": "you-can-see-everything",
+      "slug": "you-can-see-everything",
+      "name": "You Can See Everything",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Crime"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "cast": [
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Lance Oppenheim",
+        "Christopher Abbott",
+        "Amanda Seyfried"
+      ],
+      "synopsis": "Thirty-four days before she's sent to prison, notorious Theranos founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait becomes a mind-bending three-year journey.",
+      "trailer_youtube_id": "JWiOVcQcAkY",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261030_YouCanSeeEverything_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/you-can-see-everything",
+      "poster_path": "posters/you-can-see-everything-e3d23eb3c64a0c7e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/you-can-see-everything-e3d23eb3c64a0c7e.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z"
+    },
+    {
+      "id": "violent-night-2",
+      "slug": "violent-night-2",
+      "name": "Violent Night 2",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Tommy Wirkola",
+      "cast": [
+        "David Harbour",
+        "Maggie Nicole Robertson",
+        "Kristen Bell"
+      ],
+      "synopsis": "Stranded in a crumbling New Jersey mall and cut off from the North Pole, Santa Claus is trapped dishing out violent justice to a ruthless Crime Lord and his henchmen overrunning the town's mall.",
+      "trailer_youtube_id": "1T-KNxZSJno",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260805_ViolentNight2_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/violent-night-2",
+      "poster_path": "posters/violent-night-2-c15ef848da091295.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/violent-night-2-c15ef848da091295.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z"
+    },
+    {
+      "id": "till-death-do-us-part",
+      "slug": "till-death-do-us-part",
+      "name": "Till Death Do Us Part",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Thriller"
+      ],
+      "spoken_languages": [
+        "MAN",
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Kabir Bhatia",
+      "cast": [
+        "Jojo Goh",
+        "Melvin Sia",
+        "Adeline Wong",
+        "June Lojong"
+      ],
+      "synopsis": "After a tragic car accident leaves ER doctor Selina Tan bereft of her unborn child and her memory fractured, she retreats with her husband, Jack, to her family’s secluded estate on Pulau Carey. Amid the quiet of the island, Selina encounters Zakiah, the enigmatic housekeeper, who guides her through Mah Meri rituals and ancestral practices. As Selina seeks reprieve from her accident and tries to recover from her retrograde memory loss, visions of a mysterious woman in red blur the line between reality and imagination. Secrets emerge - Jack’s affair, past manipulations, and hidden lives intersect with Selina’s confusion of what she really did on the night of the accident. Together with unexpected allies, Selina navigates a treacherous path of obsession, betrayal, and vengeance, culminating in a harrowing confrontation where survival demands unimaginable choices.",
+      "trailer_youtube_id": "_auQI55CA8A",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261130_TillDeathDoUsPart_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/till-death-do-us-part",
+      "poster_path": "posters/till-death-do-us-part-dbdd673b7bd253bb.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/till-death-do-us-part-dbdd673b7bd253bb.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z"
+    },
+    {
+      "id": "takdir-terakhir",
+      "slug": "takdir-terakhir",
+      "name": "Takdir Terakhir",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Adventure"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "1 hr 23 mins",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Wendy Wong",
+      "cast": [
+        "Aniq Durar",
+        "Shiqin Kamal",
+        "Amerul Affendi"
+      ],
+      "synopsis": "Former footballer Faiz is left paralysed after a hit-and-run accident. His life brings him together with Amelia, a scuba diving instructor committed to helping people with disabilities explore the underwater world. Their journey takes a turn when a shocking revelation exposes Kamal, a boat operator involved in fish bombing and coral theft. Kamal is also linked to the accident that left Faiz unable to walk.",
+      "trailer_youtube_id": "BtxokN3NjAc",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261126_TakdirTerakhir_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/takdir-terakhir",
+      "poster_path": "posters/takdir-terakhir-7a75a18cdd39c64a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/takdir-terakhir-7a75a18cdd39c64a.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z"
+    },
+    {
+      "id": "sumpahan-keramat-mat-kilau",
+      "slug": "sumpahan-keramat-mat-kilau",
+      "name": "Sumpahan Keramat Mat Kilau",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "BM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Zoolfikar Ali Esa",
+      "cast": [
+        "A. Galak",
+        "Mat Dan",
+        "Zahiril Adzim",
+        "Vanida Imran",
+        "Hilal Azman"
+      ],
+      "synopsis": "For 70 years, Aki Mat Siam concealed his true identity, living under the shadow of a sacred oath taken by seven warriors who had fled the British to escape capture, following an uprising against the colonialists in Pahang in 1896. Yet, to prevent a marriage between relatives which is forbidden by his religion, he was ultimately compelled to break that oath, revealing his true identity as the legendary warrior, Mat Kilau.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261130_SumpahanKeramatMatKilau_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/sumpahan-keramat-mat-kilau",
+      "poster_path": "posters/sumpahan-keramat-mat-kilau-9efb32a5ef148822.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/sumpahan-keramat-mat-kilau-9efb32a5ef148822.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
+      "id": "rinrada-the-influencer",
+      "slug": "rinrada-the-influencer",
+      "name": "Rinrada The Influencer",
+      "release_date": "03 December 2026",
+      "genres": [
+        "Horror"
+      ],
+      "spoken_languages": [
+        "THA"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "18",
+      "director": "Artistaya Arriyawongsa (Athit Ariyawongsa)",
+      "cast": [
+        "Rinrada \"Yoshi\" Thurapan",
+        "Khunnarong Pratesrat",
+        "Nutthacha Padovan"
+      ],
+      "synopsis": "When a popular online influencer takes her own life following relentless social media backlash and harassment, she is granted a supernatural second chance as a spirit. Given only 28 days before she is forgotten forever, she embarks on a dark mission to seek vengeance against the online abusers and toxic cyberbullies who orchestrated her downfall.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261130_RinradaTheInfluencer_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/rinrada-the-influencer",
+      "poster_path": "posters/rinrada-the-influencer-79708237b020004e.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/rinrada-the-influencer-79708237b020004e.jpg",
+      "first_seen_at": "2026-12-02T19:17:02Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "rascal-does-not-dream-of-a-dear-friend",
       "slug": "rascal-does-not-dream-of-a-dear-friend",
       "name": "Rascal Does Not Dream of a Dear Friend",
@@ -550,181 +724,6 @@
       "poster_path": "posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "john-doe",
-      "slug": "john-doe",
-      "name": "John Doe",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "TAM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Madhumita Sundararaman",
-      "cast": [
-        "Arjun Das",
-        "Sanchana Natarajan",
-        "Anupama Kumar",
-        "Srishti Singh"
-      ],
-      "synopsis": "A police officer investigates a young boy`s disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261118_JohnDoe_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/john-doe",
-      "poster_path": "posters/john-doe-762490587f322a48.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/john-doe-762490587f322a48.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "how-to-rob-a-bank",
-      "slug": "how-to-rob-a-bank",
-      "name": "How To Rob A Bank",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Comedy"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "David Leitch",
-      "cast": [
-        "Nicholas Hoult",
-        "Tati Gabrielle",
-        "Zoë Kravitz"
-      ],
-      "synopsis": "In HOW TO ROB A BANK, a crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their beliefs - and their most ambitious heist yet.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260612_HowToRobABank_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/how-to-rob-a-bank",
-      "poster_path": "posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/how-to-rob-a-bank-eabb758adc9fe11c.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "detective-conan-the-counterfeit-case-of-ultra-30",
-      "slug": "detective-conan-the-counterfeit-case-of-ultra-30",
-      "name": "Detective Conan: The Counterfeit Case of Ultra 30",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Animation"
-      ],
-      "spoken_languages": [
-        "JPN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "P12",
-      "director": "Fumiharu Kamanaka",
-      "cast": [
-        "Minami Takayama",
-        "Kappei Yamaguchi",
-        "Akemi Okamura",
-        "Rikiya Koyama",
-        "Ryo Horikawa"
-      ],
-      "synopsis": "Japan is buzzing over the release of a brand-new 10,000-yen note featuring Touto Tower. Amid the excitement, Conan, the Detective Boys, Dr. Agasa, Ran and Sonoko set off on a tour of the Japan Banknote Printing Bureau’s factory in Nagano. Meanwhile, the Metropolitan Police Department has called together Superintendent Kuroda, Megure, Sato, Takagi and the rest of Division One, along with Yuya Kazami and his team from Public Security. Document examiner Toko Satomi has confirmed that a new 10,000-yen note recovered from a murder Sato and Takagi were investigating is a fake, and a task force is promptly set up. As it is the 30th counterfeit note ever discovered in Japan, the investigation is codenamed “Case No. 30”, and the forgery itself is dubbed “Ultra 30”.",
-      "trailer_youtube_id": "",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261110_DetectiveConanTheCounterfeitCaseofUltra30_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/detective-conan-the-counterfeit-case-of-ultra-30",
-      "poster_path": "posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/detective-conan-the-counterfeit-case-of-ultra-30-c9f5b0763b0e8c43.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "bisikan-desa-gringsing",
-      "slug": "bisikan-desa-gringsing",
-      "name": "Bisikan Desa Gringsing",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "IND"
-      ],
-      "running_time": "1 hr 49 mins",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Ivander Tedjasukmana",
-      "cast": [
-        "Aghniny Haque",
-        "Surya Saputra",
-        "Fatma Faisal Nahdi"
-      ],
-      "synopsis": "Hesti searches for her missing father in a cursed village haunted by Fatimah, a murdered woman seeking revenge. She discovers dark secrets, survives the spirit’s wrath, and escapes while the true killers face fatal justice.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261116_BisikanDesaGrinsing_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/bisikan-desa-gringsing",
-      "poster_path": "posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-desa-gringsing-b7c3086a66531659.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "bisikan",
-      "slug": "bisikan",
-      "name": "Bisikan",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Horror"
-      ],
-      "spoken_languages": [
-        "BM"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "OPIE ZAMI",
-      "cast": [
-        "IMAN ZULKARNAIN",
-        "VANIDAH IMRAN",
-        "AZHAN RANI",
-        "FATIN AFEEFA",
-        "PUTERI RAYANNA RAYQA HERDA",
-        "ALTIMET"
-      ],
-      "synopsis": "A young man haunted by past trauma and hated by his father begins to experience disturbing whispers and horrifying visions in an old mansion. As he struggles to save his family, he becomes trapped between reality and his own imagination.",
-      "trailer_youtube_id": "",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261014_Bisikan_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/bisikan",
-      "poster_path": "posters/bisikan-8ebd93943d740259.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/bisikan-8ebd93943d740259.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-age-of-goodbyes",
-      "slug": "the-age-of-goodbyes",
-      "name": "The Age of Goodbyes",
-      "release_date": "12 November 2026",
-      "genres": [
-        "Drama"
-      ],
-      "spoken_languages": [
-        "MAN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "18",
-      "director": "Edmund Yeo",
-      "cast": [
-        "Vivian Sung",
-        "Stanley Yau",
-        "Liu Tzu-Chuan",
-        "Li Xuan Siow"
-      ],
-      "synopsis": "A young woman named Du Li An who falls in love with a man named Lin Sang in 1969 before he mysteriously disappears. Years later, after marrying a gangster and becoming stepmother to a teenage girl, Du Li An encounters a man who looks exactly like her vanished lover.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261107_TheAgeofGoodbyes_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-age-of-goodbyes",
-      "poster_path": "posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-age-of-goodbyes-e359fe0c00e20960.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z",
-      "trailer_youtube_id": ""
     }
   ]
 }
