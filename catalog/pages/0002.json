@@ -1,6 +1,34 @@
 {
   "movies": [
     {
+      "id": "eetha",
+      "slug": "eetha",
+      "name": "Eetha",
+      "release_date": "04 December 2026",
+      "genres": [
+        "Biography"
+      ],
+      "spoken_languages": [
+        "HIN"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Laxman Utekar",
+      "cast": [
+        "Shraddha Kapoor",
+        "Nana Patekar",
+        "Randeep Hooda"
+      ],
+      "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer, rose from humble beginnings to become one of Maharashtra`s most celebrated folk theatre artists.",
+      "trailer_youtube_id": "OXS4CaoyWkY",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261202_Eetha_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/eetha",
+      "poster_path": "posters/eetha-75d01a5d1c989e2c.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/eetha-75d01a5d1c989e2c.jpg",
+      "first_seen_at": "2026-12-03T19:17:02Z"
+    },
+    {
       "id": "you-can-see-everything",
       "slug": "you-can-see-everything",
       "name": "You Can See Everything",
@@ -688,41 +716,6 @@
       "source_url": "https://www.gsc.com.my/movie/traces-of-justice",
       "poster_path": "posters/traces-of-justice-545ba7677e729350.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/traces-of-justice-545ba7677e729350.jpg",
-      "first_seen_at": "2026-11-29T04:04:44Z"
-    },
-    {
-      "id": "the-hunger-games-sunrise-on-the-reaping",
-      "slug": "the-hunger-games-sunrise-on-the-reaping",
-      "name": "The Hunger Games: Sunrise on The Reaping",
-      "release_date": "19 November 2026",
-      "genres": [
-        "Action"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "16",
-      "director": "Francis Lawrence",
-      "cast": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Ralph Fiennes",
-        "Glenn Close",
-        "Kieran Culkin",
-        "Elle Fanning",
-        "Mckenna Grace",
-        "Maya Hawke",
-        "Whitney Peak",
-        "Kelvin Harrison Jr."
-      ],
-      "synopsis": "Explores Panem 24 years before Katniss' saga, starting on the morning of the reaping for the 50th Hunger Games, where a young Haymitch Abernathy participates.",
-      "trailer_youtube_id": "goaMgnSBgbY",
-      "poster_source_url": "https://poster.gsc.com.my/2025/250402_TheHungerGamesSunriseonTheReaping_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/the-hunger-games-sunrise-on-the-reaping",
-      "poster_path": "posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
       "first_seen_at": "2026-11-29T04:04:44Z"
     }
   ]

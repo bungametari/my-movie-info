@@ -1,6 +1,41 @@
 {
   "movies": [
     {
+      "id": "the-hunger-games-sunrise-on-the-reaping",
+      "slug": "the-hunger-games-sunrise-on-the-reaping",
+      "name": "The Hunger Games: Sunrise on The Reaping",
+      "release_date": "19 November 2026",
+      "genres": [
+        "Action"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "16",
+      "director": "Francis Lawrence",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Ralph Fiennes",
+        "Glenn Close",
+        "Kieran Culkin",
+        "Elle Fanning",
+        "Mckenna Grace",
+        "Maya Hawke",
+        "Whitney Peak",
+        "Kelvin Harrison Jr."
+      ],
+      "synopsis": "Explores Panem 24 years before Katniss' saga, starting on the morning of the reaping for the 50th Hunger Games, where a young Haymitch Abernathy participates.",
+      "trailer_youtube_id": "goaMgnSBgbY",
+      "poster_source_url": "https://poster.gsc.com.my/2025/250402_TheHungerGamesSunriseonTheReaping_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/the-hunger-games-sunrise-on-the-reaping",
+      "poster_path": "posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/the-hunger-games-sunrise-on-the-reaping-e882a54239cf83bf.jpg",
+      "first_seen_at": "2026-11-29T04:04:44Z"
+    },
+    {
       "id": "john-doe",
       "slug": "john-doe",
       "name": "John Doe",
@@ -725,37 +760,6 @@
       "source_url": "https://www.gsc.com.my/movie/pelangi-di-mars",
       "poster_path": "posters/pelangi-di-mars-30080897fb82c874.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/pelangi-di-mars-30080897fb82c874.jpg",
-      "first_seen_at": "2026-09-02T19:17:02Z",
-      "trailer_youtube_id": ""
-    },
-    {
-      "id": "operasi-pesta-copet",
-      "slug": "operasi-pesta-copet",
-      "name": "Operasi Pesta Copet",
-      "release_date": "03 September 2026",
-      "genres": [
-        "Crime"
-      ],
-      "spoken_languages": [
-        "ENG"
-      ],
-      "running_time": "N/A",
-      "subtitles": [
-        "BM"
-      ],
-      "classification": "16",
-      "director": "Edy Khemod",
-      "cast": [
-        "Kristo Immanuel",
-        "Zulfa Maharani",
-        "Kawai Labiba",
-        "Iqbaal Ramadhan"
-      ],
-      "synopsis": "Four youngsters, including a woman, are chasing their next big scheme. They plan a massive pickpocketing operation in the middle of Pestapora, a crowded and lively local music festival.",
-      "poster_source_url": "https://poster.gsc.com.my/2026/260831_OperasiPestaCopet_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/operasi-pesta-copet",
-      "poster_path": "posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/operasi-pesta-copet-d5b45d5d38968224.jpg",
       "first_seen_at": "2026-09-02T19:17:02Z",
       "trailer_youtube_id": ""
     }

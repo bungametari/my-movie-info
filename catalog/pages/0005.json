@@ -1,6 +1,39 @@
 {
   "movies": [
     {
+      "id": "batwara-1947",
+      "slug": "batwara-1947",
+      "name": "Batwara 1947",
+      "release_date": "14 August 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "ENG"
+      ],
+      "running_time": "N/A",
+      "subtitles": [
+        "BM"
+      ],
+      "classification": "16",
+      "director": "Rajkumar Santoshi",
+      "cast": [
+        "Sunny Deol",
+        "Preity Zinta",
+        "Shabana Azmi",
+        "Karan Deol",
+        "Ali Fazal",
+        "Abhimanyu Singh"
+      ],
+      "synopsis": "During the 1947 partition of India, Sikander Mirza and his family are allotted an abandoned home after fleeing to Pakistan as refugees. Their new beginning is disrupted when they discover Mai, an elderly Hindu woman who refuses to leave, insisting the house is rightfully hers. As Sikander tries to force her out, the two are drawn into an unexpected, tense standoff that forces both to confront loss, displacement, and shared humanity amid one of history`s most turbulent upheavals.",
+      "poster_source_url": "https://poster.gsc.com.my/2026/260813_Batwara1947_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/batwara-1947",
+      "poster_path": "posters/batwara-1947-0ae579893a6c3a7a.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/batwara-1947-0ae579893a6c3a7a.jpg",
+      "first_seen_at": "2026-08-18T11:40:38Z",
+      "trailer_youtube_id": ""
+    },
+    {
       "id": "awarapan-2",
       "slug": "awarapan-2",
       "name": "Awarapan 2",

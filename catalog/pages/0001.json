@@ -1,6 +1,33 @@
 {
   "movies": [
     {
+      "id": "irandu-vaanam",
+      "slug": "irandu-vaanam",
+      "name": "Irandu Vaanam",
+      "release_date": "25 December 2026",
+      "genres": [
+        "Drama"
+      ],
+      "spoken_languages": [
+        "TAM"
+      ],
+      "running_time": "N/A",
+      "subtitles": [],
+      "classification": "13",
+      "director": "Ram Kumar",
+      "cast": [
+        "Vishnu Vishal",
+        "Mamitha Baiju"
+      ],
+      "synopsis": "The romantic fantasy film is directed by Ram Kumar and stars Vishnu Vishal and Mamitha Baiju.",
+      "trailer_youtube_id": "elf-RA_WuOM",
+      "poster_source_url": "https://poster.gsc.com.my/2026/261221_IranduVaanam_big.jpg",
+      "source_url": "https://www.gsc.com.my/movie/irandu-vaanam",
+      "poster_path": "posters/irandu-vaanam-e9457df4562a5b88.jpg",
+      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/irandu-vaanam-e9457df4562a5b88.jpg",
+      "first_seen_at": "2026-12-24T19:17:06Z"
+    },
+    {
       "id": "thagappan",
       "slug": "thagappan",
       "name": "Thagappan",
@@ -740,34 +767,6 @@
       "source_url": "https://www.gsc.com.my/movie/hello-kadhal",
       "poster_path": "posters/hello-kadhal-715f13a8499a484f.jpg",
       "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/hello-kadhal-715f13a8499a484f.jpg",
-      "first_seen_at": "2026-12-03T19:17:02Z"
-    },
-    {
-      "id": "eetha",
-      "slug": "eetha",
-      "name": "Eetha",
-      "release_date": "04 December 2026",
-      "genres": [
-        "Biography"
-      ],
-      "spoken_languages": [
-        "HIN"
-      ],
-      "running_time": "N/A",
-      "subtitles": [],
-      "classification": "13",
-      "director": "Laxman Utekar",
-      "cast": [
-        "Shraddha Kapoor",
-        "Nana Patekar",
-        "Randeep Hooda"
-      ],
-      "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer, rose from humble beginnings to become one of Maharashtra`s most celebrated folk theatre artists.",
-      "trailer_youtube_id": "OXS4CaoyWkY",
-      "poster_source_url": "https://poster.gsc.com.my/2026/261202_Eetha_big.jpg",
-      "source_url": "https://www.gsc.com.my/movie/eetha",
-      "poster_path": "posters/eetha-75d01a5d1c989e2c.jpg",
-      "poster_url": "https://raw.githubusercontent.com/bungametari/my-movie-info/main/posters/eetha-75d01a5d1c989e2c.jpg",
       "first_seen_at": "2026-12-03T19:17:02Z"
     }
   ]
